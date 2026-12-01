@@ -1,0 +1,2 @@
+variant,description,json_file,full_acc,ndc_acc,non_ndc_acc,n_changed_total,n_changed_ndc,gain_over_C_ndc
+D_clip,D_clip,tndc_outputs/dino_mod_labels_cifar100_idn_0.8_seed42_R13_clip_c100_idn06.json,81.4900,81.1996,83.1136,36758,32334,

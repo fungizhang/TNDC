@@ -1,0 +1,18 @@
+{
+  "clean_mismatches": [],
+  "noisy_mismatches": [],
+  "duplicate": [
+    {
+      "index": 21228,
+      "path": "/home/zfj/dataset/clothing1M/8/65/887206584,3175007865.jpg",
+      "clean": 2,
+      "noise": 4
+    },
+    {
+      "index": 23872,
+      "path": "/home/zfj/dataset/clothing1M/9/70/2959941824,1785079970.jpg",
+      "clean": 4,
+      "noise": 4
+    }
+  ]
+}

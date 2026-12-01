@@ -1,0 +1,41 @@
+[
+  {
+    "args": [
+      "--get-state"
+    ],
+    "code": 0,
+    "stdout": "running\n",
+    "stderr": ""
+  },
+  {
+    "args": [
+      "--action",
+      "lock",
+      "--timeout",
+      "10000"
+    ],
+    "code": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "args": [
+      "--action",
+      "checkpoint"
+    ],
+    "code": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "args": [
+      "--get-state"
+    ],
+    "code": 0,
+    "stdout": "checkpointed\n",
+    "stderr": ""
+  },
+  {
+    "gpu_processes": "1741768, 7334\n2048778, 7334\n2308895, 8634\n1690377, 1534\n2713358, 1812\n1690385, 1534\n2714345, 1812\n1743005, 7334\n1937263, 7334\n2098393, 8634\n1691986, 1534\n1721155, 7030\n1691988, 1534\n1721479, 7030\n"
+  }
+]

@@ -1,0 +1,12 @@
+{
+  "status": "complete",
+  "test_accuracy": 42.69428082842485,
+  "best_validation": [
+    42.70942499825333,
+    42.457905400684695
+  ],
+  "elapsed_hours": 11.210558593935437,
+  "sampled_unique": 991064,
+  "total_pool": 1000000,
+  "smoke": false
+}

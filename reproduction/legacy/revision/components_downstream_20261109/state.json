@@ -1,0 +1,10 @@
+{
+  "stage": "training",
+  "complete": 36,
+  "total": 36,
+  "smokes_complete": 6,
+  "running": [],
+  "failures": {},
+  "zfj_mib": 15780,
+  "reserved_gap": 7420
+}

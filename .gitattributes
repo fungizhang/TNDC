@@ -1,0 +1,5 @@
+* text=auto eol=lf
+reproduction/legacy/** -text
+*.png -text
+*.pdf -text
+*.tgz -text

@@ -1,0 +1,6 @@
+2026-11-02新授权机制研究，结果前锁定。详见研究计划与接续说明.txt。
+Clothing train15766、R224每类16（旧名单）、共同E3493、T4930、种子44/45，历史集非盲。只训练冻结CLIP ViT-B/16的原prompt。50轮、前三轮CE共享暖启复制ctx/动量/调度，32batch/.002/SGD动量.9/衰减.0005/cosine50/FP32 prompt/math文本SDPA/原视觉FP16/原增强。固定末46—50均值，不选最好轮，不按T选方案，训练隐真值禁止定权。
+strength臂CE、旧half、quarter_e4(.25)、threequarter_e4(.75)、half_mass(同batch旧half平均权重均匀给所有来源)、half_renorm(自身冲突.5/其余1后归一均值1)。timing臂CE、旧half、quarter_e41、half_e41、threequarter_e41、linear_ramp、soft_score。晚启用e41以前真正CE；冲突判定score<0，零保留1，GL原文零剔除对照沿旧结果。
+linear_ramp冲突权重=1-.5*(epoch-4)/46，e4为1，e50为.5；soft_score负分n=max(-score,0)，w=1-.5*n/(n+torch.median(abs(score))+1e-12)，中位数用下中位数，正/零分1。不用训练真值调权，不增加温度网格。除half_renorm外分母原batch数。
+每臂24650更新、每图50次曝光，记录逐步mass/mass_sq/负分/更新长度及逐图CE/margin/纠正新增错/逐类/参照与独立评价。每bundleCE和half旧已存时点44项精确argmax重放、CE/margin rtol2e-4 atol2e-5，失败停定位、不放宽。重复控制不算独立证据。真实32图预检每个新臂JVP、独立逐来源加权梯度、含非零动量与衰减SGD，原容差；完成且退出再正式运行。
+此为预定有限探索，不把最好结果当无选择偏差证据。只按开发E双指标规则冻结最多一个候选，再新种子46/47确认；T只报告。旧完成研究只复用不重跑。没有全面优势也完整报告。

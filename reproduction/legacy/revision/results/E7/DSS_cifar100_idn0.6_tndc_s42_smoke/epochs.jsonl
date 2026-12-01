@@ -1,0 +1,3 @@
+{"epoch": 1, "accuracy": 0.78125, "mean_loss": 4.653849283854167, "seconds": 1.3446993827819824, "elapsed_seconds": 2.4239416122436523, "selected": 512, "ignored_candidates": 0}
+{"epoch": 2, "accuracy": 2.34375, "mean_loss": 4.5149180094401045, "seconds": 0.3032557964324951, "elapsed_seconds": 2.7282750606536865, "selected": 20, "ignored_candidates": 0}
+{"epoch": 3, "accuracy": 0.78125, "mean_loss": 0.10633373260498047, "seconds": 0.29955005645751953, "elapsed_seconds": 3.0298523902893066, "selected": 36, "ignored_candidates": 0}

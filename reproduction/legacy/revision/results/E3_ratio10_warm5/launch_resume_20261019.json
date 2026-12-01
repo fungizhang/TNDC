@@ -1,0 +1,13 @@
+{
+  "pid": 2498914,
+  "gpu": 3,
+  "command": [
+    "/home/zfj/env/dld/bin/python",
+    "-u",
+    "/home/zfj/projects/paper1/TNDC-main/revision4_20261013/scripts/resume_clothing_ratio10_20261019.py",
+    "--condition",
+    "tndc",
+    "--gpu",
+    "3"
+  ]
+}

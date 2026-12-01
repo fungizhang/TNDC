@@ -1,0 +1,10 @@
+{
+  "sources": {
+    "cffi-2.1.1-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.whl": "194cffa889098ced9976c3fc6340305e43f6303657d298da55366907c05c22d6",
+    "pycparser-3.11-py3-none-any.whl": "51d5a8ba2be0bbe440b99d2112604c95bbbc3c2748a64260186c541e1729cd80",
+    "Multicore-TSNE-master.zip": "8c22e1b920943ed5ae99e542ea8b73dce8fd5246d58b06b44d39f3c86fbfd9b0",
+    "noisecluster_source.zip": "0e62bd05e3edc4b3c802e29d4a3d120e9fe466788a0a2d774683e7d56e560c9d"
+  },
+  "build": "Local CMake, dependencies extracted into isolated vendor/python; no network or shared environment changes",
+  "smoke": "200x12 -> 200x2 finite"
+}

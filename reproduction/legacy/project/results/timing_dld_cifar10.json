@@ -1,0 +1,13 @@
+{
+  "method": "DLD",
+  "dataset": "cifar10",
+  "n_samples": 50000,
+  "batch_size": 256,
+  "k_knn": 50,
+  "n_class": 10,
+  "feature_loading_s": 0.7784456168301404,
+  "one_pass_total_s": 8.456704434938729,
+  "one_pass_total_min": 0.14094507391564548,
+  "avg_per_batch_ms": 43.118998004427674,
+  "samples_per_sec": 5912.468667277274
+}

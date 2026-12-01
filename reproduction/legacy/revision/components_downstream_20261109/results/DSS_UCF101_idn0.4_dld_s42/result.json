@@ -1,0 +1,15 @@
+{
+  "status": "complete",
+  "method": "DSS",
+  "dataset": "UCF101",
+  "rate": 0.4,
+  "condition": "dld",
+  "seed": 42,
+  "smoke": false,
+  "final_accuracy": 65.5300026434047,
+  "last10_accuracy": 65.6701030927835,
+  "primary_accuracy": 65.6701030927835,
+  "elapsed_seconds": 1637.7076539993286,
+  "epochs": 50,
+  "peak_reserved_mib": 1526.0
+}

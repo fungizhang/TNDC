@@ -1,0 +1,2972 @@
+[
+  {
+    "index": 18502,
+    "path": "/home/zfj/dataset/clothing1M/7/59/2841948200,2086763759.jpg",
+    "target": 0,
+    "answer": true
+  },
+  {
+    "index": 10878,
+    "path": "/home/zfj/dataset/clothing1M/4/51/1187299875,3664252451.jpg",
+    "target": 0,
+    "answer": false
+  },
+  {
+    "index": 15747,
+    "path": "/home/zfj/dataset/clothing1M/6/45/2939175441,108147645.jpg",
+    "target": 0,
+    "answer": true
+  },
+  {
+    "index": 2187,
+    "path": "/home/zfj/dataset/clothing1M/0/90/1484805189,3398267090.jpg",
+    "target": 0,
+    "answer": true
+  },
+  {
+    "index": 10729,
+    "path": "/home/zfj/dataset/clothing1M/4/44/2735225282,1054830444.jpg",
+    "target": 0,
+    "answer": true
+  },
+  {
+    "index": 23718,
+    "path": "/home/zfj/dataset/clothing1M/9/63/2738723980,175208963.jpg",
+    "target": 0,
+    "answer": true
+  },
+  {
+    "index": 1278,
+    "path": "/home/zfj/dataset/clothing1M/0/53/3019104698,387770053.jpg",
+    "target": 0,
+    "answer": true
+  },
+  {
+    "index": 11543,
+    "path": "/home/zfj/dataset/clothing1M/4/77/1543651318,631318477.jpg",
+    "target": 0,
+    "answer": true
+  },
+  {
+    "index": 18945,
+    "path": "/home/zfj/dataset/clothing1M/7/75/4222506580,1011040775.jpg",
+    "target": 0,
+    "answer": true
+  },
+  {
+    "index": 17619,
+    "path": "/home/zfj/dataset/clothing1M/7/21/922861484,2470415721.jpg",
+    "target": 0,
+    "answer": true
+  },
+  {
+    "index": 8808,
+    "path": "/home/zfj/dataset/clothing1M/3/61/614963746,321111361.jpg",
+    "target": 0,
+    "answer": false
+  },
+  {
+    "index": 15887,
+    "path": "/home/zfj/dataset/clothing1M/6/50/351147491,2095978650.jpg",
+    "target": 0,
+    "answer": false
+  },
+  {
+    "index": 7437,
+    "path": "/home/zfj/dataset/clothing1M/3/07/1934436773,657152307.jpg",
+    "target": 0,
+    "answer": false
+  },
+  {
+    "index": 6308,
+    "path": "/home/zfj/dataset/clothing1M/2/60/2151510298,1194485260.jpg",
+    "target": 0,
+    "answer": false
+  },
+  {
+    "index": 3265,
+    "path": "/home/zfj/dataset/clothing1M/1/35/2050859741,1355428135.jpg",
+    "target": 0,
+    "answer": false
+  },
+  {
+    "index": 14519,
+    "path": "/home/zfj/dataset/clothing1M/5/97/3442768999,3488239597.jpg",
+    "target": 0,
+    "answer": false
+  },
+  {
+    "index": 9548,
+    "path": "/home/zfj/dataset/clothing1M/3/93/4127937794,122341393.jpg",
+    "target": 0,
+    "answer": true
+  },
+  {
+    "index": 23460,
+    "path": "/home/zfj/dataset/clothing1M/9/52/3654184332,1539201952.jpg",
+    "target": 0,
+    "answer": false
+  },
+  {
+    "index": 13596,
+    "path": "/home/zfj/dataset/clothing1M/5/59/3650832862,1539401559.jpg",
+    "target": 0,
+    "answer": false
+  },
+  {
+    "index": 20005,
+    "path": "/home/zfj/dataset/clothing1M/8/16/2930648144,4083745816.jpg",
+    "target": 0,
+    "answer": true
+  },
+  {
+    "index": 3572,
+    "path": "/home/zfj/dataset/clothing1M/1/48/1587939099,3931208148.jpg",
+    "target": 0,
+    "answer": true
+  },
+  {
+    "index": 16200,
+    "path": "/home/zfj/dataset/clothing1M/6/63/2749308734,2779529663.jpg",
+    "target": 0,
+    "answer": true
+  },
+  {
+    "index": 23581,
+    "path": "/home/zfj/dataset/clothing1M/9/57/4014805020,3705662957.jpg",
+    "target": 0,
+    "answer": true
+  },
+  {
+    "index": 6394,
+    "path": "/home/zfj/dataset/clothing1M/2/63/2041548646,2016251263.jpg",
+    "target": 0,
+    "answer": true
+  },
+  {
+    "index": 13209,
+    "path": "/home/zfj/dataset/clothing1M/5/44/3290887257,1119429544.jpg",
+    "target": 0,
+    "answer": true
+  },
+  {
+    "index": 16168,
+    "path": "/home/zfj/dataset/clothing1M/6/62/127159160,1543105662.jpg",
+    "target": 0,
+    "answer": true
+  },
+  {
+    "index": 24426,
+    "path": "/home/zfj/dataset/clothing1M/9/92/4141643603,2404116992.jpg",
+    "target": 0,
+    "answer": true
+  },
+  {
+    "index": 5889,
+    "path": "/home/zfj/dataset/clothing1M/2/42/3444058875,2764969242.jpg",
+    "target": 0,
+    "answer": true
+  },
+  {
+    "index": 15808,
+    "path": "/home/zfj/dataset/clothing1M/6/47/3935589101,3746597647.jpg",
+    "target": 0,
+    "answer": true
+  },
+  {
+    "index": 11787,
+    "path": "/home/zfj/dataset/clothing1M/4/88/1215172415,351279488.jpg",
+    "target": 0,
+    "answer": true
+  },
+  {
+    "index": 1855,
+    "path": "/home/zfj/dataset/clothing1M/0/77/2657748142,2474475077.jpg",
+    "target": 0,
+    "answer": false
+  },
+  {
+    "index": 8419,
+    "path": "/home/zfj/dataset/clothing1M/3/46/2037461899,4133209346.jpg",
+    "target": 0,
+    "answer": false
+  },
+  {
+    "index": 14346,
+    "path": "/home/zfj/dataset/clothing1M/5/89/3173464383,1161874589.jpg",
+    "target": 0,
+    "answer": false
+  },
+  {
+    "index": 16487,
+    "path": "/home/zfj/dataset/clothing1M/6/74/1830732504,4076392674.jpg",
+    "target": 0,
+    "answer": false
+  },
+  {
+    "index": 3234,
+    "path": "/home/zfj/dataset/clothing1M/1/34/1004594082,4142569134.jpg",
+    "target": 0,
+    "answer": false
+  },
+  {
+    "index": 20428,
+    "path": "/home/zfj/dataset/clothing1M/8/33/3398609868,2970530833.jpg",
+    "target": 0,
+    "answer": false
+  },
+  {
+    "index": 22369,
+    "path": "/home/zfj/dataset/clothing1M/9/10/2778771955,3526315910.jpg",
+    "target": 0,
+    "answer": false
+  },
+  {
+    "index": 6837,
+    "path": "/home/zfj/dataset/clothing1M/2/81/2519186167,3439134281.jpg",
+    "target": 0,
+    "answer": false
+  },
+  {
+    "index": 9392,
+    "path": "/home/zfj/dataset/clothing1M/3/87/144548807,2891944387.jpg",
+    "target": 0,
+    "answer": false
+  },
+  {
+    "index": 18313,
+    "path": "/home/zfj/dataset/clothing1M/7/51/657893260,2060540751.jpg",
+    "target": 0,
+    "answer": true
+  },
+  {
+    "index": 6405,
+    "path": "/home/zfj/dataset/clothing1M/2/63/3700397747,4107775263.jpg",
+    "target": 0,
+    "answer": false
+  },
+  {
+    "index": 23036,
+    "path": "/home/zfj/dataset/clothing1M/9/37/2783472862,3378838937.jpg",
+    "target": 0,
+    "answer": false
+  },
+  {
+    "index": 6689,
+    "path": "/home/zfj/dataset/clothing1M/2/75/1340534566,84972275.jpg",
+    "target": 0,
+    "answer": false
+  },
+  {
+    "index": 11489,
+    "path": "/home/zfj/dataset/clothing1M/4/74/4250545674,3969775474.jpg",
+    "target": 0,
+    "answer": false
+  },
+  {
+    "index": 4619,
+    "path": "/home/zfj/dataset/clothing1M/1/91/476124348,983646191.jpg",
+    "target": 0,
+    "answer": false
+  },
+  {
+    "index": 21002,
+    "path": "/home/zfj/dataset/clothing1M/8/56/3298456836,2463082856.jpg",
+    "target": 0,
+    "answer": false
+  },
+  {
+    "index": 17684,
+    "path": "/home/zfj/dataset/clothing1M/7/25/1177680031,3353822725.jpg",
+    "target": 0,
+    "answer": false
+  },
+  {
+    "index": 17688,
+    "path": "/home/zfj/dataset/clothing1M/7/25/2063989288,1766585725.jpg",
+    "target": 0,
+    "answer": false
+  },
+  {
+    "index": 2992,
+    "path": "/home/zfj/dataset/clothing1M/1/23/3226878593,865418123.jpg",
+    "target": 0,
+    "answer": false
+  },
+  {
+    "index": 11026,
+    "path": "/home/zfj/dataset/clothing1M/4/56/2788699829,1614516456.jpg",
+    "target": 0,
+    "answer": false
+  },
+  {
+    "index": 8811,
+    "path": "/home/zfj/dataset/clothing1M/3/61/854023572,2118039361.jpg",
+    "target": 1,
+    "answer": true
+  },
+  {
+    "index": 22573,
+    "path": "/home/zfj/dataset/clothing1M/9/18/1847768814,2006734918.jpg",
+    "target": 1,
+    "answer": true
+  },
+  {
+    "index": 21401,
+    "path": "/home/zfj/dataset/clothing1M/8/72/3387229703,2739637872.jpg",
+    "target": 1,
+    "answer": true
+  },
+  {
+    "index": 9947,
+    "path": "/home/zfj/dataset/clothing1M/4/11/3130380304,3550916411.jpg",
+    "target": 1,
+    "answer": true
+  },
+  {
+    "index": 20724,
+    "path": "/home/zfj/dataset/clothing1M/8/45/2241591332,4055395845.jpg",
+    "target": 1,
+    "answer": true
+  },
+  {
+    "index": 3451,
+    "path": "/home/zfj/dataset/clothing1M/1/43/2416726979,526601143.jpg",
+    "target": 1,
+    "answer": true
+  },
+  {
+    "index": 19553,
+    "path": "/home/zfj/dataset/clothing1M/8/00/1200879610,3558265800.jpg",
+    "target": 1,
+    "answer": true
+  },
+  {
+    "index": 5105,
+    "path": "/home/zfj/dataset/clothing1M/2/11/3860996785,345105211.jpg",
+    "target": 1,
+    "answer": true
+  },
+  {
+    "index": 217,
+    "path": "/home/zfj/dataset/clothing1M/0/08/796362044,1557259008.jpg",
+    "target": 1,
+    "answer": true
+  },
+  {
+    "index": 19342,
+    "path": "/home/zfj/dataset/clothing1M/7/90/919470777,3864714790.jpg",
+    "target": 1,
+    "answer": false
+  },
+  {
+    "index": 17785,
+    "path": "/home/zfj/dataset/clothing1M/7/30/1517149397,3978299730.jpg",
+    "target": 1,
+    "answer": true
+  },
+  {
+    "index": 8895,
+    "path": "/home/zfj/dataset/clothing1M/3/65/276632326,3972339365.jpg",
+    "target": 1,
+    "answer": true
+  },
+  {
+    "index": 14637,
+    "path": "/home/zfj/dataset/clothing1M/6/02/3980746259,154499602.jpg",
+    "target": 1,
+    "answer": true
+  },
+  {
+    "index": 12186,
+    "path": "/home/zfj/dataset/clothing1M/5/03/2098285707,785776503.jpg",
+    "target": 1,
+    "answer": true
+  },
+  {
+    "index": 4684,
+    "path": "/home/zfj/dataset/clothing1M/1/94/39212814,4153276194.jpg",
+    "target": 1,
+    "answer": true
+  },
+  {
+    "index": 4776,
+    "path": "/home/zfj/dataset/clothing1M/1/98/777553560,2569227198.jpg",
+    "target": 1,
+    "answer": true
+  },
+  {
+    "index": 19044,
+    "path": "/home/zfj/dataset/clothing1M/7/79/1375862356,3406709779.jpg",
+    "target": 1,
+    "answer": true
+  },
+  {
+    "index": 22975,
+    "path": "/home/zfj/dataset/clothing1M/9/34/3806336756,3020264934.jpg",
+    "target": 1,
+    "answer": true
+  },
+  {
+    "index": 7113,
+    "path": "/home/zfj/dataset/clothing1M/2/93/229833915,227934293.jpg",
+    "target": 1,
+    "answer": true
+  },
+  {
+    "index": 12449,
+    "path": "/home/zfj/dataset/clothing1M/5/14/1208134836,2186667514.jpg",
+    "target": 1,
+    "answer": true
+  },
+  {
+    "index": 14663,
+    "path": "/home/zfj/dataset/clothing1M/6/03/3322875909,1687148603.jpg",
+    "target": 1,
+    "answer": true
+  },
+  {
+    "index": 14390,
+    "path": "/home/zfj/dataset/clothing1M/5/91/2626247990,1503047591.jpg",
+    "target": 1,
+    "answer": true
+  },
+  {
+    "index": 15702,
+    "path": "/home/zfj/dataset/clothing1M/6/43/383679955,4079859643.jpg",
+    "target": 1,
+    "answer": true
+  },
+  {
+    "index": 1791,
+    "path": "/home/zfj/dataset/clothing1M/0/74/662207094,2215703074.jpg",
+    "target": 1,
+    "answer": true
+  },
+  {
+    "index": 14046,
+    "path": "/home/zfj/dataset/clothing1M/5/77/686781760,479205577.jpg",
+    "target": 1,
+    "answer": true
+  },
+  {
+    "index": 7027,
+    "path": "/home/zfj/dataset/clothing1M/2/89/3924101817,2822006289.jpg",
+    "target": 1,
+    "answer": true
+  },
+  {
+    "index": 1013,
+    "path": "/home/zfj/dataset/clothing1M/0/42/2139903635,2788861042.jpg",
+    "target": 1,
+    "answer": true
+  },
+  {
+    "index": 2364,
+    "path": "/home/zfj/dataset/clothing1M/0/97/1911050453,3831301097.jpg",
+    "target": 1,
+    "answer": true
+  },
+  {
+    "index": 1583,
+    "path": "/home/zfj/dataset/clothing1M/0/65/671694581,3081571065.jpg",
+    "target": 1,
+    "answer": true
+  },
+  {
+    "index": 3377,
+    "path": "/home/zfj/dataset/clothing1M/1/40/2478722290,1138691140.jpg",
+    "target": 1,
+    "answer": true
+  },
+  {
+    "index": 7664,
+    "path": "/home/zfj/dataset/clothing1M/3/15/2794284591,2689204315.jpg",
+    "target": 1,
+    "answer": true
+  },
+  {
+    "index": 16270,
+    "path": "/home/zfj/dataset/clothing1M/6/66/1270992019,2152210666.jpg",
+    "target": 1,
+    "answer": true
+  },
+  {
+    "index": 16578,
+    "path": "/home/zfj/dataset/clothing1M/6/77/3299045228,3079561677.jpg",
+    "target": 1,
+    "answer": true
+  },
+  {
+    "index": 10041,
+    "path": "/home/zfj/dataset/clothing1M/4/15/2203084255,1903479415.jpg",
+    "target": 1,
+    "answer": true
+  },
+  {
+    "index": 14634,
+    "path": "/home/zfj/dataset/clothing1M/6/02/363165623,3287447602.jpg",
+    "target": 1,
+    "answer": true
+  },
+  {
+    "index": 3977,
+    "path": "/home/zfj/dataset/clothing1M/1/64/2878565728,929480164.jpg",
+    "target": 1,
+    "answer": true
+  },
+  {
+    "index": 4231,
+    "path": "/home/zfj/dataset/clothing1M/1/75/1361595467,222839175.jpg",
+    "target": 1,
+    "answer": true
+  },
+  {
+    "index": 17184,
+    "path": "/home/zfj/dataset/clothing1M/7/04/1008581783,4289601704.jpg",
+    "target": 1,
+    "answer": false
+  },
+  {
+    "index": 3279,
+    "path": "/home/zfj/dataset/clothing1M/1/35/43275182,3426371135.jpg",
+    "target": 1,
+    "answer": true
+  },
+  {
+    "index": 15728,
+    "path": "/home/zfj/dataset/clothing1M/6/44/475759661,3552260644.jpg",
+    "target": 1,
+    "answer": true
+  },
+  {
+    "index": 19533,
+    "path": "/home/zfj/dataset/clothing1M/7/99/1842094881,3653047799.jpg",
+    "target": 1,
+    "answer": true
+  },
+  {
+    "index": 19301,
+    "path": "/home/zfj/dataset/clothing1M/7/89/2713588235,3360359789.jpg",
+    "target": 1,
+    "answer": true
+  },
+  {
+    "index": 23070,
+    "path": "/home/zfj/dataset/clothing1M/9/38/3389836561,2406625938.jpg",
+    "target": 1,
+    "answer": true
+  },
+  {
+    "index": 15623,
+    "path": "/home/zfj/dataset/clothing1M/6/40/4069281704,1971188640.jpg",
+    "target": 1,
+    "answer": true
+  },
+  {
+    "index": 4176,
+    "path": "/home/zfj/dataset/clothing1M/1/72/4256655417,2527586172.jpg",
+    "target": 1,
+    "answer": true
+  },
+  {
+    "index": 22139,
+    "path": "/home/zfj/dataset/clothing1M/9/01/624264196,4232755901.jpg",
+    "target": 1,
+    "answer": true
+  },
+  {
+    "index": 11663,
+    "path": "/home/zfj/dataset/clothing1M/4/82/1963983290,1392975482.jpg",
+    "target": 1,
+    "answer": true
+  },
+  {
+    "index": 12485,
+    "path": "/home/zfj/dataset/clothing1M/5/15/3208508043,1301267515.jpg",
+    "target": 1,
+    "answer": true
+  },
+  {
+    "index": 3846,
+    "path": "/home/zfj/dataset/clothing1M/1/59/2855929441,3526018159.jpg",
+    "target": 1,
+    "answer": true
+  },
+  {
+    "index": 18791,
+    "path": "/home/zfj/dataset/clothing1M/7/70/2166510225,3276106770.jpg",
+    "target": 1,
+    "answer": true
+  },
+  {
+    "index": 24565,
+    "path": "/home/zfj/dataset/clothing1M/9/97/3013902047,914228997.jpg",
+    "target": 2,
+    "answer": true
+  },
+  {
+    "index": 16387,
+    "path": "/home/zfj/dataset/clothing1M/6/69/962142693,752784669.jpg",
+    "target": 2,
+    "answer": true
+  },
+  {
+    "index": 4077,
+    "path": "/home/zfj/dataset/clothing1M/1/68/4211459281,672887168.jpg",
+    "target": 2,
+    "answer": true
+  },
+  {
+    "index": 23251,
+    "path": "/home/zfj/dataset/clothing1M/9/45/2226980855,3004244945.jpg",
+    "target": 2,
+    "answer": true
+  },
+  {
+    "index": 11550,
+    "path": "/home/zfj/dataset/clothing1M/4/77/2779301671,1537831477.jpg",
+    "target": 2,
+    "answer": true
+  },
+  {
+    "index": 13840,
+    "path": "/home/zfj/dataset/clothing1M/5/69/93077026,1732739569.jpg",
+    "target": 2,
+    "answer": true
+  },
+  {
+    "index": 13042,
+    "path": "/home/zfj/dataset/clothing1M/5/38/1050779294,3913516538.jpg",
+    "target": 2,
+    "answer": true
+  },
+  {
+    "index": 15245,
+    "path": "/home/zfj/dataset/clothing1M/6/26/4189930933,3384687626.jpg",
+    "target": 2,
+    "answer": true
+  },
+  {
+    "index": 6624,
+    "path": "/home/zfj/dataset/clothing1M/2/72/2310875499,2141358272.jpg",
+    "target": 2,
+    "answer": true
+  },
+  {
+    "index": 7799,
+    "path": "/home/zfj/dataset/clothing1M/3/20/84291776,2535676320.jpg",
+    "target": 2,
+    "answer": true
+  },
+  {
+    "index": 7690,
+    "path": "/home/zfj/dataset/clothing1M/3/16/3608882395,1996541316.jpg",
+    "target": 2,
+    "answer": true
+  },
+  {
+    "index": 11805,
+    "path": "/home/zfj/dataset/clothing1M/4/88/3727144399,853453488.jpg",
+    "target": 2,
+    "answer": true
+  },
+  {
+    "index": 7182,
+    "path": "/home/zfj/dataset/clothing1M/2/96/3182487574,3866342296.jpg",
+    "target": 2,
+    "answer": true
+  },
+  {
+    "index": 23268,
+    "path": "/home/zfj/dataset/clothing1M/9/45/3864553884,3659924945.jpg",
+    "target": 2,
+    "answer": true
+  },
+  {
+    "index": 22181,
+    "path": "/home/zfj/dataset/clothing1M/9/03/3110539792,1677657903.jpg",
+    "target": 2,
+    "answer": true
+  },
+  {
+    "index": 18234,
+    "path": "/home/zfj/dataset/clothing1M/7/48/271054053,2458415748.jpg",
+    "target": 2,
+    "answer": true
+  },
+  {
+    "index": 23863,
+    "path": "/home/zfj/dataset/clothing1M/9/69/925314962,371462969.jpg",
+    "target": 2,
+    "answer": true
+  },
+  {
+    "index": 19621,
+    "path": "/home/zfj/dataset/clothing1M/8/02/2929021534,1523776802.jpg",
+    "target": 2,
+    "answer": true
+  },
+  {
+    "index": 6354,
+    "path": "/home/zfj/dataset/clothing1M/2/61/779809882,1786046261.jpg",
+    "target": 2,
+    "answer": true
+  },
+  {
+    "index": 6520,
+    "path": "/home/zfj/dataset/clothing1M/2/68/1616083601,131597268.jpg",
+    "target": 2,
+    "answer": true
+  },
+  {
+    "index": 21716,
+    "path": "/home/zfj/dataset/clothing1M/8/84/359097378,3391762884.jpg",
+    "target": 2,
+    "answer": true
+  },
+  {
+    "index": 2598,
+    "path": "/home/zfj/dataset/clothing1M/1/06/959283331,3364955106.jpg",
+    "target": 2,
+    "answer": true
+  },
+  {
+    "index": 2141,
+    "path": "/home/zfj/dataset/clothing1M/0/88/2586652446,3082274088.jpg",
+    "target": 2,
+    "answer": true
+  },
+  {
+    "index": 3701,
+    "path": "/home/zfj/dataset/clothing1M/1/53/256719927,3552584153.jpg",
+    "target": 2,
+    "answer": true
+  },
+  {
+    "index": 12002,
+    "path": "/home/zfj/dataset/clothing1M/4/95/995418231,898640495.jpg",
+    "target": 2,
+    "answer": true
+  },
+  {
+    "index": 6464,
+    "path": "/home/zfj/dataset/clothing1M/2/66/1338306129,2719087266.jpg",
+    "target": 2,
+    "answer": true
+  },
+  {
+    "index": 14893,
+    "path": "/home/zfj/dataset/clothing1M/6/13/2661647754,353743613.jpg",
+    "target": 2,
+    "answer": true
+  },
+  {
+    "index": 7717,
+    "path": "/home/zfj/dataset/clothing1M/3/17/2982637030,2366670317.jpg",
+    "target": 2,
+    "answer": true
+  },
+  {
+    "index": 9945,
+    "path": "/home/zfj/dataset/clothing1M/4/11/1893232943,2585157411.jpg",
+    "target": 2,
+    "answer": true
+  },
+  {
+    "index": 10070,
+    "path": "/home/zfj/dataset/clothing1M/4/16/3694530719,2693874416.jpg",
+    "target": 2,
+    "answer": true
+  },
+  {
+    "index": 12773,
+    "path": "/home/zfj/dataset/clothing1M/5/27/1369732375,3198700527.jpg",
+    "target": 2,
+    "answer": true
+  },
+  {
+    "index": 5431,
+    "path": "/home/zfj/dataset/clothing1M/2/24/3888619367,1825496224.jpg",
+    "target": 2,
+    "answer": true
+  },
+  {
+    "index": 7992,
+    "path": "/home/zfj/dataset/clothing1M/3/28/2401239275,3291028328.jpg",
+    "target": 2,
+    "answer": true
+  },
+  {
+    "index": 5531,
+    "path": "/home/zfj/dataset/clothing1M/2/28/878568763,3284924228.jpg",
+    "target": 2,
+    "answer": true
+  },
+  {
+    "index": 6015,
+    "path": "/home/zfj/dataset/clothing1M/2/47/1351203544,158766247.jpg",
+    "target": 2,
+    "answer": true
+  },
+  {
+    "index": 17821,
+    "path": "/home/zfj/dataset/clothing1M/7/32/1069011582,3985077732.jpg",
+    "target": 2,
+    "answer": true
+  },
+  {
+    "index": 1369,
+    "path": "/home/zfj/dataset/clothing1M/0/57/1625333074,3285028057.jpg",
+    "target": 2,
+    "answer": true
+  },
+  {
+    "index": 23750,
+    "path": "/home/zfj/dataset/clothing1M/9/65/2350909379,2713873965.jpg",
+    "target": 2,
+    "answer": true
+  },
+  {
+    "index": 16743,
+    "path": "/home/zfj/dataset/clothing1M/6/84/3355805594,2934189684.jpg",
+    "target": 2,
+    "answer": true
+  },
+  {
+    "index": 20731,
+    "path": "/home/zfj/dataset/clothing1M/8/45/3149330719,620027845.jpg",
+    "target": 2,
+    "answer": true
+  },
+  {
+    "index": 14681,
+    "path": "/home/zfj/dataset/clothing1M/6/04/2615753595,2098416604.jpg",
+    "target": 2,
+    "answer": true
+  },
+  {
+    "index": 5378,
+    "path": "/home/zfj/dataset/clothing1M/2/22/2428590678,2214455222.jpg",
+    "target": 2,
+    "answer": true
+  },
+  {
+    "index": 514,
+    "path": "/home/zfj/dataset/clothing1M/0/21/2766019028,2551448021.jpg",
+    "target": 2,
+    "answer": true
+  },
+  {
+    "index": 14610,
+    "path": "/home/zfj/dataset/clothing1M/6/01/3706261191,2380753601.jpg",
+    "target": 2,
+    "answer": true
+  },
+  {
+    "index": 425,
+    "path": "/home/zfj/dataset/clothing1M/0/18/1339527803,2248891018.jpg",
+    "target": 2,
+    "answer": true
+  },
+  {
+    "index": 7926,
+    "path": "/home/zfj/dataset/clothing1M/3/25/902807471,584496325.jpg",
+    "target": 2,
+    "answer": false
+  },
+  {
+    "index": 23781,
+    "path": "/home/zfj/dataset/clothing1M/9/66/3295254458,1972143966.jpg",
+    "target": 2,
+    "answer": false
+  },
+  {
+    "index": 22495,
+    "path": "/home/zfj/dataset/clothing1M/9/15/1413202800,727963915.jpg",
+    "target": 2,
+    "answer": false
+  },
+  {
+    "index": 12188,
+    "path": "/home/zfj/dataset/clothing1M/5/03/2337385600,3312285503.jpg",
+    "target": 2,
+    "answer": false
+  },
+  {
+    "index": 20063,
+    "path": "/home/zfj/dataset/clothing1M/8/19/2052216979,836020819.jpg",
+    "target": 2,
+    "answer": false
+  },
+  {
+    "index": 23496,
+    "path": "/home/zfj/dataset/clothing1M/9/54/1242722789,496117954.jpg",
+    "target": 3,
+    "answer": true
+  },
+  {
+    "index": 7576,
+    "path": "/home/zfj/dataset/clothing1M/3/12/3573659761,2044241312.jpg",
+    "target": 3,
+    "answer": true
+  },
+  {
+    "index": 10521,
+    "path": "/home/zfj/dataset/clothing1M/4/35/2275219101,2450972435.jpg",
+    "target": 3,
+    "answer": true
+  },
+  {
+    "index": 567,
+    "path": "/home/zfj/dataset/clothing1M/0/23/3936467593,2396349023.jpg",
+    "target": 3,
+    "answer": false
+  },
+  {
+    "index": 3952,
+    "path": "/home/zfj/dataset/clothing1M/1/63/2793930841,1036564163.jpg",
+    "target": 3,
+    "answer": false
+  },
+  {
+    "index": 13065,
+    "path": "/home/zfj/dataset/clothing1M/5/39/2251812257,1613522539.jpg",
+    "target": 3,
+    "answer": true
+  },
+  {
+    "index": 4130,
+    "path": "/home/zfj/dataset/clothing1M/1/70/731541136,3858004170.jpg",
+    "target": 3,
+    "answer": true
+  },
+  {
+    "index": 648,
+    "path": "/home/zfj/dataset/clothing1M/0/26/881351289,82623026.jpg",
+    "target": 3,
+    "answer": true
+  },
+  {
+    "index": 17162,
+    "path": "/home/zfj/dataset/clothing1M/7/03/1691063383,311767703.jpg",
+    "target": 3,
+    "answer": true
+  },
+  {
+    "index": 12984,
+    "path": "/home/zfj/dataset/clothing1M/5/35/2830267812,2914746535.jpg",
+    "target": 3,
+    "answer": true
+  },
+  {
+    "index": 18365,
+    "path": "/home/zfj/dataset/clothing1M/7/53/931891651,4186930753.jpg",
+    "target": 4,
+    "answer": false
+  },
+  {
+    "index": 7738,
+    "path": "/home/zfj/dataset/clothing1M/3/18/1587075571,1289801318.jpg",
+    "target": 4,
+    "answer": true
+  },
+  {
+    "index": 9410,
+    "path": "/home/zfj/dataset/clothing1M/3/87/3494280851,504712387.jpg",
+    "target": 4,
+    "answer": true
+  },
+  {
+    "index": 9625,
+    "path": "/home/zfj/dataset/clothing1M/3/97/1617556529,232698397.jpg",
+    "target": 4,
+    "answer": true
+  },
+  {
+    "index": 22835,
+    "path": "/home/zfj/dataset/clothing1M/9/29/1551176293,507044929.jpg",
+    "target": 4,
+    "answer": true
+  },
+  {
+    "index": 5475,
+    "path": "/home/zfj/dataset/clothing1M/2/26/4145268114,2591464226.jpg",
+    "target": 4,
+    "answer": true
+  },
+  {
+    "index": 10040,
+    "path": "/home/zfj/dataset/clothing1M/4/15/1900732657,2097621415.jpg",
+    "target": 4,
+    "answer": true
+  },
+  {
+    "index": 22815,
+    "path": "/home/zfj/dataset/clothing1M/9/28/1173152223,2753220928.jpg",
+    "target": 4,
+    "answer": true
+  },
+  {
+    "index": 4484,
+    "path": "/home/zfj/dataset/clothing1M/1/85/927397373,3037299185.jpg",
+    "target": 4,
+    "answer": true
+  },
+  {
+    "index": 3911,
+    "path": "/home/zfj/dataset/clothing1M/1/62/1653910408,3838438162.jpg",
+    "target": 4,
+    "answer": true
+  },
+  {
+    "index": 6035,
+    "path": "/home/zfj/dataset/clothing1M/2/48/1387887233,3124307248.jpg",
+    "target": 4,
+    "answer": true
+  },
+  {
+    "index": 24223,
+    "path": "/home/zfj/dataset/clothing1M/9/84/3223865239,206063984.jpg",
+    "target": 4,
+    "answer": true
+  },
+  {
+    "index": 17522,
+    "path": "/home/zfj/dataset/clothing1M/7/18/3372389749,3377542718.jpg",
+    "target": 4,
+    "answer": true
+  },
+  {
+    "index": 3326,
+    "path": "/home/zfj/dataset/clothing1M/1/38/3103262019,1928735138.jpg",
+    "target": 4,
+    "answer": true
+  },
+  {
+    "index": 9236,
+    "path": "/home/zfj/dataset/clothing1M/3/80/1033304784,3432823380.jpg",
+    "target": 4,
+    "answer": true
+  },
+  {
+    "index": 2451,
+    "path": "/home/zfj/dataset/clothing1M/1/01/1054600516,1119257101.jpg",
+    "target": 4,
+    "answer": true
+  },
+  {
+    "index": 3858,
+    "path": "/home/zfj/dataset/clothing1M/1/59/788419245,1436845159.jpg",
+    "target": 4,
+    "answer": true
+  },
+  {
+    "index": 20187,
+    "path": "/home/zfj/dataset/clothing1M/8/23/308174384,3203898823.jpg",
+    "target": 4,
+    "answer": true
+  },
+  {
+    "index": 6705,
+    "path": "/home/zfj/dataset/clothing1M/2/75/4157124224,2226050275.jpg",
+    "target": 4,
+    "answer": true
+  },
+  {
+    "index": 10921,
+    "path": "/home/zfj/dataset/clothing1M/4/52/4003116495,3398182452.jpg",
+    "target": 4,
+    "answer": true
+  },
+  {
+    "index": 16390,
+    "path": "/home/zfj/dataset/clothing1M/6/70/1326798091,2796548670.jpg",
+    "target": 4,
+    "answer": true
+  },
+  {
+    "index": 15660,
+    "path": "/home/zfj/dataset/clothing1M/6/42/1361977311,2612590642.jpg",
+    "target": 4,
+    "answer": true
+  },
+  {
+    "index": 6617,
+    "path": "/home/zfj/dataset/clothing1M/2/72/1279630076,1398707272.jpg",
+    "target": 4,
+    "answer": true
+  },
+  {
+    "index": 1607,
+    "path": "/home/zfj/dataset/clothing1M/0/66/648571554,3830429066.jpg",
+    "target": 4,
+    "answer": true
+  },
+  {
+    "index": 14620,
+    "path": "/home/zfj/dataset/clothing1M/6/02/1601269148,1002394602.jpg",
+    "target": 4,
+    "answer": true
+  },
+  {
+    "index": 17750,
+    "path": "/home/zfj/dataset/clothing1M/7/28/2648632135,3756215728.jpg",
+    "target": 4,
+    "answer": true
+  },
+  {
+    "index": 16819,
+    "path": "/home/zfj/dataset/clothing1M/6/87/1978378339,1835139687.jpg",
+    "target": 4,
+    "answer": true
+  },
+  {
+    "index": 21228,
+    "path": "/home/zfj/dataset/clothing1M/8/65/887206584,3175007865.jpg",
+    "target": 4,
+    "answer": true
+  },
+  {
+    "index": 1624,
+    "path": "/home/zfj/dataset/clothing1M/0/67/3645652624,2365730067.jpg",
+    "target": 4,
+    "answer": true
+  },
+  {
+    "index": 23872,
+    "path": "/home/zfj/dataset/clothing1M/9/70/2959941824,1785079970.jpg",
+    "target": 4,
+    "answer": true
+  },
+  {
+    "index": 18991,
+    "path": "/home/zfj/dataset/clothing1M/7/77/2000869747,3807823777.jpg",
+    "target": 5,
+    "answer": true
+  },
+  {
+    "index": 7081,
+    "path": "/home/zfj/dataset/clothing1M/2/91/828438498,1540623291.jpg",
+    "target": 5,
+    "answer": true
+  },
+  {
+    "index": 10369,
+    "path": "/home/zfj/dataset/clothing1M/4/28/718221756,3409151428.jpg",
+    "target": 5,
+    "answer": true
+  },
+  {
+    "index": 15105,
+    "path": "/home/zfj/dataset/clothing1M/6/21/2257849090,3186154621.jpg",
+    "target": 5,
+    "answer": false
+  },
+  {
+    "index": 13993,
+    "path": "/home/zfj/dataset/clothing1M/5/75/489358997,1038731575.jpg",
+    "target": 5,
+    "answer": true
+  },
+  {
+    "index": 17118,
+    "path": "/home/zfj/dataset/clothing1M/7/01/159320604,1672616701.jpg",
+    "target": 5,
+    "answer": true
+  },
+  {
+    "index": 11067,
+    "path": "/home/zfj/dataset/clothing1M/4/57/4215716965,2693005457.jpg",
+    "target": 5,
+    "answer": true
+  },
+  {
+    "index": 12696,
+    "path": "/home/zfj/dataset/clothing1M/5/23/2722642237,1599131523.jpg",
+    "target": 5,
+    "answer": true
+  },
+  {
+    "index": 8588,
+    "path": "/home/zfj/dataset/clothing1M/3/53/1485522687,1806180353.jpg",
+    "target": 5,
+    "answer": true
+  },
+  {
+    "index": 17450,
+    "path": "/home/zfj/dataset/clothing1M/7/15/3766522796,1593327715.jpg",
+    "target": 5,
+    "answer": true
+  },
+  {
+    "index": 15097,
+    "path": "/home/zfj/dataset/clothing1M/6/21/1144767953,3370255621.jpg",
+    "target": 5,
+    "answer": true
+  },
+  {
+    "index": 1445,
+    "path": "/home/zfj/dataset/clothing1M/0/60/993330454,4059516060.jpg",
+    "target": 5,
+    "answer": true
+  },
+  {
+    "index": 10685,
+    "path": "/home/zfj/dataset/clothing1M/4/42/1814816152,1392908442.jpg",
+    "target": 5,
+    "answer": true
+  },
+  {
+    "index": 2641,
+    "path": "/home/zfj/dataset/clothing1M/1/08/2612232965,88960108.jpg",
+    "target": 5,
+    "answer": true
+  },
+  {
+    "index": 20124,
+    "path": "/home/zfj/dataset/clothing1M/8/21/2484693652,1542848821.jpg",
+    "target": 5,
+    "answer": true
+  },
+  {
+    "index": 4641,
+    "path": "/home/zfj/dataset/clothing1M/1/92/388288146,1421650192.jpg",
+    "target": 5,
+    "answer": true
+  },
+  {
+    "index": 1960,
+    "path": "/home/zfj/dataset/clothing1M/0/81/1715970217,3956306081.jpg",
+    "target": 5,
+    "answer": false
+  },
+  {
+    "index": 19198,
+    "path": "/home/zfj/dataset/clothing1M/7/85/1034591344,1013240785.jpg",
+    "target": 5,
+    "answer": false
+  },
+  {
+    "index": 1211,
+    "path": "/home/zfj/dataset/clothing1M/0/50/2630156532,3948426050.jpg",
+    "target": 5,
+    "answer": false
+  },
+  {
+    "index": 22600,
+    "path": "/home/zfj/dataset/clothing1M/9/19/1955071476,2271099919.jpg",
+    "target": 5,
+    "answer": false
+  },
+  {
+    "index": 15296,
+    "path": "/home/zfj/dataset/clothing1M/6/28/2670062469,2343918628.jpg",
+    "target": 5,
+    "answer": false
+  },
+  {
+    "index": 2175,
+    "path": "/home/zfj/dataset/clothing1M/0/89/4249829010,2594754089.jpg",
+    "target": 5,
+    "answer": true
+  },
+  {
+    "index": 2087,
+    "path": "/home/zfj/dataset/clothing1M/0/86/203772390,4074127086.jpg",
+    "target": 5,
+    "answer": true
+  },
+  {
+    "index": 22706,
+    "path": "/home/zfj/dataset/clothing1M/9/24/1464808415,1777592924.jpg",
+    "target": 5,
+    "answer": true
+  },
+  {
+    "index": 10527,
+    "path": "/home/zfj/dataset/clothing1M/4/35/282710000,10329435.jpg",
+    "target": 5,
+    "answer": false
+  },
+  {
+    "index": 12921,
+    "path": "/home/zfj/dataset/clothing1M/5/33/1208752409,3381705533.jpg",
+    "target": 5,
+    "answer": false
+  },
+  {
+    "index": 21485,
+    "path": "/home/zfj/dataset/clothing1M/8/75/2620789767,2546762875.jpg",
+    "target": 5,
+    "answer": false
+  },
+  {
+    "index": 9242,
+    "path": "/home/zfj/dataset/clothing1M/3/80/2193506186,408191380.jpg",
+    "target": 5,
+    "answer": false
+  },
+  {
+    "index": 13479,
+    "path": "/home/zfj/dataset/clothing1M/5/55/1047503912,2403073555.jpg",
+    "target": 5,
+    "answer": false
+  },
+  {
+    "index": 12483,
+    "path": "/home/zfj/dataset/clothing1M/5/15/309235263,829326515.jpg",
+    "target": 5,
+    "answer": false
+  },
+  {
+    "index": 17079,
+    "path": "/home/zfj/dataset/clothing1M/6/99/305801344,461915699.jpg",
+    "target": 5,
+    "answer": false
+  },
+  {
+    "index": 12413,
+    "path": "/home/zfj/dataset/clothing1M/5/12/4161642498,2807751512.jpg",
+    "target": 5,
+    "answer": false
+  },
+  {
+    "index": 20085,
+    "path": "/home/zfj/dataset/clothing1M/8/20/1369438750,2301686820.jpg",
+    "target": 5,
+    "answer": false
+  },
+  {
+    "index": 4104,
+    "path": "/home/zfj/dataset/clothing1M/1/69/3269230854,528185169.jpg",
+    "target": 5,
+    "answer": false
+  },
+  {
+    "index": 8152,
+    "path": "/home/zfj/dataset/clothing1M/3/35/2739908718,4242607335.jpg",
+    "target": 5,
+    "answer": false
+  },
+  {
+    "index": 21064,
+    "path": "/home/zfj/dataset/clothing1M/8/59/2463875807,913916859.jpg",
+    "target": 5,
+    "answer": true
+  },
+  {
+    "index": 11356,
+    "path": "/home/zfj/dataset/clothing1M/4/69/1029977942,822373469.jpg",
+    "target": 5,
+    "answer": true
+  },
+  {
+    "index": 9037,
+    "path": "/home/zfj/dataset/clothing1M/3/71/3488493041,3105714371.jpg",
+    "target": 5,
+    "answer": false
+  },
+  {
+    "index": 6050,
+    "path": "/home/zfj/dataset/clothing1M/2/49/1136155858,2075238249.jpg",
+    "target": 5,
+    "answer": false
+  },
+  {
+    "index": 3090,
+    "path": "/home/zfj/dataset/clothing1M/1/27/3842249586,2406719127.jpg",
+    "target": 5,
+    "answer": true
+  },
+  {
+    "index": 14379,
+    "path": "/home/zfj/dataset/clothing1M/5/91/1062172323,1104162591.jpg",
+    "target": 5,
+    "answer": true
+  },
+  {
+    "index": 1149,
+    "path": "/home/zfj/dataset/clothing1M/0/47/2888435190,2056791047.jpg",
+    "target": 5,
+    "answer": true
+  },
+  {
+    "index": 15387,
+    "path": "/home/zfj/dataset/clothing1M/6/31/2154430597,297861631.jpg",
+    "target": 5,
+    "answer": true
+  },
+  {
+    "index": 19888,
+    "path": "/home/zfj/dataset/clothing1M/8/11/4028890597,3749618811.jpg",
+    "target": 5,
+    "answer": true
+  },
+  {
+    "index": 11828,
+    "path": "/home/zfj/dataset/clothing1M/4/89/333594328,3916919489.jpg",
+    "target": 5,
+    "answer": true
+  },
+  {
+    "index": 9252,
+    "path": "/home/zfj/dataset/clothing1M/3/80/324463808,1647580380.jpg",
+    "target": 6,
+    "answer": false
+  },
+  {
+    "index": 14527,
+    "path": "/home/zfj/dataset/clothing1M/5/98/2135485712,3250533598.jpg",
+    "target": 6,
+    "answer": true
+  },
+  {
+    "index": 20815,
+    "path": "/home/zfj/dataset/clothing1M/8/49/1146241890,3036806849.jpg",
+    "target": 6,
+    "answer": false
+  },
+  {
+    "index": 2558,
+    "path": "/home/zfj/dataset/clothing1M/1/05/2535079041,290082105.jpg",
+    "target": 6,
+    "answer": false
+  },
+  {
+    "index": 18398,
+    "path": "/home/zfj/dataset/clothing1M/7/55/1119564096,269634755.jpg",
+    "target": 6,
+    "answer": false
+  },
+  {
+    "index": 3522,
+    "path": "/home/zfj/dataset/clothing1M/1/46/1188472247,331916146.jpg",
+    "target": 6,
+    "answer": false
+  },
+  {
+    "index": 13587,
+    "path": "/home/zfj/dataset/clothing1M/5/59/1886594176,3446575559.jpg",
+    "target": 6,
+    "answer": false
+  },
+  {
+    "index": 8235,
+    "path": "/home/zfj/dataset/clothing1M/3/39/1549457684,3529664339.jpg",
+    "target": 6,
+    "answer": false
+  },
+  {
+    "index": 11698,
+    "path": "/home/zfj/dataset/clothing1M/4/83/3840161509,2482633483.jpg",
+    "target": 6,
+    "answer": false
+  },
+  {
+    "index": 4349,
+    "path": "/home/zfj/dataset/clothing1M/1/80/3828930276,963022180.jpg",
+    "target": 6,
+    "answer": false
+  },
+  {
+    "index": 2548,
+    "path": "/home/zfj/dataset/clothing1M/1/04/931560325,2187390104.jpg",
+    "target": 6,
+    "answer": false
+  },
+  {
+    "index": 10447,
+    "path": "/home/zfj/dataset/clothing1M/4/32/1074673849,1492788432.jpg",
+    "target": 6,
+    "answer": false
+  },
+  {
+    "index": 6871,
+    "path": "/home/zfj/dataset/clothing1M/2/82/532532473,1776916282.jpg",
+    "target": 6,
+    "answer": false
+  },
+  {
+    "index": 23018,
+    "path": "/home/zfj/dataset/clothing1M/9/36/4122885633,1453666936.jpg",
+    "target": 6,
+    "answer": false
+  },
+  {
+    "index": 1666,
+    "path": "/home/zfj/dataset/clothing1M/0/69/2574830976,560304069.jpg",
+    "target": 6,
+    "answer": false
+  },
+  {
+    "index": 16288,
+    "path": "/home/zfj/dataset/clothing1M/6/66/3195528349,2279145666.jpg",
+    "target": 6,
+    "answer": false
+  },
+  {
+    "index": 4078,
+    "path": "/home/zfj/dataset/clothing1M/1/68/641391410,3500844168.jpg",
+    "target": 6,
+    "answer": false
+  },
+  {
+    "index": 4359,
+    "path": "/home/zfj/dataset/clothing1M/1/81/17466650,4283624181.jpg",
+    "target": 6,
+    "answer": false
+  },
+  {
+    "index": 19854,
+    "path": "/home/zfj/dataset/clothing1M/8/10/784591804,1488918810.jpg",
+    "target": 6,
+    "answer": false
+  },
+  {
+    "index": 18116,
+    "path": "/home/zfj/dataset/clothing1M/7/43/3588960217,1188994743.jpg",
+    "target": 6,
+    "answer": false
+  },
+  {
+    "index": 7166,
+    "path": "/home/zfj/dataset/clothing1M/2/95/408588546,2068683295.jpg",
+    "target": 6,
+    "answer": false
+  },
+  {
+    "index": 17005,
+    "path": "/home/zfj/dataset/clothing1M/6/96/2199417647,1873156696.jpg",
+    "target": 6,
+    "answer": false
+  },
+  {
+    "index": 11129,
+    "path": "/home/zfj/dataset/clothing1M/4/60/2942558645,3153661460.jpg",
+    "target": 6,
+    "answer": false
+  },
+  {
+    "index": 3577,
+    "path": "/home/zfj/dataset/clothing1M/1/48/2182444053,415646148.jpg",
+    "target": 6,
+    "answer": false
+  },
+  {
+    "index": 1355,
+    "path": "/home/zfj/dataset/clothing1M/0/56/389406673,1178759056.jpg",
+    "target": 6,
+    "answer": false
+  },
+  {
+    "index": 6824,
+    "path": "/home/zfj/dataset/clothing1M/2/81/1413186582,4204605281.jpg",
+    "target": 6,
+    "answer": false
+  },
+  {
+    "index": 1602,
+    "path": "/home/zfj/dataset/clothing1M/0/66/3553883877,1011996066.jpg",
+    "target": 6,
+    "answer": false
+  },
+  {
+    "index": 21833,
+    "path": "/home/zfj/dataset/clothing1M/8/89/845441658,1833440889.jpg",
+    "target": 6,
+    "answer": false
+  },
+  {
+    "index": 15014,
+    "path": "/home/zfj/dataset/clothing1M/6/18/1834155737,63324618.jpg",
+    "target": 6,
+    "answer": false
+  },
+  {
+    "index": 6971,
+    "path": "/home/zfj/dataset/clothing1M/2/87/1039472407,3085420287.jpg",
+    "target": 6,
+    "answer": false
+  },
+  {
+    "index": 13871,
+    "path": "/home/zfj/dataset/clothing1M/5/71/1656667480,3171029571.jpg",
+    "target": 6,
+    "answer": false
+  },
+  {
+    "index": 4372,
+    "path": "/home/zfj/dataset/clothing1M/1/81/3554759351,872991181.jpg",
+    "target": 6,
+    "answer": false
+  },
+  {
+    "index": 12122,
+    "path": "/home/zfj/dataset/clothing1M/5/00/2332885721,2920314500.jpg",
+    "target": 6,
+    "answer": false
+  },
+  {
+    "index": 24349,
+    "path": "/home/zfj/dataset/clothing1M/9/90/1153365100,1576664990.jpg",
+    "target": 6,
+    "answer": false
+  },
+  {
+    "index": 2080,
+    "path": "/home/zfj/dataset/clothing1M/0/86/1113160913,210950086.jpg",
+    "target": 6,
+    "answer": false
+  },
+  {
+    "index": 7462,
+    "path": "/home/zfj/dataset/clothing1M/3/08/2249962896,148496308.jpg",
+    "target": 7,
+    "answer": true
+  },
+  {
+    "index": 1714,
+    "path": "/home/zfj/dataset/clothing1M/0/71/2589884364,393779071.jpg",
+    "target": 7,
+    "answer": true
+  },
+  {
+    "index": 8773,
+    "path": "/home/zfj/dataset/clothing1M/3/60/2830491421,357092360.jpg",
+    "target": 7,
+    "answer": true
+  },
+  {
+    "index": 13540,
+    "path": "/home/zfj/dataset/clothing1M/5/57/2712538251,1976487557.jpg",
+    "target": 7,
+    "answer": true
+  },
+  {
+    "index": 8888,
+    "path": "/home/zfj/dataset/clothing1M/3/65/1897939000,1204505365.jpg",
+    "target": 7,
+    "answer": true
+  },
+  {
+    "index": 11340,
+    "path": "/home/zfj/dataset/clothing1M/4/68/3584407305,1984582468.jpg",
+    "target": 7,
+    "answer": true
+  },
+  {
+    "index": 21994,
+    "path": "/home/zfj/dataset/clothing1M/8/95/6928078,4176234895.jpg",
+    "target": 7,
+    "answer": true
+  },
+  {
+    "index": 6187,
+    "path": "/home/zfj/dataset/clothing1M/2/54/372701718,4075585254.jpg",
+    "target": 7,
+    "answer": true
+  },
+  {
+    "index": 18852,
+    "path": "/home/zfj/dataset/clothing1M/7/72/2863396878,3512443772.jpg",
+    "target": 7,
+    "answer": true
+  },
+  {
+    "index": 14539,
+    "path": "/home/zfj/dataset/clothing1M/5/98/994105085,4193568598.jpg",
+    "target": 7,
+    "answer": true
+  },
+  {
+    "index": 10758,
+    "path": "/home/zfj/dataset/clothing1M/4/46/2090519379,3501266446.jpg",
+    "target": 7,
+    "answer": true
+  },
+  {
+    "index": 3865,
+    "path": "/home/zfj/dataset/clothing1M/1/60/2784259635,1051798160.jpg",
+    "target": 7,
+    "answer": true
+  },
+  {
+    "index": 19246,
+    "path": "/home/zfj/dataset/clothing1M/7/87/1072337438,3726111787.jpg",
+    "target": 7,
+    "answer": true
+  },
+  {
+    "index": 4324,
+    "path": "/home/zfj/dataset/clothing1M/1/79/3449166678,328513179.jpg",
+    "target": 7,
+    "answer": true
+  },
+  {
+    "index": 24180,
+    "path": "/home/zfj/dataset/clothing1M/9/82/3275000146,1492444982.jpg",
+    "target": 7,
+    "answer": true
+  },
+  {
+    "index": 19022,
+    "path": "/home/zfj/dataset/clothing1M/7/78/2022372889,611926778.jpg",
+    "target": 7,
+    "answer": true
+  },
+  {
+    "index": 20548,
+    "path": "/home/zfj/dataset/clothing1M/8/38/3013082945,1835146838.jpg",
+    "target": 7,
+    "answer": true
+  },
+  {
+    "index": 18412,
+    "path": "/home/zfj/dataset/clothing1M/7/55/3224376055,4035051755.jpg",
+    "target": 7,
+    "answer": true
+  },
+  {
+    "index": 16958,
+    "path": "/home/zfj/dataset/clothing1M/6/93/3474120152,2636505693.jpg",
+    "target": 7,
+    "answer": true
+  },
+  {
+    "index": 2298,
+    "path": "/home/zfj/dataset/clothing1M/0/94/3400269590,2106457094.jpg",
+    "target": 7,
+    "answer": true
+  },
+  {
+    "index": 11738,
+    "path": "/home/zfj/dataset/clothing1M/4/85/3197840294,3223638485.jpg",
+    "target": 7,
+    "answer": false
+  },
+  {
+    "index": 11890,
+    "path": "/home/zfj/dataset/clothing1M/4/92/15790000,3920966492.jpg",
+    "target": 7,
+    "answer": false
+  },
+  {
+    "index": 6857,
+    "path": "/home/zfj/dataset/clothing1M/2/82/1486548180,34272282.jpg",
+    "target": 7,
+    "answer": false
+  },
+  {
+    "index": 2011,
+    "path": "/home/zfj/dataset/clothing1M/0/83/2337234310,4194015083.jpg",
+    "target": 7,
+    "answer": false
+  },
+  {
+    "index": 1204,
+    "path": "/home/zfj/dataset/clothing1M/0/50/1711746387,2938444050.jpg",
+    "target": 7,
+    "answer": false
+  },
+  {
+    "index": 20809,
+    "path": "/home/zfj/dataset/clothing1M/8/48/4199519005,2373876848.jpg",
+    "target": 7,
+    "answer": true
+  },
+  {
+    "index": 19461,
+    "path": "/home/zfj/dataset/clothing1M/7/96/1203088738,2148511796.jpg",
+    "target": 7,
+    "answer": true
+  },
+  {
+    "index": 14423,
+    "path": "/home/zfj/dataset/clothing1M/5/93/1120402705,121826593.jpg",
+    "target": 7,
+    "answer": true
+  },
+  {
+    "index": 21640,
+    "path": "/home/zfj/dataset/clothing1M/8/81/2837050742,1127599881.jpg",
+    "target": 7,
+    "answer": true
+  },
+  {
+    "index": 4161,
+    "path": "/home/zfj/dataset/clothing1M/1/71/8345461,205840171.jpg",
+    "target": 7,
+    "answer": true
+  },
+  {
+    "index": 11425,
+    "path": "/home/zfj/dataset/clothing1M/4/72/1449548637,121562472.jpg",
+    "target": 7,
+    "answer": true
+  },
+  {
+    "index": 7435,
+    "path": "/home/zfj/dataset/clothing1M/3/07/1791053467,2632555307.jpg",
+    "target": 7,
+    "answer": true
+  },
+  {
+    "index": 24538,
+    "path": "/home/zfj/dataset/clothing1M/9/96/3045868635,3346373996.jpg",
+    "target": 7,
+    "answer": true
+  },
+  {
+    "index": 23132,
+    "path": "/home/zfj/dataset/clothing1M/9/40/804463299,1516171940.jpg",
+    "target": 7,
+    "answer": true
+  },
+  {
+    "index": 20402,
+    "path": "/home/zfj/dataset/clothing1M/8/32/3234019094,2363233832.jpg",
+    "target": 7,
+    "answer": true
+  },
+  {
+    "index": 8971,
+    "path": "/home/zfj/dataset/clothing1M/3/68/3689438952,169725368.jpg",
+    "target": 7,
+    "answer": true
+  },
+  {
+    "index": 17073,
+    "path": "/home/zfj/dataset/clothing1M/6/99/2186222354,2088925699.jpg",
+    "target": 7,
+    "answer": true
+  },
+  {
+    "index": 5124,
+    "path": "/home/zfj/dataset/clothing1M/2/12/2443100344,1786171212.jpg",
+    "target": 7,
+    "answer": true
+  },
+  {
+    "index": 14190,
+    "path": "/home/zfj/dataset/clothing1M/5/83/96119006,9718583.jpg",
+    "target": 7,
+    "answer": true
+  },
+  {
+    "index": 12404,
+    "path": "/home/zfj/dataset/clothing1M/5/12/3036665925,1881939512.jpg",
+    "target": 7,
+    "answer": true
+  },
+  {
+    "index": 10697,
+    "path": "/home/zfj/dataset/clothing1M/4/43/1033906612,2324871443.jpg",
+    "target": 7,
+    "answer": true
+  },
+  {
+    "index": 14729,
+    "path": "/home/zfj/dataset/clothing1M/6/06/2308674854,1463832606.jpg",
+    "target": 7,
+    "answer": true
+  },
+  {
+    "index": 12217,
+    "path": "/home/zfj/dataset/clothing1M/5/04/3570033301,2899260504.jpg",
+    "target": 7,
+    "answer": true
+  },
+  {
+    "index": 151,
+    "path": "/home/zfj/dataset/clothing1M/0/06/1586351242,951889006.jpg",
+    "target": 7,
+    "answer": true
+  },
+  {
+    "index": 18797,
+    "path": "/home/zfj/dataset/clothing1M/7/70/3293380392,3292039770.jpg",
+    "target": 7,
+    "answer": true
+  },
+  {
+    "index": 12137,
+    "path": "/home/zfj/dataset/clothing1M/5/01/1555910998,1444851501.jpg",
+    "target": 7,
+    "answer": true
+  },
+  {
+    "index": 5982,
+    "path": "/home/zfj/dataset/clothing1M/2/45/3675627280,3441101245.jpg",
+    "target": 7,
+    "answer": true
+  },
+  {
+    "index": 7801,
+    "path": "/home/zfj/dataset/clothing1M/3/21/1185674375,4065069321.jpg",
+    "target": 7,
+    "answer": true
+  },
+  {
+    "index": 6502,
+    "path": "/home/zfj/dataset/clothing1M/2/67/1801062788,938740267.jpg",
+    "target": 7,
+    "answer": true
+  },
+  {
+    "index": 23083,
+    "path": "/home/zfj/dataset/clothing1M/9/38/99094548,2147526938.jpg",
+    "target": 7,
+    "answer": true
+  },
+  {
+    "index": 23823,
+    "path": "/home/zfj/dataset/clothing1M/9/68/2703311116,1759651968.jpg",
+    "target": 8,
+    "answer": true
+  },
+  {
+    "index": 19229,
+    "path": "/home/zfj/dataset/clothing1M/7/86/2556230614,468702786.jpg",
+    "target": 8,
+    "answer": true
+  },
+  {
+    "index": 11323,
+    "path": "/home/zfj/dataset/clothing1M/4/67/3783831676,864940467.jpg",
+    "target": 8,
+    "answer": true
+  },
+  {
+    "index": 7966,
+    "path": "/home/zfj/dataset/clothing1M/3/27/1617611742,3601087327.jpg",
+    "target": 8,
+    "answer": true
+  },
+  {
+    "index": 6392,
+    "path": "/home/zfj/dataset/clothing1M/2/63/1885060794,2888260263.jpg",
+    "target": 8,
+    "answer": true
+  },
+  {
+    "index": 10560,
+    "path": "/home/zfj/dataset/clothing1M/4/36/3607476491,2512154436.jpg",
+    "target": 8,
+    "answer": true
+  },
+  {
+    "index": 12097,
+    "path": "/home/zfj/dataset/clothing1M/4/99/3177693562,621894499.jpg",
+    "target": 8,
+    "answer": true
+  },
+  {
+    "index": 12598,
+    "path": "/home/zfj/dataset/clothing1M/5/19/2617765126,2899750519.jpg",
+    "target": 8,
+    "answer": false
+  },
+  {
+    "index": 8406,
+    "path": "/home/zfj/dataset/clothing1M/3/45/3321340019,1970342345.jpg",
+    "target": 8,
+    "answer": true
+  },
+  {
+    "index": 24272,
+    "path": "/home/zfj/dataset/clothing1M/9/86/38413020,763422986.jpg",
+    "target": 8,
+    "answer": false
+  },
+  {
+    "index": 8764,
+    "path": "/home/zfj/dataset/clothing1M/3/60/1984392578,1773447360.jpg",
+    "target": 8,
+    "answer": true
+  },
+  {
+    "index": 3313,
+    "path": "/home/zfj/dataset/clothing1M/1/37/702766763,2843354137.jpg",
+    "target": 8,
+    "answer": true
+  },
+  {
+    "index": 19956,
+    "path": "/home/zfj/dataset/clothing1M/8/14/1850313626,2007739814.jpg",
+    "target": 8,
+    "answer": true
+  },
+  {
+    "index": 21533,
+    "path": "/home/zfj/dataset/clothing1M/8/77/1184744378,4185590877.jpg",
+    "target": 8,
+    "answer": true
+  },
+  {
+    "index": 17062,
+    "path": "/home/zfj/dataset/clothing1M/6/98/3514043325,78058698.jpg",
+    "target": 8,
+    "answer": true
+  },
+  {
+    "index": 18876,
+    "path": "/home/zfj/dataset/clothing1M/7/73/2305433965,4084354773.jpg",
+    "target": 9,
+    "answer": true
+  },
+  {
+    "index": 4551,
+    "path": "/home/zfj/dataset/clothing1M/1/89/1147242746,3983178189.jpg",
+    "target": 9,
+    "answer": true
+  },
+  {
+    "index": 21478,
+    "path": "/home/zfj/dataset/clothing1M/8/75/1578564606,2561857875.jpg",
+    "target": 9,
+    "answer": false
+  },
+  {
+    "index": 19034,
+    "path": "/home/zfj/dataset/clothing1M/7/78/3903128464,2082815778.jpg",
+    "target": 9,
+    "answer": true
+  },
+  {
+    "index": 13285,
+    "path": "/home/zfj/dataset/clothing1M/5/47/2549589215,3868802547.jpg",
+    "target": 9,
+    "answer": true
+  },
+  {
+    "index": 23561,
+    "path": "/home/zfj/dataset/clothing1M/9/56/3570113874,840328956.jpg",
+    "target": 9,
+    "answer": true
+  },
+  {
+    "index": 15038,
+    "path": "/home/zfj/dataset/clothing1M/6/19/1136022277,2461080619.jpg",
+    "target": 9,
+    "answer": true
+  },
+  {
+    "index": 4582,
+    "path": "/home/zfj/dataset/clothing1M/1/90/2289714895,2294446190.jpg",
+    "target": 9,
+    "answer": true
+  },
+  {
+    "index": 23279,
+    "path": "/home/zfj/dataset/clothing1M/9/46/146920412,3494812946.jpg",
+    "target": 9,
+    "answer": true
+  },
+  {
+    "index": 19991,
+    "path": "/home/zfj/dataset/clothing1M/8/15/4202548701,4187216815.jpg",
+    "target": 9,
+    "answer": true
+  },
+  {
+    "index": 15549,
+    "path": "/home/zfj/dataset/clothing1M/6/37/60746336,381268637.jpg",
+    "target": 9,
+    "answer": true
+  },
+  {
+    "index": 20230,
+    "path": "/home/zfj/dataset/clothing1M/8/25/3580629639,1133371825.jpg",
+    "target": 9,
+    "answer": true
+  },
+  {
+    "index": 21803,
+    "path": "/home/zfj/dataset/clothing1M/8/88/3561298632,3992678888.jpg",
+    "target": 9,
+    "answer": false
+  },
+  {
+    "index": 9554,
+    "path": "/home/zfj/dataset/clothing1M/3/93/523764963,473382393.jpg",
+    "target": 9,
+    "answer": true
+  },
+  {
+    "index": 2378,
+    "path": "/home/zfj/dataset/clothing1M/0/97/3613098634,3226780097.jpg",
+    "target": 9,
+    "answer": false
+  },
+  {
+    "index": 13701,
+    "path": "/home/zfj/dataset/clothing1M/5/64/3541599033,1766374564.jpg",
+    "target": 9,
+    "answer": true
+  },
+  {
+    "index": 23157,
+    "path": "/home/zfj/dataset/clothing1M/9/42/1249966479,4231487942.jpg",
+    "target": 9,
+    "answer": true
+  },
+  {
+    "index": 191,
+    "path": "/home/zfj/dataset/clothing1M/0/08/13563003,2437455008.jpg",
+    "target": 9,
+    "answer": true
+  },
+  {
+    "index": 589,
+    "path": "/home/zfj/dataset/clothing1M/0/24/4031176397,544377024.jpg",
+    "target": 9,
+    "answer": false
+  },
+  {
+    "index": 16167,
+    "path": "/home/zfj/dataset/clothing1M/6/62/1230748799,1768572662.jpg",
+    "target": 9,
+    "answer": false
+  },
+  {
+    "index": 7414,
+    "path": "/home/zfj/dataset/clothing1M/3/06/1808425601,903709306.jpg",
+    "target": 9,
+    "answer": true
+  },
+  {
+    "index": 20081,
+    "path": "/home/zfj/dataset/clothing1M/8/19/826719183,2589955819.jpg",
+    "target": 9,
+    "answer": true
+  },
+  {
+    "index": 15777,
+    "path": "/home/zfj/dataset/clothing1M/6/46/3100544901,3029193646.jpg",
+    "target": 9,
+    "answer": false
+  },
+  {
+    "index": 9089,
+    "path": "/home/zfj/dataset/clothing1M/3/74/2379209700,2213894374.jpg",
+    "target": 9,
+    "answer": true
+  },
+  {
+    "index": 3547,
+    "path": "/home/zfj/dataset/clothing1M/1/47/2171122965,1266752147.jpg",
+    "target": 9,
+    "answer": true
+  },
+  {
+    "index": 8485,
+    "path": "/home/zfj/dataset/clothing1M/3/49/178946421,129276349.jpg",
+    "target": 9,
+    "answer": false
+  },
+  {
+    "index": 1988,
+    "path": "/home/zfj/dataset/clothing1M/0/82/3234456575,646328082.jpg",
+    "target": 9,
+    "answer": true
+  },
+  {
+    "index": 12170,
+    "path": "/home/zfj/dataset/clothing1M/5/02/3573412392,669299502.jpg",
+    "target": 9,
+    "answer": false
+  },
+  {
+    "index": 21028,
+    "path": "/home/zfj/dataset/clothing1M/8/57/618191896,496841857.jpg",
+    "target": 9,
+    "answer": true
+  },
+  {
+    "index": 7369,
+    "path": "/home/zfj/dataset/clothing1M/3/04/2538588460,165173304.jpg",
+    "target": 9,
+    "answer": true
+  },
+  {
+    "index": 1998,
+    "path": "/home/zfj/dataset/clothing1M/0/83/1151882700,3032481083.jpg",
+    "target": 9,
+    "answer": true
+  },
+  {
+    "index": 7486,
+    "path": "/home/zfj/dataset/clothing1M/3/09/2558376193,3720390309.jpg",
+    "target": 9,
+    "answer": true
+  },
+  {
+    "index": 799,
+    "path": "/home/zfj/dataset/clothing1M/0/33/3261632116,3304692033.jpg",
+    "target": 9,
+    "answer": true
+  },
+  {
+    "index": 3741,
+    "path": "/home/zfj/dataset/clothing1M/1/55/1302033695,3168115155.jpg",
+    "target": 9,
+    "answer": true
+  },
+  {
+    "index": 2266,
+    "path": "/home/zfj/dataset/clothing1M/0/93/2370385887,2843459093.jpg",
+    "target": 9,
+    "answer": true
+  },
+  {
+    "index": 13769,
+    "path": "/home/zfj/dataset/clothing1M/5/67/1531891406,2549364567.jpg",
+    "target": 9,
+    "answer": false
+  },
+  {
+    "index": 9103,
+    "path": "/home/zfj/dataset/clothing1M/3/74/3903338635,3729162374.jpg",
+    "target": 9,
+    "answer": true
+  },
+  {
+    "index": 10832,
+    "path": "/home/zfj/dataset/clothing1M/4/49/1638361869,1571539449.jpg",
+    "target": 9,
+    "answer": false
+  },
+  {
+    "index": 6836,
+    "path": "/home/zfj/dataset/clothing1M/2/81/2503543914,1555800281.jpg",
+    "target": 9,
+    "answer": true
+  },
+  {
+    "index": 22905,
+    "path": "/home/zfj/dataset/clothing1M/9/32/12602717,959679932.jpg",
+    "target": 9,
+    "answer": true
+  },
+  {
+    "index": 4823,
+    "path": "/home/zfj/dataset/clothing1M/2/00/3871808381,1557345200.jpg",
+    "target": 10,
+    "answer": false
+  },
+  {
+    "index": 21637,
+    "path": "/home/zfj/dataset/clothing1M/8/81/2398935634,3232329881.jpg",
+    "target": 10,
+    "answer": false
+  },
+  {
+    "index": 21598,
+    "path": "/home/zfj/dataset/clothing1M/8/79/3482072805,527508879.jpg",
+    "target": 10,
+    "answer": false
+  },
+  {
+    "index": 23004,
+    "path": "/home/zfj/dataset/clothing1M/9/36/2398195069,323018936.jpg",
+    "target": 10,
+    "answer": true
+  },
+  {
+    "index": 14608,
+    "path": "/home/zfj/dataset/clothing1M/6/01/3580368939,3252169601.jpg",
+    "target": 10,
+    "answer": false
+  },
+  {
+    "index": 20029,
+    "path": "/home/zfj/dataset/clothing1M/8/17/3257425073,2208377817.jpg",
+    "target": 10,
+    "answer": false
+  },
+  {
+    "index": 12694,
+    "path": "/home/zfj/dataset/clothing1M/5/23/247239673,3247402523.jpg",
+    "target": 10,
+    "answer": true
+  },
+  {
+    "index": 2284,
+    "path": "/home/zfj/dataset/clothing1M/0/94/1547223701,1055266094.jpg",
+    "target": 10,
+    "answer": false
+  },
+  {
+    "index": 2366,
+    "path": "/home/zfj/dataset/clothing1M/0/97/2524964756,1948428097.jpg",
+    "target": 10,
+    "answer": true
+  },
+  {
+    "index": 7418,
+    "path": "/home/zfj/dataset/clothing1M/3/06/2650820308,3099479306.jpg",
+    "target": 10,
+    "answer": true
+  },
+  {
+    "index": 21348,
+    "path": "/home/zfj/dataset/clothing1M/8/70/3629924674,3632946870.jpg",
+    "target": 10,
+    "answer": true
+  },
+  {
+    "index": 16936,
+    "path": "/home/zfj/dataset/clothing1M/6/92/2833031869,2015430692.jpg",
+    "target": 10,
+    "answer": true
+  },
+  {
+    "index": 19893,
+    "path": "/home/zfj/dataset/clothing1M/8/11/884482904,494159811.jpg",
+    "target": 10,
+    "answer": false
+  },
+  {
+    "index": 16950,
+    "path": "/home/zfj/dataset/clothing1M/6/93/1764651665,1061370693.jpg",
+    "target": 10,
+    "answer": true
+  },
+  {
+    "index": 10417,
+    "path": "/home/zfj/dataset/clothing1M/4/30/760520583,47372430.jpg",
+    "target": 10,
+    "answer": false
+  },
+  {
+    "index": 23348,
+    "path": "/home/zfj/dataset/clothing1M/9/49/1211995124,3497697949.jpg",
+    "target": 10,
+    "answer": true
+  },
+  {
+    "index": 22883,
+    "path": "/home/zfj/dataset/clothing1M/9/31/1905943656,1076562931.jpg",
+    "target": 10,
+    "answer": true
+  },
+  {
+    "index": 22140,
+    "path": "/home/zfj/dataset/clothing1M/9/01/643505082,6738901.jpg",
+    "target": 10,
+    "answer": true
+  },
+  {
+    "index": 6305,
+    "path": "/home/zfj/dataset/clothing1M/2/60/102601704,108785260.jpg",
+    "target": 10,
+    "answer": true
+  },
+  {
+    "index": 10917,
+    "path": "/home/zfj/dataset/clothing1M/4/52/3650267090,361176452.jpg",
+    "target": 10,
+    "answer": true
+  },
+  {
+    "index": 3725,
+    "path": "/home/zfj/dataset/clothing1M/1/54/1653327843,3784256154.jpg",
+    "target": 10,
+    "answer": true
+  },
+  {
+    "index": 4034,
+    "path": "/home/zfj/dataset/clothing1M/1/67/1772164684,4081381167.jpg",
+    "target": 10,
+    "answer": true
+  },
+  {
+    "index": 13761,
+    "path": "/home/zfj/dataset/clothing1M/5/66/3909592222,2613368566.jpg",
+    "target": 10,
+    "answer": true
+  },
+  {
+    "index": 17180,
+    "path": "/home/zfj/dataset/clothing1M/7/03/4269427335,2027009703.jpg",
+    "target": 10,
+    "answer": true
+  },
+  {
+    "index": 22238,
+    "path": "/home/zfj/dataset/clothing1M/9/05/3025065566,2676909905.jpg",
+    "target": 10,
+    "answer": true
+  },
+  {
+    "index": 9220,
+    "path": "/home/zfj/dataset/clothing1M/3/79/2448323447,1252240379.jpg",
+    "target": 10,
+    "answer": true
+  },
+  {
+    "index": 20914,
+    "path": "/home/zfj/dataset/clothing1M/8/52/2562756653,513779852.jpg",
+    "target": 10,
+    "answer": true
+  },
+  {
+    "index": 5403,
+    "path": "/home/zfj/dataset/clothing1M/2/23/2592311776,1252511223.jpg",
+    "target": 10,
+    "answer": true
+  },
+  {
+    "index": 9697,
+    "path": "/home/zfj/dataset/clothing1M/4/00/2758030775,282939400.jpg",
+    "target": 10,
+    "answer": false
+  },
+  {
+    "index": 14772,
+    "path": "/home/zfj/dataset/clothing1M/6/08/1582862313,260531608.jpg",
+    "target": 10,
+    "answer": true
+  },
+  {
+    "index": 19751,
+    "path": "/home/zfj/dataset/clothing1M/8/07/2157959377,2438257807.jpg",
+    "target": 11,
+    "answer": true
+  },
+  {
+    "index": 13985,
+    "path": "/home/zfj/dataset/clothing1M/5/75/3440446500,3051542575.jpg",
+    "target": 11,
+    "answer": true
+  },
+  {
+    "index": 14944,
+    "path": "/home/zfj/dataset/clothing1M/6/15/3617227,841748615.jpg",
+    "target": 11,
+    "answer": true
+  },
+  {
+    "index": 896,
+    "path": "/home/zfj/dataset/clothing1M/0/37/1839585844,3713624037.jpg",
+    "target": 11,
+    "answer": true
+  },
+  {
+    "index": 3098,
+    "path": "/home/zfj/dataset/clothing1M/1/27/872044717,1414597127.jpg",
+    "target": 11,
+    "answer": true
+  },
+  {
+    "index": 13158,
+    "path": "/home/zfj/dataset/clothing1M/5/42/4245441378,1941927542.jpg",
+    "target": 11,
+    "answer": true
+  },
+  {
+    "index": 23108,
+    "path": "/home/zfj/dataset/clothing1M/9/39/470281828,3509609939.jpg",
+    "target": 11,
+    "answer": true
+  },
+  {
+    "index": 6301,
+    "path": "/home/zfj/dataset/clothing1M/2/59/4084964368,834077259.jpg",
+    "target": 11,
+    "answer": true
+  },
+  {
+    "index": 9309,
+    "path": "/home/zfj/dataset/clothing1M/3/83/2982029759,891137383.jpg",
+    "target": 11,
+    "answer": true
+  },
+  {
+    "index": 4543,
+    "path": "/home/zfj/dataset/clothing1M/1/88/2225821988,1420092188.jpg",
+    "target": 11,
+    "answer": true
+  },
+  {
+    "index": 24167,
+    "path": "/home/zfj/dataset/clothing1M/9/82/1410524010,953544982.jpg",
+    "target": 11,
+    "answer": true
+  },
+  {
+    "index": 11678,
+    "path": "/home/zfj/dataset/clothing1M/4/82/589066277,2445038482.jpg",
+    "target": 11,
+    "answer": true
+  },
+  {
+    "index": 5867,
+    "path": "/home/zfj/dataset/clothing1M/2/41/355197067,2934825241.jpg",
+    "target": 11,
+    "answer": true
+  },
+  {
+    "index": 23360,
+    "path": "/home/zfj/dataset/clothing1M/9/49/279186273,545301949.jpg",
+    "target": 11,
+    "answer": true
+  },
+  {
+    "index": 8042,
+    "path": "/home/zfj/dataset/clothing1M/3/30/1878934436,3513585330.jpg",
+    "target": 11,
+    "answer": true
+  },
+  {
+    "index": 24239,
+    "path": "/home/zfj/dataset/clothing1M/9/85/2732248308,2691674985.jpg",
+    "target": 11,
+    "answer": true
+  },
+  {
+    "index": 2603,
+    "path": "/home/zfj/dataset/clothing1M/1/07/1278423497,2398414107.jpg",
+    "target": 11,
+    "answer": false
+  },
+  {
+    "index": 15711,
+    "path": "/home/zfj/dataset/clothing1M/6/44/1073166582,1594289644.jpg",
+    "target": 11,
+    "answer": false
+  },
+  {
+    "index": 17401,
+    "path": "/home/zfj/dataset/clothing1M/7/14/1194703463,2984216714.jpg",
+    "target": 11,
+    "answer": true
+  },
+  {
+    "index": 23067,
+    "path": "/home/zfj/dataset/clothing1M/9/38/2932282700,3445625938.jpg",
+    "target": 11,
+    "answer": false
+  },
+  {
+    "index": 18479,
+    "path": "/home/zfj/dataset/clothing1M/7/58/2778336459,183083758.jpg",
+    "target": 11,
+    "answer": true
+  },
+  {
+    "index": 5231,
+    "path": "/home/zfj/dataset/clothing1M/2/17/1595686413,3596259217.jpg",
+    "target": 11,
+    "answer": false
+  },
+  {
+    "index": 8500,
+    "path": "/home/zfj/dataset/clothing1M/3/49/3738864780,739221349.jpg",
+    "target": 11,
+    "answer": false
+  },
+  {
+    "index": 10449,
+    "path": "/home/zfj/dataset/clothing1M/4/32/1146585600,1546142432.jpg",
+    "target": 11,
+    "answer": true
+  },
+  {
+    "index": 17712,
+    "path": "/home/zfj/dataset/clothing1M/7/26/3319149746,3427680726.jpg",
+    "target": 11,
+    "answer": true
+  },
+  {
+    "index": 18515,
+    "path": "/home/zfj/dataset/clothing1M/7/60/1309786521,1262406760.jpg",
+    "target": 12,
+    "answer": true
+  },
+  {
+    "index": 7228,
+    "path": "/home/zfj/dataset/clothing1M/2/98/3556538334,1840963298.jpg",
+    "target": 12,
+    "answer": true
+  },
+  {
+    "index": 2849,
+    "path": "/home/zfj/dataset/clothing1M/1/16/580614840,1724021116.jpg",
+    "target": 12,
+    "answer": false
+  },
+  {
+    "index": 1304,
+    "path": "/home/zfj/dataset/clothing1M/0/54/3153293925,4054388054.jpg",
+    "target": 12,
+    "answer": true
+  },
+  {
+    "index": 4388,
+    "path": "/home/zfj/dataset/clothing1M/1/82/3049515929,2375015182.jpg",
+    "target": 12,
+    "answer": false
+  },
+  {
+    "index": 13795,
+    "path": "/home/zfj/dataset/clothing1M/5/68/1797371865,3786427568.jpg",
+    "target": 12,
+    "answer": true
+  },
+  {
+    "index": 17025,
+    "path": "/home/zfj/dataset/clothing1M/6/97/1695404287,370979697.jpg",
+    "target": 12,
+    "answer": true
+  },
+  {
+    "index": 1638,
+    "path": "/home/zfj/dataset/clothing1M/0/68/2503075741,466996068.jpg",
+    "target": 12,
+    "answer": true
+  },
+  {
+    "index": 20994,
+    "path": "/home/zfj/dataset/clothing1M/8/56/2142199276,1955355856.jpg",
+    "target": 12,
+    "answer": true
+  },
+  {
+    "index": 2735,
+    "path": "/home/zfj/dataset/clothing1M/1/11/4100513288,1456641111.jpg",
+    "target": 12,
+    "answer": true
+  },
+  {
+    "index": 660,
+    "path": "/home/zfj/dataset/clothing1M/0/27/2748236133,3472790027.jpg",
+    "target": 12,
+    "answer": false
+  },
+  {
+    "index": 7406,
+    "path": "/home/zfj/dataset/clothing1M/3/05/435659272,783564305.jpg",
+    "target": 12,
+    "answer": true
+  },
+  {
+    "index": 782,
+    "path": "/home/zfj/dataset/clothing1M/0/32/3927540666,1258237032.jpg",
+    "target": 12,
+    "answer": true
+  },
+  {
+    "index": 5222,
+    "path": "/home/zfj/dataset/clothing1M/2/16/3340132832,3800662216.jpg",
+    "target": 12,
+    "answer": true
+  },
+  {
+    "index": 20949,
+    "path": "/home/zfj/dataset/clothing1M/8/54/2177502138,40545854.jpg",
+    "target": 12,
+    "answer": true
+  },
+  {
+    "index": 1284,
+    "path": "/home/zfj/dataset/clothing1M/0/53/4064777812,3808537053.jpg",
+    "target": 13,
+    "answer": false
+  },
+  {
+    "index": 2333,
+    "path": "/home/zfj/dataset/clothing1M/0/96/1209839895,1294573096.jpg",
+    "target": 13,
+    "answer": false
+  },
+  {
+    "index": 17668,
+    "path": "/home/zfj/dataset/clothing1M/7/24/1988584519,3971566724.jpg",
+    "target": 13,
+    "answer": false
+  },
+  {
+    "index": 12315,
+    "path": "/home/zfj/dataset/clothing1M/5/09/1319590460,225456509.jpg",
+    "target": 13,
+    "answer": false
+  },
+  {
+    "index": 17229,
+    "path": "/home/zfj/dataset/clothing1M/7/05/546690788,3246088705.jpg",
+    "target": 13,
+    "answer": false
+  },
+  {
+    "index": 22686,
+    "path": "/home/zfj/dataset/clothing1M/9/23/2428310972,2639696923.jpg",
+    "target": 13,
+    "answer": false
+  },
+  {
+    "index": 10352,
+    "path": "/home/zfj/dataset/clothing1M/4/28/2005193904,275669428.jpg",
+    "target": 13,
+    "answer": true
+  },
+  {
+    "index": 12610,
+    "path": "/home/zfj/dataset/clothing1M/5/19/400937589,573983519.jpg",
+    "target": 13,
+    "answer": false
+  },
+  {
+    "index": 12196,
+    "path": "/home/zfj/dataset/clothing1M/5/03/3455770361,2430029503.jpg",
+    "target": 13,
+    "answer": false
+  },
+  {
+    "index": 20788,
+    "path": "/home/zfj/dataset/clothing1M/8/47/693150632,1130961847.jpg",
+    "target": 13,
+    "answer": true
+  },
+  {
+    "index": 7818,
+    "path": "/home/zfj/dataset/clothing1M/3/21/4061348283,4076987321.jpg",
+    "target": 13,
+    "answer": true
+  },
+  {
+    "index": 13577,
+    "path": "/home/zfj/dataset/clothing1M/5/58/3963617167,4216961558.jpg",
+    "target": 13,
+    "answer": true
+  },
+  {
+    "index": 10732,
+    "path": "/home/zfj/dataset/clothing1M/4/44/3460287367,108808444.jpg",
+    "target": 13,
+    "answer": true
+  },
+  {
+    "index": 23023,
+    "path": "/home/zfj/dataset/clothing1M/9/36/604283736,3269805936.jpg",
+    "target": 13,
+    "answer": true
+  },
+  {
+    "index": 10093,
+    "path": "/home/zfj/dataset/clothing1M/4/17/3583332200,1309421417.jpg",
+    "target": 13,
+    "answer": true
+  },
+  {
+    "index": 24296,
+    "path": "/home/zfj/dataset/clothing1M/9/87/4226251265,2180929987.jpg",
+    "target": 13,
+    "answer": false
+  },
+  {
+    "index": 15442,
+    "path": "/home/zfj/dataset/clothing1M/6/33/3693707194,1808291633.jpg",
+    "target": 13,
+    "answer": false
+  },
+  {
+    "index": 23298,
+    "path": "/home/zfj/dataset/clothing1M/9/46/4198470053,3090543946.jpg",
+    "target": 13,
+    "answer": false
+  },
+  {
+    "index": 16255,
+    "path": "/home/zfj/dataset/clothing1M/6/65/2758168451,2890561665.jpg",
+    "target": 13,
+    "answer": false
+  },
+  {
+    "index": 4014,
+    "path": "/home/zfj/dataset/clothing1M/1/65/908525699,3913874165.jpg",
+    "target": 13,
+    "answer": false
+  },
+  {
+    "index": 4464,
+    "path": "/home/zfj/dataset/clothing1M/1/85/1277270396,1060880185.jpg",
+    "target": 13,
+    "answer": true
+  },
+  {
+    "index": 774,
+    "path": "/home/zfj/dataset/clothing1M/0/32/2649000107,1035987032.jpg",
+    "target": 13,
+    "answer": true
+  },
+  {
+    "index": 15768,
+    "path": "/home/zfj/dataset/clothing1M/6/46/2057249785,42450646.jpg",
+    "target": 13,
+    "answer": true
+  },
+  {
+    "index": 10365,
+    "path": "/home/zfj/dataset/clothing1M/4/28/3707692235,2674141428.jpg",
+    "target": 13,
+    "answer": true
+  },
+  {
+    "index": 16045,
+    "path": "/home/zfj/dataset/clothing1M/6/57/4136398245,1487019657.jpg",
+    "target": 13,
+    "answer": true
+  },
+  {
+    "index": 10482,
+    "path": "/home/zfj/dataset/clothing1M/4/33/3196095224,3084809433.jpg",
+    "target": 13,
+    "answer": false
+  },
+  {
+    "index": 13997,
+    "path": "/home/zfj/dataset/clothing1M/5/76/1043712545,2830783576.jpg",
+    "target": 13,
+    "answer": false
+  },
+  {
+    "index": 19761,
+    "path": "/home/zfj/dataset/clothing1M/8/07/3451483676,2894307807.jpg",
+    "target": 13,
+    "answer": false
+  },
+  {
+    "index": 20239,
+    "path": "/home/zfj/dataset/clothing1M/8/25/74483639,2951726825.jpg",
+    "target": 13,
+    "answer": false
+  },
+  {
+    "index": 7429,
+    "path": "/home/zfj/dataset/clothing1M/3/06/884168628,1762992306.jpg",
+    "target": 13,
+    "answer": false
+  },
+  {
+    "index": 15920,
+    "path": "/home/zfj/dataset/clothing1M/6/52/2561926117,2063354652.jpg",
+    "target": 13,
+    "answer": true
+  },
+  {
+    "index": 1769,
+    "path": "/home/zfj/dataset/clothing1M/0/73/762841827,2896111073.jpg",
+    "target": 13,
+    "answer": false
+  },
+  {
+    "index": 20101,
+    "path": "/home/zfj/dataset/clothing1M/8/20/3629706977,47890820.jpg",
+    "target": 13,
+    "answer": true
+  },
+  {
+    "index": 14071,
+    "path": "/home/zfj/dataset/clothing1M/5/79/1995354294,1281242579.jpg",
+    "target": 13,
+    "answer": false
+  },
+  {
+    "index": 9261,
+    "path": "/home/zfj/dataset/clothing1M/3/80/590789682,1517254380.jpg",
+    "target": 13,
+    "answer": true
+  },
+  {
+    "index": 13788,
+    "path": "/home/zfj/dataset/clothing1M/5/67/593116546,3344847567.jpg",
+    "target": 13,
+    "answer": false
+  },
+  {
+    "index": 9239,
+    "path": "/home/zfj/dataset/clothing1M/3/80/1924434889,910571380.jpg",
+    "target": 13,
+    "answer": false
+  },
+  {
+    "index": 22025,
+    "path": "/home/zfj/dataset/clothing1M/8/97/1638855519,357302897.jpg",
+    "target": 13,
+    "answer": true
+  },
+  {
+    "index": 17390,
+    "path": "/home/zfj/dataset/clothing1M/7/13/372301191,1553559713.jpg",
+    "target": 13,
+    "answer": false
+  },
+  {
+    "index": 16495,
+    "path": "/home/zfj/dataset/clothing1M/6/74/3391109786,3527211674.jpg",
+    "target": 13,
+    "answer": false
+  },
+  {
+    "index": 1208,
+    "path": "/home/zfj/dataset/clothing1M/0/50/2166384223,302803050.jpg",
+    "target": 13,
+    "answer": true
+  },
+  {
+    "index": 24190,
+    "path": "/home/zfj/dataset/clothing1M/9/82/622742960,1109070982.jpg",
+    "target": 13,
+    "answer": true
+  },
+  {
+    "index": 4222,
+    "path": "/home/zfj/dataset/clothing1M/1/74/296602313,684136174.jpg",
+    "target": 13,
+    "answer": true
+  },
+  {
+    "index": 366,
+    "path": "/home/zfj/dataset/clothing1M/0/15/4100195718,1070377015.jpg",
+    "target": 13,
+    "answer": true
+  },
+  {
+    "index": 8070,
+    "path": "/home/zfj/dataset/clothing1M/3/32/1608404418,2435800332.jpg",
+    "target": 13,
+    "answer": true
+  },
+  {
+    "index": 15548,
+    "path": "/home/zfj/dataset/clothing1M/6/37/532275624,3640636637.jpg",
+    "target": 13,
+    "answer": false
+  },
+  {
+    "index": 7444,
+    "path": "/home/zfj/dataset/clothing1M/3/07/2812669424,3033746307.jpg",
+    "target": 13,
+    "answer": false
+  },
+  {
+    "index": 3261,
+    "path": "/home/zfj/dataset/clothing1M/1/35/1763871487,1336449135.jpg",
+    "target": 13,
+    "answer": false
+  },
+  {
+    "index": 22212,
+    "path": "/home/zfj/dataset/clothing1M/9/04/350861296,1016988904.jpg",
+    "target": 13,
+    "answer": false
+  },
+  {
+    "index": 11227,
+    "path": "/home/zfj/dataset/clothing1M/4/64/2625549637,1966488464.jpg",
+    "target": 13,
+    "answer": false
+  }
+]

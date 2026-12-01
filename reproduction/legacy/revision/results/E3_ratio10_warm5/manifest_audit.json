@@ -1,0 +1,40 @@
+{
+  "status": "complete",
+  "samples": 1000000,
+  "changed": 41726,
+  "baseline90_exact_replay": true,
+  "top_ratio": 0.1,
+  "clean_labels_used": false,
+  "feature_bundle": "/home/zfj/NewEra/ExpResults/TNDC_R3/scalability/clothing1m_noisy_full_dinov2.pth",
+  "arbitration_checkpoint": "/home/zfj/NewEra/ExpResults/TNDC_R3/scalability_full_staged/checkpoints/clothing1m_full1m_seed42.pth",
+  "arbitration_checkpoint_sha256": "584e872f7491fac9de78b24055dfe359d12c93c1ae4dc21773395d76581d737b",
+  "manifest_sha256": "888d23d009db11b83394fb274c6b4a90525cf6dc261ad816ff33126b371ffa0c",
+  "baseline_manifest_sha256": "081c79d5757a4ebe87b306076a706850359d404e66a8d916cd7bd21c47cee07f",
+  "metrics": {
+    "orig_accuracy": null,
+    "overall_accuracy": null,
+    "total_samples": 1000000,
+    "per_class_accuracy": {},
+    "class_representative_counts": {
+      "0": 1000,
+      "1": 1000,
+      "2": 1000,
+      "3": 413,
+      "4": 1000,
+      "5": 1000,
+      "6": 200,
+      "7": 1000,
+      "8": 668,
+      "9": 556,
+      "10": 1000,
+      "11": 1000,
+      "12": 1000,
+      "13": 1000
+    },
+    "open_set_count": 50000,
+    "corrected_count": 99995,
+    "n_labels_changed": 41726,
+    "elbow_plot_data": {}
+  },
+  "selection_note": "10% requested after prior exploratory audits; hypothesis lower damage may improve training; full1m prototypes and arbitration are reused from the original full1m correction, not the natural-pair subset"
+}

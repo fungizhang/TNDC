@@ -1,0 +1,239 @@
+{
+  "status": "complete",
+  "pending_pairs": [],
+  "rows": [
+    {
+      "method": "DSS",
+      "dataset": "cifar10",
+      "rate": 0.4,
+      "per_seed": [
+        {
+          "seed": 42,
+          "original": 90.78299999999999,
+          "tndc": 93.508,
+          "gain_pp": 2.7250000000000085,
+          "pairing_verified": true
+        }
+      ],
+      "original": {
+        "mean": 90.78299999999999,
+        "std": null,
+        "n": 1
+      },
+      "tndc": {
+        "mean": 93.508,
+        "std": null,
+        "n": 1
+      },
+      "gain": {
+        "mean": 2.7250000000000085,
+        "std": null,
+        "n": 1
+      }
+    },
+    {
+      "method": "DSS",
+      "dataset": "cifar10",
+      "rate": 0.6,
+      "per_seed": [
+        {
+          "seed": 42,
+          "original": 59.033,
+          "tndc": 92.50099999999999,
+          "gain_pp": 33.46799999999999,
+          "pairing_verified": true
+        }
+      ],
+      "original": {
+        "mean": 59.033,
+        "std": null,
+        "n": 1
+      },
+      "tndc": {
+        "mean": 92.50099999999999,
+        "std": null,
+        "n": 1
+      },
+      "gain": {
+        "mean": 33.46799999999999,
+        "std": null,
+        "n": 1
+      }
+    },
+    {
+      "method": "DSS",
+      "dataset": "cifar100",
+      "rate": 0.4,
+      "per_seed": [
+        {
+          "seed": 42,
+          "original": 70.68299999999999,
+          "tndc": 73.799,
+          "gain_pp": 3.116000000000014,
+          "pairing_verified": true
+        }
+      ],
+      "original": {
+        "mean": 70.68299999999999,
+        "std": null,
+        "n": 1
+      },
+      "tndc": {
+        "mean": 73.799,
+        "std": null,
+        "n": 1
+      },
+      "gain": {
+        "mean": 3.116000000000014,
+        "std": null,
+        "n": 1
+      }
+    },
+    {
+      "method": "DSS",
+      "dataset": "cifar100",
+      "rate": 0.6,
+      "per_seed": [
+        {
+          "seed": 42,
+          "original": 57.163,
+          "tndc": 73.28799999999998,
+          "gain_pp": 16.124999999999986,
+          "pairing_verified": true
+        }
+      ],
+      "original": {
+        "mean": 57.163,
+        "std": null,
+        "n": 1
+      },
+      "tndc": {
+        "mean": 73.28799999999998,
+        "std": null,
+        "n": 1
+      },
+      "gain": {
+        "mean": 16.124999999999986,
+        "std": null,
+        "n": 1
+      }
+    },
+    {
+      "method": "DSPT",
+      "dataset": "cifar10",
+      "rate": 0.4,
+      "per_seed": [
+        {
+          "seed": 42,
+          "original": 94.838,
+          "tndc": 94.97999999999999,
+          "gain_pp": 0.1419999999999959,
+          "pairing_verified": true
+        }
+      ],
+      "original": {
+        "mean": 94.838,
+        "std": null,
+        "n": 1
+      },
+      "tndc": {
+        "mean": 94.97999999999999,
+        "std": null,
+        "n": 1
+      },
+      "gain": {
+        "mean": 0.1419999999999959,
+        "std": null,
+        "n": 1
+      }
+    },
+    {
+      "method": "DSPT",
+      "dataset": "cifar10",
+      "rate": 0.6,
+      "per_seed": [
+        {
+          "seed": 42,
+          "original": 40.778,
+          "tndc": 94.85799999999999,
+          "gain_pp": 54.07999999999999,
+          "pairing_verified": true
+        }
+      ],
+      "original": {
+        "mean": 40.778,
+        "std": null,
+        "n": 1
+      },
+      "tndc": {
+        "mean": 94.85799999999999,
+        "std": null,
+        "n": 1
+      },
+      "gain": {
+        "mean": 54.07999999999999,
+        "std": null,
+        "n": 1
+      }
+    },
+    {
+      "method": "DSPT",
+      "dataset": "cifar100",
+      "rate": 0.4,
+      "per_seed": [
+        {
+          "seed": 42,
+          "original": 77.386,
+          "tndc": 76.604,
+          "gain_pp": -0.7819999999999965,
+          "pairing_verified": true
+        }
+      ],
+      "original": {
+        "mean": 77.386,
+        "std": null,
+        "n": 1
+      },
+      "tndc": {
+        "mean": 76.604,
+        "std": null,
+        "n": 1
+      },
+      "gain": {
+        "mean": -0.7819999999999965,
+        "std": null,
+        "n": 1
+      }
+    },
+    {
+      "method": "DSPT",
+      "dataset": "cifar100",
+      "rate": 0.6,
+      "per_seed": [
+        {
+          "seed": 42,
+          "original": 76.46600000000001,
+          "tndc": 75.61600000000001,
+          "gain_pp": -0.8499999999999943,
+          "pairing_verified": true
+        }
+      ],
+      "original": {
+        "mean": 76.46600000000001,
+        "std": null,
+        "n": 1
+      },
+      "tndc": {
+        "mean": 75.61600000000001,
+        "std": null,
+        "n": 1
+      },
+      "gain": {
+        "mean": -0.8499999999999943,
+        "std": null,
+        "n": 1
+      }
+    }
+  ],
+  "note": "Seed42 pilot only; seeds123/2024 deferred by user. DSS last10epoch mean; DSPT last5epoch mean. DSPT is paper-based reproduction."
+}

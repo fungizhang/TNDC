@@ -1,0 +1,23 @@
+{
+  "dataset": "CIFAR100N Fine",
+  "discovery_seed": 42,
+  "target_class": 78,
+  "discovery_endpoint": {
+    "seed": 42,
+    "eta": 0.002,
+    "heldout_fold": -1,
+    "target_class": 78,
+    "target_name": "snake",
+    "cohort": "all",
+    "n": 137,
+    "correct_before": 72,
+    "correct_after": 71,
+    "recovered": 0,
+    "new_wrong": 1,
+    "net_correct": -1,
+    "delta_accuracy_pp": -0.7299270072992701
+  },
+  "protocol_sha256": "155e7f7fbc8d42d8766a77bdc8aca6362dd8941576c98482d4ed5f167c210a6e",
+  "discovery_files_sha256": "5ab5e60e3437aa3d1c7b65f67332a6a887b2ef734a799c382eb3498bb7b7e6ef",
+  "confirmation_seed": 43
+}

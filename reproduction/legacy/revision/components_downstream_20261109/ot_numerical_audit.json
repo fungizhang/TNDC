@@ -1,0 +1,1224 @@
+{
+  "solver_checks": [
+    {
+      "shape": [
+        37,
+        3680
+      ],
+      "base_row_l1": 2.220446049250313e-16,
+      "stable_row_l1": 1.942890293094024e-16,
+      "base_col_l1": 1.6237717675742023e-05,
+      "stable_col_l1": 1.9320171091706962e-08,
+      "argmax_changed": 0,
+      "still_warns": []
+    },
+    {
+      "shape": [
+        37,
+        3680
+      ],
+      "base_row_l1": 1.3530843112619095e-16,
+      "stable_row_l1": 1.5959455978986625e-16,
+      "base_col_l1": 0.0006135107805360436,
+      "stable_col_l1": 8.550681211506113e-07,
+      "argmax_changed": 3,
+      "still_warns": [
+        "Sinkhorn did not converge. You might want to increase the number of iterations `numItermax` or the regularization parameter `reg`."
+      ]
+    },
+    {
+      "shape": [
+        37,
+        3680
+      ],
+      "base_row_l1": 1.0408340855860843e-16,
+      "stable_row_l1": 1.491862189340054e-16,
+      "base_col_l1": 0.00037461487721958837,
+      "stable_col_l1": 3.4631409365317714e-05,
+      "argmax_changed": 3,
+      "still_warns": [
+        "Sinkhorn did not converge. You might want to increase the number of iterations `numItermax` or the regularization parameter `reg`."
+      ]
+    },
+    {
+      "shape": [
+        37,
+        3680
+      ],
+      "base_row_l1": 9.020562075079397e-17,
+      "stable_row_l1": 1.0408340855860843e-16,
+      "base_col_l1": 0.00036092151657248747,
+      "stable_col_l1": 0.00011240647239258328,
+      "argmax_changed": 4,
+      "still_warns": [
+        "Sinkhorn did not converge. You might want to increase the number of iterations `numItermax` or the regularization parameter `reg`."
+      ]
+    },
+    {
+      "shape": [
+        37,
+        3680
+      ],
+      "base_row_l1": 1.3877787807814457e-16,
+      "stable_row_l1": 1.8735013540549517e-16,
+      "base_col_l1": 3.296197815380386e-05,
+      "stable_col_l1": 1.849190558089655e-08,
+      "argmax_changed": 0,
+      "still_warns": []
+    },
+    {
+      "shape": [
+        37,
+        3680
+      ],
+      "base_row_l1": 1.1449174941446927e-16,
+      "stable_row_l1": 1.457167719820518e-16,
+      "base_col_l1": 0.0006283469569704715,
+      "stable_col_l1": 8.405048552490762e-08,
+      "argmax_changed": 3,
+      "still_warns": [
+        "Sinkhorn did not converge. You might want to increase the number of iterations `numItermax` or the regularization parameter `reg`."
+      ]
+    },
+    {
+      "shape": [
+        37,
+        3680
+      ],
+      "base_row_l1": 1.214306433183765e-16,
+      "stable_row_l1": 1.1449174941446927e-16,
+      "base_col_l1": 0.00021769611779107997,
+      "stable_col_l1": 4.5934603258604716e-05,
+      "argmax_changed": 2,
+      "still_warns": [
+        "Sinkhorn did not converge. You might want to increase the number of iterations `numItermax` or the regularization parameter `reg`."
+      ]
+    },
+    {
+      "shape": [
+        37,
+        3680
+      ],
+      "base_row_l1": 1.1796119636642288e-16,
+      "stable_row_l1": 9.367506770274758e-17,
+      "base_col_l1": 0.0002260916117943746,
+      "stable_col_l1": 0.00010233622844550304,
+      "argmax_changed": 2,
+      "still_warns": [
+        "Sinkhorn did not converge. You might want to increase the number of iterations `numItermax` or the regularization parameter `reg`."
+      ]
+    },
+    {
+      "shape": [
+        37,
+        3680
+      ],
+      "base_row_l1": 1.97758476261356e-16,
+      "stable_row_l1": 1.942890293094024e-16,
+      "base_col_l1": 2.941438404433915e-06,
+      "stable_col_l1": 1.968259918813881e-08,
+      "argmax_changed": 0,
+      "still_warns": []
+    },
+    {
+      "shape": [
+        37,
+        3680
+      ],
+      "base_row_l1": 1.8388068845354155e-16,
+      "stable_row_l1": 1.7694179454963432e-16,
+      "base_col_l1": 0.0005027804733939054,
+      "stable_col_l1": 4.4424606031366956e-08,
+      "argmax_changed": 5,
+      "still_warns": []
+    },
+    {
+      "shape": [
+        37,
+        3680
+      ],
+      "base_row_l1": 9.367506770274758e-17,
+      "stable_row_l1": 7.979727989493313e-17,
+      "base_col_l1": 0.00036553981689093723,
+      "stable_col_l1": 9.548542922610689e-07,
+      "argmax_changed": 3,
+      "still_warns": [
+        "Sinkhorn did not converge. You might want to increase the number of iterations `numItermax` or the regularization parameter `reg`."
+      ]
+    },
+    {
+      "shape": [
+        37,
+        3680
+      ],
+      "base_row_l1": 1.0755285551056204e-16,
+      "stable_row_l1": 1.0061396160665481e-16,
+      "base_col_l1": 0.0003113034395975342,
+      "stable_col_l1": 1.1295918785450478e-05,
+      "argmax_changed": 4,
+      "still_warns": [
+        "Sinkhorn did not converge. You might want to increase the number of iterations `numItermax` or the regularization parameter `reg`."
+      ]
+    },
+    {
+      "shape": [
+        37,
+        3680
+      ],
+      "base_row_l1": 2.185751579730777e-16,
+      "stable_row_l1": 1.5959455978986625e-16,
+      "base_col_l1": 3.307916100707951e-05,
+      "stable_col_l1": 1.9690641117077988e-08,
+      "argmax_changed": 0,
+      "still_warns": []
+    },
+    {
+      "shape": [
+        37,
+        3680
+      ],
+      "base_row_l1": 7.28583859910259e-17,
+      "stable_row_l1": 1.457167719820518e-16,
+      "base_col_l1": 0.0006534776287904648,
+      "stable_col_l1": 3.57298277072946e-07,
+      "argmax_changed": 3,
+      "still_warns": [
+        "Sinkhorn did not converge. You might want to increase the number of iterations `numItermax` or the regularization parameter `reg`."
+      ]
+    },
+    {
+      "shape": [
+        37,
+        3680
+      ],
+      "base_row_l1": 9.71445146547012e-17,
+      "stable_row_l1": 1.2836953722228372e-16,
+      "base_col_l1": 0.0002133041846390413,
+      "stable_col_l1": 2.6132325928329464e-05,
+      "argmax_changed": 1,
+      "still_warns": [
+        "Sinkhorn did not converge. You might want to increase the number of iterations `numItermax` or the regularization parameter `reg`."
+      ]
+    },
+    {
+      "shape": [
+        37,
+        3680
+      ],
+      "base_row_l1": 1.3877787807814457e-16,
+      "stable_row_l1": 1.0755285551056204e-16,
+      "base_col_l1": 0.0002134521019792956,
+      "stable_col_l1": 8.085593987541839e-05,
+      "argmax_changed": 1,
+      "still_warns": [
+        "Sinkhorn did not converge. You might want to increase the number of iterations `numItermax` or the regularization parameter `reg`."
+      ]
+    },
+    {
+      "shape": [
+        37,
+        3680
+      ],
+      "base_row_l1": 1.5612511283791264e-16,
+      "stable_row_l1": 2.1510571102112408e-16,
+      "base_col_l1": 0.0003410492709921788,
+      "stable_col_l1": 7.650151373869056e-08,
+      "argmax_changed": 2,
+      "still_warns": [
+        "Sinkhorn did not converge. You might want to increase the number of iterations `numItermax` or the regularization parameter `reg`."
+      ]
+    },
+    {
+      "shape": [
+        37,
+        3680
+      ],
+      "base_row_l1": 9.020562075079397e-17,
+      "stable_row_l1": 1.2836953722228372e-16,
+      "base_col_l1": 0.00014052599769433737,
+      "stable_col_l1": 1.8293688478040538e-05,
+      "argmax_changed": 3,
+      "still_warns": [
+        "Sinkhorn did not converge. You might want to increase the number of iterations `numItermax` or the regularization parameter `reg`."
+      ]
+    },
+    {
+      "shape": [
+        37,
+        3680
+      ],
+      "base_row_l1": 8.673617379884035e-17,
+      "stable_row_l1": 1.0755285551056204e-16,
+      "base_col_l1": 0.00017786385894215292,
+      "stable_col_l1": 7.891437787030804e-05,
+      "argmax_changed": 1,
+      "still_warns": [
+        "Sinkhorn did not converge. You might want to increase the number of iterations `numItermax` or the regularization parameter `reg`."
+      ]
+    },
+    {
+      "shape": [
+        37,
+        3680
+      ],
+      "base_row_l1": 1.942890293094024e-16,
+      "stable_row_l1": 1.6306400674181987e-16,
+      "base_col_l1": 3.42525027147145e-05,
+      "stable_col_l1": 2.0961188544382694e-08,
+      "argmax_changed": 0,
+      "still_warns": []
+    },
+    {
+      "shape": [
+        37,
+        3680
+      ],
+      "base_row_l1": 9.020562075079397e-17,
+      "stable_row_l1": 1.2836953722228372e-16,
+      "base_col_l1": 0.0007246399785259181,
+      "stable_col_l1": 3.0236790937644047e-06,
+      "argmax_changed": 3,
+      "still_warns": [
+        "Sinkhorn did not converge. You might want to increase the number of iterations `numItermax` or the regularization parameter `reg`."
+      ]
+    },
+    {
+      "shape": [
+        37,
+        3680
+      ],
+      "base_row_l1": 1.249000902703301e-16,
+      "stable_row_l1": 1.3183898417423734e-16,
+      "base_col_l1": 0.00030270318080289076,
+      "stable_col_l1": 1.1701725904692776e-05,
+      "argmax_changed": 1,
+      "still_warns": [
+        "Sinkhorn did not converge. You might want to increase the number of iterations `numItermax` or the regularization parameter `reg`."
+      ]
+    },
+    {
+      "shape": [
+        37,
+        3680
+      ],
+      "base_row_l1": 1.214306433183765e-16,
+      "stable_row_l1": 1.3877787807814457e-16,
+      "base_col_l1": 0.00032674925167240393,
+      "stable_col_l1": 3.772841828464081e-05,
+      "argmax_changed": 0,
+      "still_warns": [
+        "Sinkhorn did not converge. You might want to increase the number of iterations `numItermax` or the regularization parameter `reg`."
+      ]
+    },
+    {
+      "shape": [
+        37,
+        3680
+      ],
+      "base_row_l1": 2.7755575615628914e-16,
+      "stable_row_l1": 2.706168622523819e-16,
+      "base_col_l1": 0.0002937654646074694,
+      "stable_col_l1": 1.913017734397589e-08,
+      "argmax_changed": 1,
+      "still_warns": []
+    },
+    {
+      "shape": [
+        37,
+        3680
+      ],
+      "base_row_l1": 9.367506770274758e-17,
+      "stable_row_l1": 1.3530843112619095e-16,
+      "base_col_l1": 8.270634528820828e-05,
+      "stable_col_l1": 1.5870231707243963e-08,
+      "argmax_changed": 2,
+      "still_warns": []
+    },
+    {
+      "shape": [
+        37,
+        3680
+      ],
+      "base_row_l1": 1.1102230246251565e-16,
+      "stable_row_l1": 1.0408340855860843e-16,
+      "base_col_l1": 6.440166022788106e-05,
+      "stable_col_l1": 2.955522325167508e-08,
+      "argmax_changed": 0,
+      "still_warns": []
+    },
+    {
+      "shape": [
+        37,
+        3680
+      ],
+      "base_row_l1": 1.8388068845354155e-16,
+      "stable_row_l1": 2.0469737016526324e-16,
+      "base_col_l1": 3.024253276240845e-05,
+      "stable_col_l1": 1.8603093278563108e-08,
+      "argmax_changed": 0,
+      "still_warns": []
+    },
+    {
+      "shape": [
+        37,
+        3680
+      ],
+      "base_row_l1": 1.1102230246251565e-16,
+      "stable_row_l1": 1.491862189340054e-16,
+      "base_col_l1": 0.00037424987510567114,
+      "stable_col_l1": 4.281842427562681e-08,
+      "argmax_changed": 3,
+      "still_warns": []
+    },
+    {
+      "shape": [
+        37,
+        3680
+      ],
+      "base_row_l1": 1.0755285551056204e-16,
+      "stable_row_l1": 9.020562075079397e-17,
+      "base_col_l1": 0.00016116589746285637,
+      "stable_col_l1": 4.002027334311809e-07,
+      "argmax_changed": 1,
+      "still_warns": [
+        "Sinkhorn did not converge. You might want to increase the number of iterations `numItermax` or the regularization parameter `reg`."
+      ]
+    },
+    {
+      "shape": [
+        37,
+        3680
+      ],
+      "base_row_l1": 1.1796119636642288e-16,
+      "stable_row_l1": 1.0408340855860843e-16,
+      "base_col_l1": 0.00023770678234409897,
+      "stable_col_l1": 3.1578419988793622e-06,
+      "argmax_changed": 1,
+      "still_warns": [
+        "Sinkhorn did not converge. You might want to increase the number of iterations `numItermax` or the regularization parameter `reg`."
+      ]
+    },
+    {
+      "shape": [
+        101,
+        15150
+      ],
+      "base_row_l1": 2.5153490401663703e-16,
+      "stable_row_l1": 2.5500435096859064e-16,
+      "base_col_l1": 1.7633715486686905e-05,
+      "stable_col_l1": 1.7150409754774392e-06,
+      "argmax_changed": 1,
+      "still_warns": [
+        "Sinkhorn did not converge. You might want to increase the number of iterations `numItermax` or the regularization parameter `reg`."
+      ]
+    },
+    {
+      "shape": [
+        101,
+        15150
+      ],
+      "base_row_l1": 2.498001805406602e-16,
+      "stable_row_l1": 3.642919299551295e-16,
+      "base_col_l1": 0.0002653159410858411,
+      "stable_col_l1": 2.9391964301820906e-06,
+      "argmax_changed": 5,
+      "still_warns": [
+        "Sinkhorn did not converge. You might want to increase the number of iterations `numItermax` or the regularization parameter `reg`."
+      ]
+    },
+    {
+      "shape": [
+        101,
+        15150
+      ],
+      "base_row_l1": 3.434752482434078e-16,
+      "stable_row_l1": 3.0704605524789486e-16,
+      "base_col_l1": 0.0003283044054435793,
+      "stable_col_l1": 3.8113740773105853e-06,
+      "argmax_changed": 5,
+      "still_warns": [
+        "Sinkhorn did not converge. You might want to increase the number of iterations `numItermax` or the regularization parameter `reg`."
+      ]
+    },
+    {
+      "shape": [
+        101,
+        15150
+      ],
+      "base_row_l1": 3.0704605524789486e-16,
+      "stable_row_l1": 3.122502256758253e-16,
+      "base_col_l1": 0.00029215541583969015,
+      "stable_col_l1": 1.7606681892382898e-05,
+      "argmax_changed": 5,
+      "still_warns": [
+        "Sinkhorn did not converge. You might want to increase the number of iterations `numItermax` or the regularization parameter `reg`."
+      ]
+    },
+    {
+      "shape": [
+        101,
+        15150
+      ],
+      "base_row_l1": 2.8102520310824275e-16,
+      "stable_row_l1": 2.8102520310824275e-16,
+      "base_col_l1": 1.6017766648077927e-05,
+      "stable_col_l1": 1.8700729914659334e-06,
+      "argmax_changed": 0,
+      "still_warns": [
+        "Sinkhorn did not converge. You might want to increase the number of iterations `numItermax` or the regularization parameter `reg`."
+      ]
+    },
+    {
+      "shape": [
+        101,
+        15150
+      ],
+      "base_row_l1": 2.498001805406602e-16,
+      "stable_row_l1": 2.480654570646834e-16,
+      "base_col_l1": 0.00023384903846603808,
+      "stable_col_l1": 1.5777500034475192e-06,
+      "argmax_changed": 5,
+      "still_warns": [
+        "Sinkhorn did not converge. You might want to increase the number of iterations `numItermax` or the regularization parameter `reg`."
+      ]
+    },
+    {
+      "shape": [
+        101,
+        15150
+      ],
+      "base_row_l1": 3.382710778154774e-16,
+      "stable_row_l1": 3.2959746043559335e-16,
+      "base_col_l1": 0.0002958381997930506,
+      "stable_col_l1": 8.071677675219662e-06,
+      "argmax_changed": 6,
+      "still_warns": [
+        "Sinkhorn did not converge. You might want to increase the number of iterations `numItermax` or the regularization parameter `reg`."
+      ]
+    },
+    {
+      "shape": [
+        101,
+        15150
+      ],
+      "base_row_l1": 3.382710778154774e-16,
+      "stable_row_l1": 3.0878077872387166e-16,
+      "base_col_l1": 0.00033563999399301186,
+      "stable_col_l1": 2.5228289852688736e-05,
+      "argmax_changed": 7,
+      "still_warns": [
+        "Sinkhorn did not converge. You might want to increase the number of iterations `numItermax` or the regularization parameter `reg`."
+      ]
+    },
+    {
+      "shape": [
+        101,
+        15150
+      ],
+      "base_row_l1": 2.480654570646834e-16,
+      "stable_row_l1": 2.8275992658421956e-16,
+      "base_col_l1": 1.4682100633932671e-05,
+      "stable_col_l1": 2.4088267188681896e-08,
+      "argmax_changed": 1,
+      "still_warns": []
+    },
+    {
+      "shape": [
+        101,
+        15150
+      ],
+      "base_row_l1": 3.7470027081099033e-16,
+      "stable_row_l1": 3.9898639947466563e-16,
+      "base_col_l1": 0.0002103267472972517,
+      "stable_col_l1": 2.312321783699107e-06,
+      "argmax_changed": 4,
+      "still_warns": [
+        "Sinkhorn did not converge. You might want to increase the number of iterations `numItermax` or the regularization parameter `reg`."
+      ]
+    },
+    {
+      "shape": [
+        101,
+        15150
+      ],
+      "base_row_l1": 3.0878077872387166e-16,
+      "stable_row_l1": 2.7755575615628914e-16,
+      "base_col_l1": 0.00033579820605546165,
+      "stable_col_l1": 1.919070272129783e-06,
+      "argmax_changed": 9,
+      "still_warns": [
+        "Sinkhorn did not converge. You might want to increase the number of iterations `numItermax` or the regularization parameter `reg`."
+      ]
+    },
+    {
+      "shape": [
+        101,
+        15150
+      ],
+      "base_row_l1": 3.0184188481996443e-16,
+      "stable_row_l1": 3.0704605524789486e-16,
+      "base_col_l1": 0.0002981806582853989,
+      "stable_col_l1": 2.390093100865172e-05,
+      "argmax_changed": 4,
+      "still_warns": [
+        "Sinkhorn did not converge. You might want to increase the number of iterations `numItermax` or the regularization parameter `reg`."
+      ]
+    },
+    {
+      "shape": [
+        101,
+        15150
+      ],
+      "base_row_l1": 3.0704605524789486e-16,
+      "stable_row_l1": 2.203098814490545e-16,
+      "base_col_l1": 1.6226551207476828e-05,
+      "stable_col_l1": 1.8679228296430658e-06,
+      "argmax_changed": 0,
+      "still_warns": [
+        "Sinkhorn did not converge. You might want to increase the number of iterations `numItermax` or the regularization parameter `reg`."
+      ]
+    },
+    {
+      "shape": [
+        101,
+        15150
+      ],
+      "base_row_l1": 3.0357660829594124e-16,
+      "stable_row_l1": 2.5847379792054426e-16,
+      "base_col_l1": 0.00020938059331166928,
+      "stable_col_l1": 9.024814762855437e-07,
+      "argmax_changed": 6,
+      "still_warns": [
+        "Sinkhorn did not converge. You might want to increase the number of iterations `numItermax` or the regularization parameter `reg`."
+      ]
+    },
+    {
+      "shape": [
+        101,
+        15150
+      ],
+      "base_row_l1": 3.625572064791527e-16,
+      "stable_row_l1": 2.949029909160572e-16,
+      "base_col_l1": 0.00021726238898049855,
+      "stable_col_l1": 6.471246896829505e-06,
+      "argmax_changed": 4,
+      "still_warns": [
+        "Sinkhorn did not converge. You might want to increase the number of iterations `numItermax` or the regularization parameter `reg`."
+      ]
+    },
+    {
+      "shape": [
+        101,
+        15150
+      ],
+      "base_row_l1": 3.5214886562329184e-16,
+      "stable_row_l1": 3.0357660829594124e-16,
+      "base_col_l1": 0.00039442880645019563,
+      "stable_col_l1": 2.2583813142775048e-05,
+      "argmax_changed": 5,
+      "still_warns": [
+        "Sinkhorn did not converge. You might want to increase the number of iterations `numItermax` or the regularization parameter `reg`."
+      ]
+    },
+    {
+      "shape": [
+        101,
+        15150
+      ],
+      "base_row_l1": 5.724587470723463e-16,
+      "stable_row_l1": 5.551115123125783e-16,
+      "base_col_l1": 4.566459627254352e-05,
+      "stable_col_l1": 1.3134676544098047e-06,
+      "argmax_changed": 0,
+      "still_warns": [
+        "Sinkhorn did not converge. You might want to increase the number of iterations `numItermax` or the regularization parameter `reg`."
+      ]
+    },
+    {
+      "shape": [
+        101,
+        15150
+      ],
+      "base_row_l1": 2.237793284010081e-16,
+      "stable_row_l1": 2.42861286636753e-16,
+      "base_col_l1": 8.757758490538767e-05,
+      "stable_col_l1": 1.4193890047519754e-06,
+      "argmax_changed": 3,
+      "still_warns": [
+        "Sinkhorn did not converge. You might want to increase the number of iterations `numItermax` or the regularization parameter `reg`."
+      ]
+    },
+    {
+      "shape": [
+        101,
+        15150
+      ],
+      "base_row_l1": 2.445960101127298e-16,
+      "stable_row_l1": 2.6194324487249787e-16,
+      "base_col_l1": 0.0002631549795122014,
+      "stable_col_l1": 1.2714554447051382e-06,
+      "argmax_changed": 8,
+      "still_warns": [
+        "Sinkhorn did not converge. You might want to increase the number of iterations `numItermax` or the regularization parameter `reg`."
+      ]
+    },
+    {
+      "shape": [
+        101,
+        15150
+      ],
+      "base_row_l1": 3.0010716134398763e-16,
+      "stable_row_l1": 2.8275992658421956e-16,
+      "base_col_l1": 1.6077491596704942e-05,
+      "stable_col_l1": 1.849539881226871e-06,
+      "argmax_changed": 0,
+      "still_warns": [
+        "Sinkhorn did not converge. You might want to increase the number of iterations `numItermax` or the regularization parameter `reg`."
+      ]
+    },
+    {
+      "shape": [
+        101,
+        15150
+      ],
+      "base_row_l1": 2.6020852139652106e-16,
+      "stable_row_l1": 2.896988204881268e-16,
+      "base_col_l1": 0.0001998173813414693,
+      "stable_col_l1": 3.993400867069533e-06,
+      "argmax_changed": 2,
+      "still_warns": [
+        "Sinkhorn did not converge. You might want to increase the number of iterations `numItermax` or the regularization parameter `reg`."
+      ]
+    },
+    {
+      "shape": [
+        101,
+        15150
+      ],
+      "base_row_l1": 3.0010716134398763e-16,
+      "stable_row_l1": 3.0357660829594124e-16,
+      "base_col_l1": 0.00017762769818904762,
+      "stable_col_l1": 4.915323670894668e-06,
+      "argmax_changed": 2,
+      "still_warns": [
+        "Sinkhorn did not converge. You might want to increase the number of iterations `numItermax` or the regularization parameter `reg`."
+      ]
+    },
+    {
+      "shape": [
+        101,
+        15150
+      ],
+      "base_row_l1": 3.157196726277789e-16,
+      "stable_row_l1": 3.0010716134398763e-16,
+      "base_col_l1": 0.00032329941140292327,
+      "stable_col_l1": 1.0591930631941187e-05,
+      "argmax_changed": 8,
+      "still_warns": [
+        "Sinkhorn did not converge. You might want to increase the number of iterations `numItermax` or the regularization parameter `reg`."
+      ]
+    },
+    {
+      "shape": [
+        101,
+        15150
+      ],
+      "base_row_l1": 5.221517662690189e-16,
+      "stable_row_l1": 5.360295540768334e-16,
+      "base_col_l1": 7.382313133439719e-05,
+      "stable_col_l1": 3.9703160854389686e-08,
+      "argmax_changed": 1,
+      "still_warns": []
+    },
+    {
+      "shape": [
+        101,
+        15150
+      ],
+      "base_row_l1": 2.1510571102112408e-16,
+      "stable_row_l1": 1.942890293094024e-16,
+      "base_col_l1": 0.00010167716393992732,
+      "stable_col_l1": 1.0826074823113764e-06,
+      "argmax_changed": 1,
+      "still_warns": [
+        "Sinkhorn did not converge. You might want to increase the number of iterations `numItermax` or the regularization parameter `reg`."
+      ]
+    },
+    {
+      "shape": [
+        101,
+        15150
+      ],
+      "base_row_l1": 2.393918396847994e-16,
+      "stable_row_l1": 2.393918396847994e-16,
+      "base_col_l1": 0.00018633947824262334,
+      "stable_col_l1": 4.399203996150033e-07,
+      "argmax_changed": 7,
+      "still_warns": [
+        "Sinkhorn did not converge. You might want to increase the number of iterations `numItermax` or the regularization parameter `reg`."
+      ]
+    },
+    {
+      "shape": [
+        101,
+        15150
+      ],
+      "base_row_l1": 3.0010716134398763e-16,
+      "stable_row_l1": 3.0878077872387166e-16,
+      "base_col_l1": 1.8226524845107084e-05,
+      "stable_col_l1": 1.7444745745690302e-06,
+      "argmax_changed": 0,
+      "still_warns": [
+        "Sinkhorn did not converge. You might want to increase the number of iterations `numItermax` or the regularization parameter `reg`."
+      ]
+    },
+    {
+      "shape": [
+        101,
+        15150
+      ],
+      "base_row_l1": 3.7296554733501353e-16,
+      "stable_row_l1": 3.9898639947466563e-16,
+      "base_col_l1": 0.00013465672853061562,
+      "stable_col_l1": 3.041358335721623e-08,
+      "argmax_changed": 2,
+      "still_warns": []
+    },
+    {
+      "shape": [
+        101,
+        15150
+      ],
+      "base_row_l1": 2.7929047963226594e-16,
+      "stable_row_l1": 2.498001805406602e-16,
+      "base_col_l1": 0.00020541720573067886,
+      "stable_col_l1": 1.8431256169626215e-06,
+      "argmax_changed": 5,
+      "still_warns": [
+        "Sinkhorn did not converge. You might want to increase the number of iterations `numItermax` or the regularization parameter `reg`."
+      ]
+    },
+    {
+      "shape": [
+        101,
+        15150
+      ],
+      "base_row_l1": 2.6020852139652106e-16,
+      "stable_row_l1": 2.8449465006019636e-16,
+      "base_col_l1": 0.0003360880663690341,
+      "stable_col_l1": 1.6733265116249e-05,
+      "argmax_changed": 6,
+      "still_warns": [
+        "Sinkhorn did not converge. You might want to increase the number of iterations `numItermax` or the regularization parameter `reg`."
+      ]
+    },
+    {
+      "shape": [
+        101,
+        7639
+      ],
+      "base_row_l1": 3.625572064791527e-16,
+      "stable_row_l1": 3.157196726277789e-16,
+      "base_col_l1": 0.0003380789963288552,
+      "stable_col_l1": 2.5158176458056885e-08,
+      "argmax_changed": 4,
+      "still_warns": []
+    },
+    {
+      "shape": [
+        101,
+        7639
+      ],
+      "base_row_l1": 1.491862189340054e-16,
+      "stable_row_l1": 1.7520707107365752e-16,
+      "base_col_l1": 0.0003120993670008164,
+      "stable_col_l1": 6.25556254426284e-08,
+      "argmax_changed": 3,
+      "still_warns": [
+        "Sinkhorn did not converge. You might want to increase the number of iterations `numItermax` or the regularization parameter `reg`."
+      ]
+    },
+    {
+      "shape": [
+        101,
+        7639
+      ],
+      "base_row_l1": 1.8561541192951836e-16,
+      "stable_row_l1": 1.9255430583342559e-16,
+      "base_col_l1": 0.0004123841386010966,
+      "stable_col_l1": 2.1715583554815586e-05,
+      "argmax_changed": 2,
+      "still_warns": [
+        "Sinkhorn did not converge. You might want to increase the number of iterations `numItermax` or the regularization parameter `reg`."
+      ]
+    },
+    {
+      "shape": [
+        101,
+        7639
+      ],
+      "base_row_l1": 3.2786273695961654e-16,
+      "stable_row_l1": 2.983724378680108e-16,
+      "base_col_l1": 5.5551090201791387e-08,
+      "stable_col_l1": 2.260109385266492e-08,
+      "argmax_changed": 0,
+      "still_warns": []
+    },
+    {
+      "shape": [
+        101,
+        7639
+      ],
+      "base_row_l1": 3.642919299551295e-16,
+      "stable_row_l1": 3.4867941867133823e-16,
+      "base_col_l1": 0.0005447790866011962,
+      "stable_col_l1": 2.609441114651955e-08,
+      "argmax_changed": 5,
+      "still_warns": []
+    },
+    {
+      "shape": [
+        101,
+        7639
+      ],
+      "base_row_l1": 1.5785983631388945e-16,
+      "stable_row_l1": 2.0643209364124004e-16,
+      "base_col_l1": 0.0004759424233770744,
+      "stable_col_l1": 7.136442266333074e-08,
+      "argmax_changed": 7,
+      "still_warns": [
+        "Sinkhorn did not converge. You might want to increase the number of iterations `numItermax` or the regularization parameter `reg`."
+      ]
+    },
+    {
+      "shape": [
+        101,
+        7639
+      ],
+      "base_row_l1": 1.6479873021779667e-16,
+      "stable_row_l1": 1.9255430583342559e-16,
+      "base_col_l1": 0.00042036662325285203,
+      "stable_col_l1": 1.5958890654953678e-05,
+      "argmax_changed": 3,
+      "still_warns": [
+        "Sinkhorn did not converge. You might want to increase the number of iterations `numItermax` or the regularization parameter `reg`."
+      ]
+    },
+    {
+      "shape": [
+        101,
+        7639
+      ],
+      "base_row_l1": 3.5388358909926865e-16,
+      "stable_row_l1": 3.382710778154774e-16,
+      "base_col_l1": 0.00020758157402733996,
+      "stable_col_l1": 5.260396660500548e-08,
+      "argmax_changed": 0,
+      "still_warns": []
+    },
+    {
+      "shape": [
+        101,
+        7639
+      ],
+      "base_row_l1": 1.5092094240998222e-16,
+      "stable_row_l1": 2.0816681711721685e-16,
+      "base_col_l1": 0.00038733484638432854,
+      "stable_col_l1": 5.7152110745687344e-08,
+      "argmax_changed": 6,
+      "still_warns": []
+    },
+    {
+      "shape": [
+        101,
+        7639
+      ],
+      "base_row_l1": 1.8041124150158794e-16,
+      "stable_row_l1": 1.682681771697503e-16,
+      "base_col_l1": 0.00043969223586468005,
+      "stable_col_l1": 1.1582035082881016e-05,
+      "argmax_changed": 10,
+      "still_warns": [
+        "Sinkhorn did not converge. You might want to increase the number of iterations `numItermax` or the regularization parameter `reg`."
+      ]
+    },
+    {
+      "shape": [
+        101,
+        7639
+      ],
+      "base_row_l1": 2.7755575615628914e-16,
+      "stable_row_l1": 2.6194324487249787e-16,
+      "base_col_l1": 6.20792911612295e-08,
+      "stable_col_l1": 2.3538016501422872e-08,
+      "argmax_changed": 0,
+      "still_warns": []
+    },
+    {
+      "shape": [
+        101,
+        7639
+      ],
+      "base_row_l1": 3.5041414214731503e-16,
+      "stable_row_l1": 2.931682674400804e-16,
+      "base_col_l1": 0.0005335699524294775,
+      "stable_col_l1": 2.661283870925295e-08,
+      "argmax_changed": 3,
+      "still_warns": []
+    },
+    {
+      "shape": [
+        101,
+        7639
+      ],
+      "base_row_l1": 1.6132928326584306e-16,
+      "stable_row_l1": 1.682681771697503e-16,
+      "base_col_l1": 0.00031884872410806175,
+      "stable_col_l1": 3.5922480520717915e-08,
+      "argmax_changed": 6,
+      "still_warns": []
+    },
+    {
+      "shape": [
+        101,
+        7639
+      ],
+      "base_row_l1": 1.6653345369377348e-16,
+      "stable_row_l1": 1.942890293094024e-16,
+      "base_col_l1": 0.00032540170584787235,
+      "stable_col_l1": 1.4381548560310318e-05,
+      "argmax_changed": 2,
+      "still_warns": [
+        "Sinkhorn did not converge. You might want to increase the number of iterations `numItermax` or the regularization parameter `reg`."
+      ]
+    },
+    {
+      "shape": [
+        101,
+        7639
+      ],
+      "base_row_l1": 3.7816971776294395e-16,
+      "stable_row_l1": 4.215378046623641e-16,
+      "base_col_l1": 7.5291025360674614e-06,
+      "stable_col_l1": 1.684021298163597e-08,
+      "argmax_changed": 0,
+      "still_warns": []
+    },
+    {
+      "shape": [
+        101,
+        7639
+      ],
+      "base_row_l1": 1.474514954580286e-16,
+      "stable_row_l1": 1.682681771697503e-16,
+      "base_col_l1": 3.8548967676764955e-05,
+      "stable_col_l1": 4.394103541254359e-08,
+      "argmax_changed": 0,
+      "still_warns": []
+    },
+    {
+      "shape": [
+        101,
+        7639
+      ],
+      "base_row_l1": 1.3877787807814457e-16,
+      "stable_row_l1": 1.6306400674181987e-16,
+      "base_col_l1": 0.00018944136532776654,
+      "stable_col_l1": 9.994532967384784e-08,
+      "argmax_changed": 9,
+      "still_warns": [
+        "Sinkhorn did not converge. You might want to increase the number of iterations `numItermax` or the regularization parameter `reg`."
+      ]
+    },
+    {
+      "shape": [
+        101,
+        7639
+      ],
+      "base_row_l1": 2.1337098754514727e-16,
+      "stable_row_l1": 2.8796409701215e-16,
+      "base_col_l1": 2.2833534192101893e-07,
+      "stable_col_l1": 2.29048529011241e-08,
+      "argmax_changed": 0,
+      "still_warns": []
+    },
+    {
+      "shape": [
+        101,
+        7639
+      ],
+      "base_row_l1": 3.139849491518021e-16,
+      "stable_row_l1": 3.209238430557093e-16,
+      "base_col_l1": 0.0004968222261939948,
+      "stable_col_l1": 2.7034565713211734e-08,
+      "argmax_changed": 9,
+      "still_warns": []
+    },
+    {
+      "shape": [
+        101,
+        7639
+      ],
+      "base_row_l1": 1.6653345369377348e-16,
+      "stable_row_l1": 1.8735013540549517e-16,
+      "base_col_l1": 0.00024769380291365234,
+      "stable_col_l1": 3.022671233011379e-07,
+      "argmax_changed": 3,
+      "still_warns": [
+        "Sinkhorn did not converge. You might want to increase the number of iterations `numItermax` or the regularization parameter `reg`."
+      ]
+    },
+    {
+      "shape": [
+        101,
+        7639
+      ],
+      "base_row_l1": 1.5612511283791264e-16,
+      "stable_row_l1": 1.97758476261356e-16,
+      "base_col_l1": 0.0004173133285012598,
+      "stable_col_l1": 3.513725223169224e-05,
+      "argmax_changed": 6,
+      "still_warns": [
+        "Sinkhorn did not converge. You might want to increase the number of iterations `numItermax` or the regularization parameter `reg`."
+      ]
+    },
+    {
+      "shape": [
+        101,
+        7639
+      ],
+      "base_row_l1": 4.701100619897147e-16,
+      "stable_row_l1": 4.666406150377611e-16,
+      "base_col_l1": 3.5963366172542775e-07,
+      "stable_col_l1": 1.6695343931557444e-08,
+      "argmax_changed": 0,
+      "still_warns": []
+    },
+    {
+      "shape": [
+        101,
+        7639
+      ],
+      "base_row_l1": 1.2836953722228372e-16,
+      "stable_row_l1": 1.4224732503009818e-16,
+      "base_col_l1": 9.342926722192928e-06,
+      "stable_col_l1": 2.361139815685708e-08,
+      "argmax_changed": 0,
+      "still_warns": []
+    },
+    {
+      "shape": [
+        101,
+        7639
+      ],
+      "base_row_l1": 1.3530843112619095e-16,
+      "stable_row_l1": 1.491862189340054e-16,
+      "base_col_l1": 9.01319719474566e-05,
+      "stable_col_l1": 5.564562648301976e-08,
+      "argmax_changed": 3,
+      "still_warns": []
+    },
+    {
+      "shape": [
+        100,
+        7639
+      ],
+      "base_row_l1": 4.0072112295064244e-16,
+      "stable_row_l1": 3.7816971776294395e-16,
+      "base_col_l1": 0.0001457427130003163,
+      "stable_col_l1": 2.4205858474931783e-08,
+      "argmax_changed": 3,
+      "still_warns": []
+    },
+    {
+      "shape": [
+        100,
+        7639
+      ],
+      "base_row_l1": 1.3704315460216776e-16,
+      "stable_row_l1": 1.8214596497756474e-16,
+      "base_col_l1": 0.0001729808953146521,
+      "stable_col_l1": 7.162857226943628e-07,
+      "argmax_changed": 1,
+      "still_warns": [
+        "Sinkhorn did not converge. You might want to increase the number of iterations `numItermax` or the regularization parameter `reg`."
+      ]
+    },
+    {
+      "shape": [
+        100,
+        7639
+      ],
+      "base_row_l1": 1.717376241217039e-16,
+      "stable_row_l1": 1.6653345369377348e-16,
+      "base_col_l1": 0.0002678992482398713,
+      "stable_col_l1": 1.2125143639622694e-05,
+      "argmax_changed": 1,
+      "still_warns": [
+        "Sinkhorn did not converge. You might want to increase the number of iterations `numItermax` or the regularization parameter `reg`."
+      ]
+    }
+  ],
+  "label_checks": [
+    {
+      "setting": "E6_OxfordPets_0.2",
+      "n": 3680,
+      "changed": 9
+    },
+    {
+      "setting": "E6_OxfordPets_0.4",
+      "n": 3680,
+      "changed": 6
+    },
+    {
+      "setting": "E6_OxfordPets_0.6",
+      "n": 3680,
+      "changed": 4
+    },
+    {
+      "setting": "E6_OxfordPets_0.8",
+      "n": 3680,
+      "changed": 2
+    },
+    {
+      "setting": "E6_Food101_0.2",
+      "n": 15150,
+      "changed": 16
+    },
+    {
+      "setting": "E6_Food101_0.4",
+      "n": 15150,
+      "changed": 16
+    },
+    {
+      "setting": "E6_Food101_0.6",
+      "n": 15150,
+      "changed": 14
+    },
+    {
+      "setting": "E6_Food101_0.8",
+      "n": 15150,
+      "changed": 10
+    },
+    {
+      "setting": "E6_UCF101_0.2",
+      "n": 7639,
+      "changed": 14
+    },
+    {
+      "setting": "E6_UCF101_0.4",
+      "n": 7639,
+      "changed": 15
+    },
+    {
+      "setting": "E6_UCF101_0.6",
+      "n": 7639,
+      "changed": 30
+    },
+    {
+      "setting": "E6_UCF101_0.8",
+      "n": 7639,
+      "changed": 13
+    }
+  ]
+}

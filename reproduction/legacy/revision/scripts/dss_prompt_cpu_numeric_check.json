@@ -1,0 +1,84 @@
+{
+  "passed": true,
+  "device": "cpu",
+  "comparison": "independent adapter vs AST extracted official DSS class and official CCS/CE statements",
+  "official_selector_sha256": "a35336b14c4f3c5c2fdb947bc018a3bd6a315e9be7e6964d2d6ee49f50d7cb2d",
+  "official_trainer_sha256": "7fd73536258bd057319ebe1e3a062a7a4260ee2e9d66f80439f2bd544d8340d7",
+  "adapter_sha256": "69de9affcbb59f7313f73e3ae5deb48ec850d8d5ebe2bf9c2e3d307721916873",
+  "alpha": 0.5,
+  "prior_decay": 0.99,
+  "temperature": null,
+  "n_samples": 32,
+  "n_classes": 6,
+  "epochs": 8,
+  "updates": 32,
+  "state_bitwise_equal": true,
+  "masks_bitwise_equal": true,
+  "gradient_max_error": 0.0,
+  "loss_max_error": 0.0,
+  "parameter_max_error": 0.0,
+  "hidden_truth_permutation_invariant": true,
+  "original_batch_denominator": true,
+  "all_rejected_zero_data_gradient": true,
+  "all_rejected_keeps_momentum_and_decay": true,
+  "checks": [
+    {
+      "epoch": 1,
+      "selected": 32,
+      "ignored_logits": 0,
+      "prior_sum": 0.9999999403953552,
+      "all_state_exact_equal": true
+    },
+    {
+      "epoch": 2,
+      "selected": 32,
+      "ignored_logits": 0,
+      "prior_sum": 1.0000001192092896,
+      "all_state_exact_equal": true
+    },
+    {
+      "epoch": 3,
+      "selected": 6,
+      "ignored_logits": 27,
+      "prior_sum": 1.0000001192092896,
+      "all_state_exact_equal": true
+    },
+    {
+      "epoch": 4,
+      "selected": 7,
+      "ignored_logits": 43,
+      "prior_sum": 1.000000238418579,
+      "all_state_exact_equal": true
+    },
+    {
+      "epoch": 5,
+      "selected": 5,
+      "ignored_logits": 43,
+      "prior_sum": 1.0000001192092896,
+      "all_state_exact_equal": true
+    },
+    {
+      "epoch": 6,
+      "selected": 6,
+      "ignored_logits": 24,
+      "prior_sum": 1.000000238418579,
+      "all_state_exact_equal": true
+    },
+    {
+      "epoch": 7,
+      "selected": 6,
+      "ignored_logits": 17,
+      "prior_sum": 1.000000238418579,
+      "all_state_exact_equal": true
+    },
+    {
+      "epoch": 8,
+      "selected": 5,
+      "ignored_logits": 14,
+      "prior_sum": 1.000000238418579,
+      "all_state_exact_equal": true
+    }
+  ],
+  "real_model_preflight_executed": false,
+  "training_launched": false
+}

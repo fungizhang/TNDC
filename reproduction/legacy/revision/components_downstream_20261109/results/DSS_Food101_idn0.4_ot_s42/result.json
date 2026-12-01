@@ -1,0 +1,15 @@
+{
+  "status": "complete",
+  "method": "DSS",
+  "dataset": "Food101",
+  "rate": 0.4,
+  "condition": "ot",
+  "seed": 42,
+  "smoke": false,
+  "final_accuracy": 68.63366336633663,
+  "last10_accuracy": 68.69108910891089,
+  "primary_accuracy": 68.69108910891089,
+  "elapsed_seconds": 2650.1207160949707,
+  "epochs": 50,
+  "peak_reserved_mib": 1672.0
+}

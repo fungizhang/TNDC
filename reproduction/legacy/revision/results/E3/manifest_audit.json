@@ -1,0 +1,7 @@
+{
+  "samples": 1000000,
+  "changed": 548646,
+  "rejected": 50000,
+  "feature_bundle": "/home/zfj/NewEra/ExpResults/TNDC_R3/scalability/clothing1m_noisy_full_dinov2.pth",
+  "manifest_sha256": "081c79d5757a4ebe87b306076a706850359d404e66a8d916cd7bd21c47cee07f"
+}

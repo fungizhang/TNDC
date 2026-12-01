@@ -1,0 +1,37 @@
+{
+  "status": "post_hoc_preview_from_full_24637_run_not_balanced_rerun",
+  "runs": [
+    {
+      "seed": 42,
+      "before_accuracy": 0.6093705296516418,
+      "after_accuracy": 0.5962920188903809,
+      "gain_pp": -1.3078510761260986
+    },
+    {
+      "seed": 43,
+      "before_accuracy": 0.6080770492553711,
+      "after_accuracy": 0.588100016117096,
+      "gain_pp": -1.9977033138275146
+    },
+    {
+      "seed": 44,
+      "before_accuracy": 0.6115263104438782,
+      "after_accuracy": 0.5949985384941101,
+      "gain_pp": -1.6527771949768066
+    },
+    {
+      "seed": 45,
+      "before_accuracy": 0.6112388372421265,
+      "after_accuracy": 0.5987352728843689,
+      "gain_pp": -1.2503564357757568
+    },
+    {
+      "seed": 46,
+      "before_accuracy": 0.6010347604751587,
+      "after_accuracy": 0.5849382281303406,
+      "gain_pp": -1.6096532344818115
+    }
+  ],
+  "gain_pp_mean": -1.5636682510375977,
+  "gain_pp_std": 0.30085219746818503
+}

@@ -1,0 +1,4 @@
+variant,description,json_file,full_acc,ndc_acc,non_ndc_acc,n_changed_total,n_changed_ndc,gain_over_C_ndc
+D,Full TNDC            (clustering + MLLM arbitration + balanced prototype),tndc_outputs/dino_mod_labels_cifar100_idn_0.6_seed42_R11_D.json,84.4380,82.4763,85.4677,28818,11525,
+elbow,elbow,tndc_outputs/dino_mod_labels_cifar100_idn_0.6_seed42_R34_elbow_c100.json,80.0060,77.3168,81.4175,25486,10242,
+oracle,oracle,tndc_outputs/dino_mod_labels_cifar100_idn_0.6_seed42_R34_oracle_c100.json,85.8060,84.1148,86.6937,26980,10845,

@@ -1,0 +1,338 @@
+[
+  {
+    "method": "DSS",
+    "dataset": "OxfordPets",
+    "rate": 0.4,
+    "condition": "lra",
+    "smoke": true,
+    "id": "DSS_OxfordPets_idn0.4_lra_s42_smoke"
+  },
+  {
+    "method": "DSS",
+    "dataset": "OxfordPets",
+    "rate": 0.4,
+    "condition": "dld",
+    "smoke": true,
+    "id": "DSS_OxfordPets_idn0.4_dld_s42_smoke"
+  },
+  {
+    "method": "DSS",
+    "dataset": "OxfordPets",
+    "rate": 0.4,
+    "condition": "ot",
+    "smoke": true,
+    "id": "DSS_OxfordPets_idn0.4_ot_s42_smoke"
+  },
+  {
+    "method": "VBL",
+    "dataset": "OxfordPets",
+    "rate": 0.4,
+    "condition": "lra",
+    "smoke": true,
+    "id": "VBL_OxfordPets_idn0.4_lra_s42_smoke"
+  },
+  {
+    "method": "VBL",
+    "dataset": "OxfordPets",
+    "rate": 0.4,
+    "condition": "dld",
+    "smoke": true,
+    "id": "VBL_OxfordPets_idn0.4_dld_s42_smoke"
+  },
+  {
+    "method": "VBL",
+    "dataset": "OxfordPets",
+    "rate": 0.4,
+    "condition": "ot",
+    "smoke": true,
+    "id": "VBL_OxfordPets_idn0.4_ot_s42_smoke"
+  },
+  {
+    "method": "DSS",
+    "dataset": "OxfordPets",
+    "rate": 0.4,
+    "condition": "lra",
+    "smoke": false,
+    "id": "DSS_OxfordPets_idn0.4_lra_s42"
+  },
+  {
+    "method": "DSS",
+    "dataset": "OxfordPets",
+    "rate": 0.4,
+    "condition": "dld",
+    "smoke": false,
+    "id": "DSS_OxfordPets_idn0.4_dld_s42"
+  },
+  {
+    "method": "DSS",
+    "dataset": "OxfordPets",
+    "rate": 0.4,
+    "condition": "ot",
+    "smoke": false,
+    "id": "DSS_OxfordPets_idn0.4_ot_s42"
+  },
+  {
+    "method": "VBL",
+    "dataset": "OxfordPets",
+    "rate": 0.4,
+    "condition": "lra",
+    "smoke": false,
+    "id": "VBL_OxfordPets_idn0.4_lra_s42"
+  },
+  {
+    "method": "VBL",
+    "dataset": "OxfordPets",
+    "rate": 0.4,
+    "condition": "dld",
+    "smoke": false,
+    "id": "VBL_OxfordPets_idn0.4_dld_s42"
+  },
+  {
+    "method": "VBL",
+    "dataset": "OxfordPets",
+    "rate": 0.4,
+    "condition": "ot",
+    "smoke": false,
+    "id": "VBL_OxfordPets_idn0.4_ot_s42"
+  },
+  {
+    "method": "DSS",
+    "dataset": "OxfordPets",
+    "rate": 0.6,
+    "condition": "lra",
+    "smoke": false,
+    "id": "DSS_OxfordPets_idn0.6_lra_s42"
+  },
+  {
+    "method": "DSS",
+    "dataset": "OxfordPets",
+    "rate": 0.6,
+    "condition": "dld",
+    "smoke": false,
+    "id": "DSS_OxfordPets_idn0.6_dld_s42"
+  },
+  {
+    "method": "DSS",
+    "dataset": "OxfordPets",
+    "rate": 0.6,
+    "condition": "ot",
+    "smoke": false,
+    "id": "DSS_OxfordPets_idn0.6_ot_s42"
+  },
+  {
+    "method": "VBL",
+    "dataset": "OxfordPets",
+    "rate": 0.6,
+    "condition": "lra",
+    "smoke": false,
+    "id": "VBL_OxfordPets_idn0.6_lra_s42"
+  },
+  {
+    "method": "VBL",
+    "dataset": "OxfordPets",
+    "rate": 0.6,
+    "condition": "dld",
+    "smoke": false,
+    "id": "VBL_OxfordPets_idn0.6_dld_s42"
+  },
+  {
+    "method": "VBL",
+    "dataset": "OxfordPets",
+    "rate": 0.6,
+    "condition": "ot",
+    "smoke": false,
+    "id": "VBL_OxfordPets_idn0.6_ot_s42"
+  },
+  {
+    "method": "DSS",
+    "dataset": "UCF101",
+    "rate": 0.4,
+    "condition": "lra",
+    "smoke": false,
+    "id": "DSS_UCF101_idn0.4_lra_s42"
+  },
+  {
+    "method": "DSS",
+    "dataset": "UCF101",
+    "rate": 0.4,
+    "condition": "dld",
+    "smoke": false,
+    "id": "DSS_UCF101_idn0.4_dld_s42"
+  },
+  {
+    "method": "DSS",
+    "dataset": "UCF101",
+    "rate": 0.4,
+    "condition": "ot",
+    "smoke": false,
+    "id": "DSS_UCF101_idn0.4_ot_s42"
+  },
+  {
+    "method": "VBL",
+    "dataset": "UCF101",
+    "rate": 0.4,
+    "condition": "lra",
+    "smoke": false,
+    "id": "VBL_UCF101_idn0.4_lra_s42"
+  },
+  {
+    "method": "VBL",
+    "dataset": "UCF101",
+    "rate": 0.4,
+    "condition": "dld",
+    "smoke": false,
+    "id": "VBL_UCF101_idn0.4_dld_s42"
+  },
+  {
+    "method": "VBL",
+    "dataset": "UCF101",
+    "rate": 0.4,
+    "condition": "ot",
+    "smoke": false,
+    "id": "VBL_UCF101_idn0.4_ot_s42"
+  },
+  {
+    "method": "DSS",
+    "dataset": "UCF101",
+    "rate": 0.6,
+    "condition": "lra",
+    "smoke": false,
+    "id": "DSS_UCF101_idn0.6_lra_s42"
+  },
+  {
+    "method": "DSS",
+    "dataset": "UCF101",
+    "rate": 0.6,
+    "condition": "dld",
+    "smoke": false,
+    "id": "DSS_UCF101_idn0.6_dld_s42"
+  },
+  {
+    "method": "DSS",
+    "dataset": "UCF101",
+    "rate": 0.6,
+    "condition": "ot",
+    "smoke": false,
+    "id": "DSS_UCF101_idn0.6_ot_s42"
+  },
+  {
+    "method": "VBL",
+    "dataset": "UCF101",
+    "rate": 0.6,
+    "condition": "lra",
+    "smoke": false,
+    "id": "VBL_UCF101_idn0.6_lra_s42"
+  },
+  {
+    "method": "VBL",
+    "dataset": "UCF101",
+    "rate": 0.6,
+    "condition": "dld",
+    "smoke": false,
+    "id": "VBL_UCF101_idn0.6_dld_s42"
+  },
+  {
+    "method": "VBL",
+    "dataset": "UCF101",
+    "rate": 0.6,
+    "condition": "ot",
+    "smoke": false,
+    "id": "VBL_UCF101_idn0.6_ot_s42"
+  },
+  {
+    "method": "DSS",
+    "dataset": "Food101",
+    "rate": 0.4,
+    "condition": "lra",
+    "smoke": false,
+    "id": "DSS_Food101_idn0.4_lra_s42"
+  },
+  {
+    "method": "DSS",
+    "dataset": "Food101",
+    "rate": 0.4,
+    "condition": "dld",
+    "smoke": false,
+    "id": "DSS_Food101_idn0.4_dld_s42"
+  },
+  {
+    "method": "DSS",
+    "dataset": "Food101",
+    "rate": 0.4,
+    "condition": "ot",
+    "smoke": false,
+    "id": "DSS_Food101_idn0.4_ot_s42"
+  },
+  {
+    "method": "VBL",
+    "dataset": "Food101",
+    "rate": 0.4,
+    "condition": "lra",
+    "smoke": false,
+    "id": "VBL_Food101_idn0.4_lra_s42"
+  },
+  {
+    "method": "VBL",
+    "dataset": "Food101",
+    "rate": 0.4,
+    "condition": "dld",
+    "smoke": false,
+    "id": "VBL_Food101_idn0.4_dld_s42"
+  },
+  {
+    "method": "VBL",
+    "dataset": "Food101",
+    "rate": 0.4,
+    "condition": "ot",
+    "smoke": false,
+    "id": "VBL_Food101_idn0.4_ot_s42"
+  },
+  {
+    "method": "DSS",
+    "dataset": "Food101",
+    "rate": 0.6,
+    "condition": "lra",
+    "smoke": false,
+    "id": "DSS_Food101_idn0.6_lra_s42"
+  },
+  {
+    "method": "DSS",
+    "dataset": "Food101",
+    "rate": 0.6,
+    "condition": "dld",
+    "smoke": false,
+    "id": "DSS_Food101_idn0.6_dld_s42"
+  },
+  {
+    "method": "DSS",
+    "dataset": "Food101",
+    "rate": 0.6,
+    "condition": "ot",
+    "smoke": false,
+    "id": "DSS_Food101_idn0.6_ot_s42"
+  },
+  {
+    "method": "VBL",
+    "dataset": "Food101",
+    "rate": 0.6,
+    "condition": "lra",
+    "smoke": false,
+    "id": "VBL_Food101_idn0.6_lra_s42"
+  },
+  {
+    "method": "VBL",
+    "dataset": "Food101",
+    "rate": 0.6,
+    "condition": "dld",
+    "smoke": false,
+    "id": "VBL_Food101_idn0.6_dld_s42"
+  },
+  {
+    "method": "VBL",
+    "dataset": "Food101",
+    "rate": 0.6,
+    "condition": "ot",
+    "smoke": false,
+    "id": "VBL_Food101_idn0.6_ot_s42"
+  }
+]

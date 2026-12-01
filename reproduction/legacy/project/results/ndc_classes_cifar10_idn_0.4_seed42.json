@@ -1,0 +1,94 @@
+{
+  "dataset": "cifar10",
+  "noise_mode": "idn",
+  "noise_ratio": 0.4,
+  "seed": 42,
+  "num_total_classes": 10,
+  "num_ndc_classes": 0,
+  "ndc_classes": [],
+  "ndc_subset_indices": [],
+  "ndc_subset_size": 0,
+  "total_samples": 50000,
+  "per_class_details": [
+    {
+      "noisy_class": 0,
+      "total_samples": 5912,
+      "n_correct": 2982,
+      "dominant_other_class": 8,
+      "dominant_other_count": 1816,
+      "is_ndc": false
+    },
+    {
+      "noisy_class": 1,
+      "total_samples": 3484,
+      "n_correct": 3058,
+      "dominant_other_class": 2,
+      "dominant_other_count": 103,
+      "is_ndc": false
+    },
+    {
+      "noisy_class": 2,
+      "total_samples": 4529,
+      "n_correct": 3042,
+      "dominant_other_class": 1,
+      "dominant_other_count": 829,
+      "is_ndc": false
+    },
+    {
+      "noisy_class": 3,
+      "total_samples": 6196,
+      "n_correct": 3036,
+      "dominant_other_class": 7,
+      "dominant_other_count": 1310,
+      "is_ndc": false
+    },
+    {
+      "noisy_class": 4,
+      "total_samples": 3377,
+      "n_correct": 3038,
+      "dominant_other_class": 3,
+      "dominant_other_count": 254,
+      "is_ndc": false
+    },
+    {
+      "noisy_class": 5,
+      "total_samples": 3079,
+      "n_correct": 3015,
+      "dominant_other_class": 2,
+      "dominant_other_count": 25,
+      "is_ndc": false
+    },
+    {
+      "noisy_class": 6,
+      "total_samples": 3924,
+      "n_correct": 2967,
+      "dominant_other_class": 1,
+      "dominant_other_count": 459,
+      "is_ndc": false
+    },
+    {
+      "noisy_class": 7,
+      "total_samples": 8001,
+      "n_correct": 3014,
+      "dominant_other_class": 9,
+      "dominant_other_count": 2025,
+      "is_ndc": false
+    },
+    {
+      "noisy_class": 8,
+      "total_samples": 3590,
+      "n_correct": 3004,
+      "dominant_other_class": 1,
+      "dominant_other_count": 249,
+      "is_ndc": false
+    },
+    {
+      "noisy_class": 9,
+      "total_samples": 7908,
+      "n_correct": 2945,
+      "dominant_other_class": 0,
+      "dominant_other_count": 1832,
+      "is_ndc": false
+    }
+  ]
+}

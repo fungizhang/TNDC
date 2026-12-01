@@ -1,0 +1,39 @@
+{
+  "method": "VBL",
+  "dataset": "OxfordPets",
+  "rate": 0.4,
+  "condition": "original",
+  "seed": 42,
+  "n_train": 3680,
+  "n_test": 3669,
+  "classes": 37,
+  "epochs": 50,
+  "warmup": 0,
+  "batch_size": 32,
+  "lr": 0.01,
+  "l1": 5e-06,
+  "l2": 0.0,
+  "precision": "float32",
+  "source": {
+    "pretrained_weight_sha256": "f37072fd47e89c5e827621c5baffa7500819f7896bbacec160b1a16c560e07ec",
+    "author": "https://github.com/cswjl/variation-bounded-loss",
+    "loss_sha256": "be09f3aeb74fe2b07e27da2ec74b5834947737992fc3da9240c5f36a9e8b900b",
+    "model_sha256": "b67629f0d17dd31c17f4952fa5f8d4f41f74d74453aa9e649a160645ee0f7dd8",
+    "variant": "NCEandVCE",
+    "config": "Author CIFAR defaults. New image datasets: preregistered ResNet18 ImageNet pretrained, 224 input, 50 epochs, CIFAR100 loss/L1 settings transferred without tuning."
+  },
+  "inputs": {
+    "train_manifest": "/home/zfj/projects/paper1/TNDC-main/revision4_20261013/results/E6/E6_OxfordPets_0.4/manifest.json",
+    "train_manifest_sha256": "741838c655564d79872ffca39c474240adc8cb1105a782f5a4a7a03e248fc1fb",
+    "noisy_sha256": "e07c01f7115c57d38bf143d093aee4238a52f8faef1ac9ee0b64245e3f607c35",
+    "corrected_sha256": "2a374547c7df84dfd0d14f5286763dd7f4b9629198c28d430697a1f4c5b500bb",
+    "test_manifest_sha256": "d8662d090410deb6ad0135fdf979005222f6f17f9ea87326119cd7bc4987f4e5",
+    "split": "timm/oxford-iiit-pet official test, 3669 images; existing official train 3680 preserved; encoded train/test hashes disjoint."
+  },
+  "initial_weights_sha256": "96e6b5a01b1be4efacc483ab9e07ca9d89d87966da719e1926e5a3024f118843",
+  "runner_sha256": "47f151cd91ce7fdcda3cc50fa34913a292f4fc5c22048ebf2b886777f8894636",
+  "primary_metric": "Final test top1 for VBL, last10 test top1 mean for DSS/FINE; report both final and last10 for all",
+  "test_policy": "Fixed independent test set; never used to select epoch, tune settings, construct prototypes or correct labels.",
+  "scope": "Downstream classification, retain all training images; labels only replaced; no additional open-set deletion",
+  "smoke": false
+}

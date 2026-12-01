@@ -1,0 +1,4 @@
+variant,description,json_file,full_acc,ndc_acc,non_ndc_acc,n_changed_total,n_changed_ndc,gain_over_C_ndc
+default,default,tndc_outputs/dino_mod_labels_cifar100_idn_0.6_seed42_R11_D.json,84.4380,82.4763,85.4677,28818,11525,
+strict,strict,tndc_outputs/dino_mod_labels_cifar100_idn_0.6_seed42_R36_prompt_strict.json,82.2720,79.5073,83.7232,29090,11623,
+lenient,lenient,tndc_outputs/dino_mod_labels_cifar100_idn_0.6_seed42_R36_prompt_lenient.json,84.3960,82.3834,85.4524,28833,11538,

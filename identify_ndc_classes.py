@@ -35,6 +35,8 @@ def main():
                    help='Output JSON file path.')
     p.add_argument('--seed', type=int, default=42,
                    help='Used to ensure same noisy labels as TNDC pipeline.')
+    p.add_argument('--data_root', default=None, help='Exact CIFAR pickle directory')
+    p.add_argument('--noise_file', default='', help='Saved noisy-label JSON for exact replay')
     args = p.parse_args()
 
     # --- random seed for reproducible noise ---
@@ -47,15 +49,16 @@ def main():
     from dataloader import dataloader_cifar as dataloader
 
     path_map = {
-        'cifar10':  '../../../dataset/cifar-10-batches-py',
-        'cifar100': '../../../dataset/cifar-100-python',
+        'cifar10':  './datasets/cifar-10-batches-py',
+        'cifar100': './datasets/cifar-100-python',
     }
     loader = dataloader.cifar_dataloader(
         args.dataset_name,
         noise_mode=args.noise_mode,
         noise_ratio=args.noise_ratio,
         batch_size=64, num_workers=4,
-        root_dir=path_map[args.dataset_name],
+        root_dir=args.data_root or path_map[args.dataset_name],
+        noise_file=args.noise_file,
         model='dino',
     )
     train_loader = loader.run('train')

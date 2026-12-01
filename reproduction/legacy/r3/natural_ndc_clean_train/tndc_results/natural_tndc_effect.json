@@ -1,0 +1,163 @@
+{
+  "samples": 24637,
+  "before_accuracy": 0.6173641085624695,
+  "after_accuracy": 0.594309389591217,
+  "gain_pp": -2.305471897125244,
+  "labels_changed": 10709,
+  "by_observed_noisy_class": [
+    {
+      "observed_class": 0,
+      "observed_name": "T-shirt",
+      "samples": 2532,
+      "before_correct": 1198,
+      "before_accuracy": 0.4731437598736177,
+      "after_correct": 1315,
+      "after_accuracy": 0.5193522906793049,
+      "gain_pp": 4.62085308056872,
+      "labels_changed": 1651
+    },
+    {
+      "observed_class": 1,
+      "observed_name": "shirt",
+      "samples": 2336,
+      "before_correct": 1476,
+      "before_accuracy": 0.6318493150684932,
+      "after_correct": 1566,
+      "after_accuracy": 0.6703767123287672,
+      "gain_pp": 3.8527397260273974,
+      "labels_changed": 1136
+    },
+    {
+      "observed_class": 2,
+      "observed_name": "knitwear",
+      "samples": 1760,
+      "before_correct": 398,
+      "before_accuracy": 0.22613636363636364,
+      "after_correct": 813,
+      "after_accuracy": 0.46193181818181817,
+      "gain_pp": 23.579545454545453,
+      "labels_changed": 1186
+    },
+    {
+      "observed_class": 3,
+      "observed_name": "chiffon",
+      "samples": 1402,
+      "before_correct": 1168,
+      "before_accuracy": 0.833095577746077,
+      "after_correct": 991,
+      "after_accuracy": 0.7068473609129815,
+      "gain_pp": -12.624821683309557,
+      "labels_changed": 306
+    },
+    {
+      "observed_class": 4,
+      "observed_name": "sweater",
+      "samples": 497,
+      "before_correct": 149,
+      "before_accuracy": 0.29979879275653926,
+      "after_correct": 225,
+      "after_accuracy": 0.45271629778672035,
+      "gain_pp": 15.29175050301811,
+      "labels_changed": 238
+    },
+    {
+      "observed_class": 5,
+      "observed_name": "hoodie",
+      "samples": 1532,
+      "before_correct": 1250,
+      "before_accuracy": 0.8159268929503917,
+      "after_correct": 1110,
+      "after_accuracy": 0.7245430809399478,
+      "gain_pp": -9.138381201044387,
+      "labels_changed": 447
+    },
+    {
+      "observed_class": 6,
+      "observed_name": "windbreaker",
+      "samples": 1842,
+      "before_correct": 807,
+      "before_accuracy": 0.4381107491856677,
+      "after_correct": 1085,
+      "after_accuracy": 0.5890336590662324,
+      "gain_pp": 15.09229098805646,
+      "labels_changed": 724
+    },
+    {
+      "observed_class": 7,
+      "observed_name": "jacket",
+      "samples": 1357,
+      "before_correct": 388,
+      "before_accuracy": 0.28592483419307296,
+      "after_correct": 690,
+      "after_accuracy": 0.5084745762711864,
+      "gain_pp": 22.254974207811347,
+      "labels_changed": 857
+    },
+    {
+      "observed_class": 8,
+      "observed_name": "down coat",
+      "samples": 1466,
+      "before_correct": 1103,
+      "before_accuracy": 0.752387448840382,
+      "after_correct": 824,
+      "after_accuracy": 0.5620736698499318,
+      "gain_pp": -19.03137789904502,
+      "labels_changed": 496
+    },
+    {
+      "observed_class": 9,
+      "observed_name": "suit",
+      "samples": 1824,
+      "before_correct": 1668,
+      "before_accuracy": 0.9144736842105263,
+      "after_correct": 1480,
+      "after_accuracy": 0.8114035087719298,
+      "gain_pp": -10.307017543859649,
+      "labels_changed": 318
+    },
+    {
+      "observed_class": 10,
+      "observed_name": "shawl",
+      "samples": 1762,
+      "before_correct": 1695,
+      "before_accuracy": 0.9619750283768445,
+      "after_correct": 1608,
+      "after_accuracy": 0.9125993189557321,
+      "gain_pp": -4.937570942111237,
+      "labels_changed": 170
+    },
+    {
+      "observed_class": 11,
+      "observed_name": "dress",
+      "samples": 2854,
+      "before_correct": 1394,
+      "before_accuracy": 0.48843728100911005,
+      "after_correct": 1372,
+      "after_accuracy": 0.48072880168185006,
+      "gain_pp": -0.7708479327259986,
+      "labels_changed": 1116
+    },
+    {
+      "observed_class": 12,
+      "observed_name": "vest",
+      "samples": 1508,
+      "before_correct": 824,
+      "before_accuracy": 0.5464190981432361,
+      "after_correct": 644,
+      "after_accuracy": 0.4270557029177719,
+      "gain_pp": -11.936339522546419,
+      "labels_changed": 979
+    },
+    {
+      "observed_class": 13,
+      "observed_name": "underwear",
+      "samples": 1965,
+      "before_correct": 1692,
+      "before_accuracy": 0.8610687022900764,
+      "after_correct": 919,
+      "after_accuracy": 0.4676844783715013,
+      "gain_pp": -39.338422391857506,
+      "labels_changed": 1085
+    }
+  ]
+}

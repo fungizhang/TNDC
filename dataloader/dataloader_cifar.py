@@ -22,7 +22,7 @@ class cifar_dataset(Dataset):
         self.mode = mode  
         # 有噪声标签json文件时关闭
         os.makedirs(os.path.join(root_dir, 'noise_file'), exist_ok=True)
-        noise_file = os.path.join(root_dir, 'noise_file', dataset + '_' + noise_mode + '_' + str(r))
+        noise_file = noise_file or os.path.join(root_dir, 'noise_file', dataset + '_' + noise_mode + '_' + str(r))
 
 
         # 定义 CIFAR-10 的标准非对称噪声映射（参考：https://arxiv.org/abs/1803.11364）
@@ -118,10 +118,10 @@ class cifar_dataset(Dataset):
             elif noise_mode == 'real':
                 print("22222222222222222222222222222222222")
                 if dataset == 'cifar10':
-                    noise_label = torch.load('/mnt/zfj/dataset/cifar-10-100n-main/data/CIFAR-10_human.pt', weights_only=False)
+                    noise_label = torch.load(os.path.join(os.environ.get('TNDC_CIFARN_ROOT', './datasets/cifar-10-100n/data'), 'CIFAR-10_human.pt'), weights_only=False)
                     noise_label = list(noise_label['worse_label'])
                 else:
-                    noise_label = torch.load('/mnt/zfj/dataset/cifar-10-100n-main/data/CIFAR-100_human.pt', weights_only=False)
+                    noise_label = torch.load(os.path.join(os.environ.get('TNDC_CIFARN_ROOT', './datasets/cifar-10-100n/data'), 'CIFAR-100_human.pt'), weights_only=False)
                     noise_label = list(noise_label['noisy_label'])
                 for i in range(len(noise_label)):
                     noise_label[i] = int(noise_label[i])

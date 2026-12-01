@@ -1,0 +1,18 @@
+{
+  "dataset": "Flowers102",
+  "rate": 0.4,
+  "noise_seed": 42,
+  "correction_seed": 42,
+  "manifest_sha256": "ccbd1fc9a39e909e80344ac68d5291bd81cbf2e8bfee46b3417873eee8657fe5",
+  "noise": "Original class-specific random-linear-map IDN construction on RGB images resized to32x32 with bilinear interpolation, raw CHW pixels0..255, truncated-normal flip probability std0.1; no seed or class selection",
+  "TNDC": "R3 core; frozen DINOv2 ViT-L/14 reg4; Qwen2.5-VL7B; K10,N5,tau0.4,mcs5,correlation,M1000,top_ratio0.9,open percentile95,no per-class alpha; same parameters across all datasets and noise settings",
+  "scope": "TNDC correction only. Overall/NDC/nonNDC correction accuracy, harmful and beneficial transitions, retention. No downstream training.",
+  "truth": "Used only for synthetic noise generation and reporting; never in semantic selection or parameter choice",
+  "execution_placement": "Automatic CPU weight offload with GPU model-weight budget 12GiB; original image, dtype, prompt and decoding unchanged",
+  "guard": {
+    "policy": "R12 R13 controller, aggregate zfj daytime budget 48000 MiB",
+    "gpu": 2,
+    "budget_mib": 17500
+  },
+  "smoke": false
+}

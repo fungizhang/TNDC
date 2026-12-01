@@ -1,0 +1,146 @@
+[
+  {
+    "id": "DSS_cifar10_idn0.4_original_s42",
+    "result": {
+      "status": "complete",
+      "method": "DSS",
+      "dataset": "cifar10",
+      "rate": 0.4,
+      "condition": "original",
+      "seed": 42,
+      "smoke": false,
+      "primary_accuracy": 90.78299999999999,
+      "averaging_last_epochs": 10,
+      "final_accuracy": 90.6,
+      "elapsed_seconds": 2331.4290437698364,
+      "peak_allocated_mib": 731.912109375,
+      "peak_reserved_mib": 992.0
+    }
+  },
+  {
+    "id": "DSS_cifar10_idn0.4_tndc_s42",
+    "result": {
+      "status": "complete",
+      "method": "DSS",
+      "dataset": "cifar10",
+      "rate": 0.4,
+      "condition": "tndc",
+      "seed": 42,
+      "smoke": false,
+      "primary_accuracy": 93.508,
+      "averaging_last_epochs": 10,
+      "final_accuracy": 93.31,
+      "elapsed_seconds": 1683.4358007907867,
+      "peak_allocated_mib": 731.912109375,
+      "peak_reserved_mib": 992.0
+    }
+  },
+  {
+    "id": "DSS_cifar10_idn0.6_original_s42",
+    "result": {
+      "status": "complete",
+      "method": "DSS",
+      "dataset": "cifar10",
+      "rate": 0.6,
+      "condition": "original",
+      "seed": 42,
+      "smoke": false,
+      "primary_accuracy": 59.033,
+      "averaging_last_epochs": 10,
+      "final_accuracy": 58.59,
+      "elapsed_seconds": 1740.6129972934723,
+      "peak_allocated_mib": 733.28662109375,
+      "peak_reserved_mib": 992.0
+    }
+  },
+  {
+    "id": "DSS_cifar10_idn0.6_tndc_s42",
+    "result": {
+      "status": "complete",
+      "method": "DSS",
+      "dataset": "cifar10",
+      "rate": 0.6,
+      "condition": "tndc",
+      "seed": 42,
+      "smoke": false,
+      "primary_accuracy": 92.50099999999999,
+      "averaging_last_epochs": 10,
+      "final_accuracy": 92.27,
+      "elapsed_seconds": 1647.1618626117706,
+      "peak_allocated_mib": 731.912109375,
+      "peak_reserved_mib": 992.0
+    }
+  },
+  {
+    "id": "DSS_cifar100_idn0.4_original_s42",
+    "result": {
+      "status": "complete",
+      "method": "DSS",
+      "dataset": "cifar100",
+      "rate": 0.4,
+      "condition": "original",
+      "seed": 42,
+      "smoke": false,
+      "primary_accuracy": 70.68299999999999,
+      "averaging_last_epochs": 10,
+      "final_accuracy": 70.46,
+      "elapsed_seconds": 1727.4703297615051,
+      "peak_allocated_mib": 3349.2939453125,
+      "peak_reserved_mib": 3590.0
+    }
+  },
+  {
+    "id": "DSS_cifar100_idn0.4_tndc_s42",
+    "result": {
+      "status": "complete",
+      "method": "DSS",
+      "dataset": "cifar100",
+      "rate": 0.4,
+      "condition": "tndc",
+      "seed": 42,
+      "smoke": false,
+      "primary_accuracy": 73.799,
+      "averaging_last_epochs": 10,
+      "final_accuracy": 73.74,
+      "elapsed_seconds": 1670.1662187576294,
+      "peak_allocated_mib": 3349.2939453125,
+      "peak_reserved_mib": 3590.0
+    }
+  },
+  {
+    "id": "DSS_cifar100_idn0.6_original_s42",
+    "result": {
+      "status": "complete",
+      "method": "DSS",
+      "dataset": "cifar100",
+      "rate": 0.6,
+      "condition": "original",
+      "seed": 42,
+      "smoke": false,
+      "primary_accuracy": 57.163,
+      "averaging_last_epochs": 10,
+      "final_accuracy": 57.01,
+      "elapsed_seconds": 1447.507785320282,
+      "peak_allocated_mib": 3349.2939453125,
+      "peak_reserved_mib": 3590.0
+    }
+  },
+  {
+    "id": "DSS_cifar100_idn0.6_tndc_s42",
+    "result": {
+      "status": "complete",
+      "method": "DSS",
+      "dataset": "cifar100",
+      "rate": 0.6,
+      "condition": "tndc",
+      "seed": 42,
+      "smoke": false,
+      "primary_accuracy": 73.28799999999998,
+      "averaging_last_epochs": 10,
+      "final_accuracy": 73.55,
+      "elapsed_seconds": 1722.171091079712,
+      "peak_allocated_mib": 3349.2939453125,
+      "peak_reserved_mib": 3590.0
+    }
+  }
+]

@@ -1,0 +1,15 @@
+{
+  "status": "complete",
+  "method": "DSS",
+  "dataset": "cifar10",
+  "rate": 0.6,
+  "condition": "tndc",
+  "seed": 42,
+  "smoke": true,
+  "primary_accuracy": 10.15625,
+  "averaging_last_epochs": 3,
+  "final_accuracy": 7.8125,
+  "elapsed_seconds": 2.7600624561309814,
+  "peak_allocated_mib": 437.97998046875,
+  "peak_reserved_mib": 562.0
+}

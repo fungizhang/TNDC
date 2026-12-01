@@ -1,0 +1,47 @@
+{
+  "method": "FINE",
+  "dataset": "cifar10",
+  "rate": 0.4,
+  "condition": "original",
+  "seed": 42,
+  "n_train": 50000,
+  "n_test": 10000,
+  "classes": 10,
+  "epochs": 300,
+  "warmup": 150,
+  "batch_size": 128,
+  "lr": 0.005,
+  "l1": 0.0,
+  "l2": 0.0005,
+  "precision": "float32",
+  "source": {
+    "author": "https://github.com/shengmengmeng/FINE",
+    "variant": "SED + FINE",
+    "source_hashes": {
+      "SED_FINE.py": "7801fb7f50b66d35b3c271d1f22759f8d790fcaf460c74f9d8ecf2eaaaa2893b",
+      "model/SevenCNN.py": "bd32ff625a8854414fb6921b7620fb5319bb381452da8a5f42734b3cc6e12abc",
+      "utils/SCS.py": "8866374c8b60d9418dea752541786d3fbe1783c8a6f06f524cc86e8ed0757ec1",
+      "utils/SCR.py": "8a8e1e77bce8d7ed131f1ef54a09186fcc417f003df6255c8242e23b75025471",
+      "utils/ema.py": "19a7f285eb22587d6c2d3f66b8b34018604449ea91b236bc9ce47a1c5027325e",
+      "utils/loss.py": "c55e3caa9b63fcc6de33ec5ef885a58ef580a3cf1b4814fe6e8cf6b91cecf33d"
+    },
+    "config": "IDN extension: author asymmetric40 config transferred to both IDN40/60 and CIFAR10/100; 300epochs,150warmup,.05warmup LR,.005 main LR, cosine170 to300 ending .00005; alpha1 beta.1 gamma.004 EMA.99. Author CNN,SCS,SCR,EMA,negative loss and CIFAR10Policy retained.",
+    "adaptations": "Same supplied labels. Vectorized membership equivalent to author loop. Empty subsets contribute zero, preventing NaN. Training ground truth never used."
+  },
+  "inputs": {
+    "noisy_file": "/home/zfj/dataset/cifar-10-batches-py/noise_file/cifar10_idn_0.4",
+    "noisy_sha256": "a2b19d43830740c2c43064e90cfddc1822b7a14b2843360bc8ce4ff4224aa232",
+    "corrected_file": "/home/zfj/dataset/dino_mod/cifar10/dino_mod_labels_idn_0.4.json",
+    "corrected_sha256": "c033e5fd64acc3aa085904735f7f06ca568676a179d8c355baeff084313a761a",
+    "original_label_accuracy": 0.60202,
+    "corrected_label_accuracy": 0.94582,
+    "changed_labels": 18291,
+    "policy": "Use all 50000 original train images. Replace labels only; preserve all other controls. Fixed existing corruption across training seeds."
+  },
+  "initial_weights_sha256": "51e08629ffc2ca58fe539a2545debfb08e977f6286b84fe5a63fd594d8a60070",
+  "runner_sha256": "47f151cd91ce7fdcda3cc50fa34913a292f4fc5c22048ebf2b886777f8894636",
+  "primary_metric": "Final test top1 for VBL, last10 test top1 mean for DSS/FINE; report both final and last10 for all",
+  "test_policy": "Fixed independent test set; never used to select epoch, tune settings, construct prototypes or correct labels.",
+  "scope": "Downstream classification, retain all training images; labels only replaced; no additional open-set deletion",
+  "smoke": false
+}

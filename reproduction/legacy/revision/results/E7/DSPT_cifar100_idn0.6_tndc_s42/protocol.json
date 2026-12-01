@@ -1,0 +1,67 @@
+{
+  "method": "DSPT",
+  "implementation": "Paper-based reproduction, not author code. CoOp shared16token prompt at end, class names from CIFAR metadata, original CLIP transformer.",
+  "paper": "https://proceedings.mlr.press/v306/li26er.html",
+  "equation": "cross_entropy(softmax(CLIP_logits), observed_label)",
+  "epochs": 50,
+  "batch_size": 32,
+  "lr": 0.002,
+  "scheduler": "cosine to0",
+  "prompt_tokens": 16,
+  "trainable_parameters": 8192,
+  "backbone": "Frozen CLIP ViT-B/16, visual and text encoders, projection and logit_scale frozen",
+  "reproduced_from_paper": "All train data, random shared16-token prompt,50epochs,batch32,lr.002,cosine,last5epoch mean",
+  "implementation_choices_not_explicit_in_paper": "SGD momentum.9 weight_decay.0005; CoOp image augmentation; fp32 weights with autocast and GradScaler; no LR warmup; CIFAR IDN is a new evaluation domain",
+  "weights": "/home/zfj/NewEra/Models/clip/ViT-B-16.pt",
+  "weights_sha256": "5806e77cd80f8b59890b7e101eabd078d9fb84e6937f9e85e4ecb61988df416f",
+  "loss_and_gradient_check": "passed float64",
+  "official_DSPT_code_available": false,
+  "dataset": "cifar100",
+  "noise_rate": 0.6,
+  "seed": 42,
+  "condition": "tndc",
+  "smoke": false,
+  "inputs": {
+    "noisy_file": "/home/zfj/dataset/cifar-100-python/noise_file/cifar100_idn_0.6",
+    "noisy_sha256": "302626038c7d41a08cfdb1587a948a802ed4f8f150e09bb9cf64f7394670358e",
+    "corrected_file": "/home/zfj/dataset/dino_mod/cifar100/dino_mod_labels_idn_0.6.json",
+    "corrected_sha256": "f543f900ca4bc00aa0930f7e4f6a9501049bd610a28737dc70f5a986aeebe3c6",
+    "original_label_accuracy": 0.39578,
+    "corrected_label_accuracy": 0.84992,
+    "changed_labels": 28743,
+    "policy": "Use all 50000 original train images. Replace labels only; preserve all other controls. Fixed existing corruption across training seeds."
+  },
+  "guard": {
+    "time": 1791969908.5467725,
+    "task": "DSPT_cifar100_idn0.6_tndc_s42",
+    "gpu": [
+      "1",
+      "GPU-1073184b-63a4-9299-d0bb-e32647894e03",
+      "24576",
+      "1",
+      "24124",
+      "0"
+    ],
+    "processes": [
+      {
+        "uuid": "GPU-de0352ae-7135-088c-2e1e-acd34161496b",
+        "pid": 3061583,
+        "owner": "gxd",
+        "memory": "1964",
+        "cmd": ""
+      },
+      {
+        "uuid": "GPU-c252e3d0-d401-4428-bc33-df89f25b6121",
+        "pid": 3073659,
+        "owner": "zfj",
+        "memory": "3140",
+        "cmd": "/home/zfj/env/dld/bin/python /home/zfj/projects/paper1/TNDC-main/revision4_20261013/scripts/train_extension_pair.py --method DSPT --dataset cifar100 --rate 0.4 --condition tndc --seed 42 --gpu 3 "
+      }
+    ],
+    "pid": 3083689,
+    "memory_fraction": 0.7
+  },
+  "initial_weights_sha256": "8ff083c108bcc242e4f4682b8ac4d987fd4beaa3385d27bd390b202c914d2638",
+  "test_policy": "Test set used only for reporting. No test-based early stopping, hyperparameter tuning, or checkpoint selection.",
+  "source_runner_sha256": "28e718da5bed37e9ef5fbf5186e45d7fe6dce8c5fbd5f33a27d9517c1fcceb0f"
+}

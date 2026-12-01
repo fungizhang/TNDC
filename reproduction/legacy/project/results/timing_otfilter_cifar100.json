@@ -1,0 +1,20 @@
+{
+  "method": "OT-Filter",
+  "dataset": "cifar100",
+  "n_samples": 50000,
+  "n_class": 100,
+  "skip_warmup": false,
+  "warm_up_epochs": 30,
+  "warmup_total_s": 327.82664978387766,
+  "precorrect_total_s": 13.724635937949643,
+  "precorrect_total_min": 0.2287439322991607,
+  "breakdown_s": {
+    "feature_extraction": 3.987291839905083,
+    "per_class_barycenter": 0.29230691492557526,
+    "global_ot_pass1": 4.640747240977362,
+    "refined_barycenter_ot_pass2": 4.803578519029543
+  },
+  "lambda": 10.0,
+  "barycenter_number": 1,
+  "batch_size": 128
+}

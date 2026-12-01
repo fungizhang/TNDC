@@ -1,0 +1,40 @@
+{
+  "method": "DSS",
+  "dataset": "OxfordPets",
+  "rate": 0.4,
+  "condition": "ot",
+  "seed": 42,
+  "n_train": 3680,
+  "n_test": 3669,
+  "classes": 37,
+  "epochs": 50,
+  "warmup": 10,
+  "batch_size": 32,
+  "lr": 0.01,
+  "l1": 0.0,
+  "l2": 0.001,
+  "precision": "float32",
+  "source": {
+    "author": "https://github.com/Aliinton/DSS",
+    "selector_sha256": "a35336b14c4f3c5c2fdb947bc018a3bd6a315e9be7e6964d2d6ee49f50d7cb2d",
+    "variant": "BASE + MDA + CCS, unchanged author selector",
+    "pretrained_weight_sha256": "f37072fd47e89c5e827621c5baffa7500819f7896bbacec160b1a16c560e07ec",
+    "config": "New-domain extension: ResNet18 pretrained, 224 input, 50 epochs, 10 warmup, lr .01, milestone30; selector defaults preserved."
+  },
+  "inputs": {
+    "train_manifest": "/home/zfj/projects/paper1/TNDC-main/revision4_20261013/results/E6/E6_OxfordPets_0.4/manifest.json",
+    "train_manifest_sha256": "741838c655564d79872ffca39c474240adc8cb1105a782f5a4a7a03e248fc1fb",
+    "noisy_sha256": "e07c01f7115c57d38bf143d093aee4238a52f8faef1ac9ee0b64245e3f607c35",
+    "corrected_sha256": "2a374547c7df84dfd0d14f5286763dd7f4b9629198c28d430697a1f4c5b500bb",
+    "test_manifest_sha256": "d8662d090410deb6ad0135fdf979005222f6f17f9ea87326119cd7bc4987f4e5",
+    "split": "timm/oxford-iiit-pet official test, 3669 images; existing official train 3680 preserved; encoded train/test hashes disjoint.",
+    "selected_condition": "ot",
+    "selected_label_sha256": "379a5e1376b12380eac4c03ff0f84da55ea8a58b161535ba8fd1bac30eba01e5"
+  },
+  "initial_weights_sha256": "96e6b5a01b1be4efacc483ab9e07ca9d89d87966da719e1926e5a3024f118843",
+  "runner_sha256": "d2658cb02bf02098e0bd925a75326640833a7fbe83a096cb17293d51202a1981",
+  "primary_metric": "Final test top1 for VBL, last10 test top1 mean for DSS/FINE; report both final and last10 for all",
+  "test_policy": "Fixed independent test set; never used to select epoch, tune settings, construct prototypes or correct labels.",
+  "scope": "Downstream classification, retain all training images; labels only replaced; no additional open-set deletion",
+  "smoke": false
+}

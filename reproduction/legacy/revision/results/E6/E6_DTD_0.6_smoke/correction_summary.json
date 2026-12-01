@@ -1,0 +1,111 @@
+{
+  "audit": {
+    "samples": 64,
+    "noise_rate": 0.53125,
+    "ndc_ids": [
+      2,
+      3
+    ],
+    "ndc_samples": 41,
+    "transition_counts_observed_by_true": [
+      [
+        6,
+        5,
+        0,
+        0
+      ],
+      [
+        0,
+        11,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        7,
+        9
+      ],
+      [
+        10,
+        0,
+        9,
+        6
+      ]
+    ]
+  },
+  "groups": [
+    {
+      "method": "Original",
+      "group": "all",
+      "n": 64,
+      "before_accuracy": 0.46875,
+      "after_accuracy": 0.46875,
+      "changed": 0,
+      "correct_to_wrong": 0,
+      "wrong_to_correct": 0,
+      "wrong_to_wrong": 0
+    },
+    {
+      "method": "Original",
+      "group": "NDC",
+      "n": 41,
+      "before_accuracy": 0.3170731707317073,
+      "after_accuracy": 0.3170731707317073,
+      "changed": 0,
+      "correct_to_wrong": 0,
+      "wrong_to_correct": 0,
+      "wrong_to_wrong": 0
+    },
+    {
+      "method": "Original",
+      "group": "non_NDC",
+      "n": 23,
+      "before_accuracy": 0.7391304347826086,
+      "after_accuracy": 0.7391304347826086,
+      "changed": 0,
+      "correct_to_wrong": 0,
+      "wrong_to_correct": 0,
+      "wrong_to_wrong": 0
+    },
+    {
+      "method": "TNDC",
+      "group": "all",
+      "n": 64,
+      "before_accuracy": 0.46875,
+      "after_accuracy": 0.515625,
+      "changed": 16,
+      "correct_to_wrong": 6,
+      "wrong_to_correct": 9,
+      "wrong_to_wrong": 1,
+      "retained_n": 60,
+      "retained_accuracy": 0.5333333333333333
+    },
+    {
+      "method": "TNDC",
+      "group": "NDC",
+      "n": 41,
+      "before_accuracy": 0.3170731707317073,
+      "after_accuracy": 0.34146341463414637,
+      "changed": 13,
+      "correct_to_wrong": 6,
+      "wrong_to_correct": 7,
+      "wrong_to_wrong": 0,
+      "retained_n": 37,
+      "retained_accuracy": 0.35135135135135137
+    },
+    {
+      "method": "TNDC",
+      "group": "non_NDC",
+      "n": 23,
+      "before_accuracy": 0.7391304347826086,
+      "after_accuracy": 0.8260869565217391,
+      "changed": 3,
+      "correct_to_wrong": 0,
+      "wrong_to_correct": 2,
+      "wrong_to_wrong": 1,
+      "retained_n": 23,
+      "retained_accuracy": 0.8260869565217391
+    }
+  ]
+}

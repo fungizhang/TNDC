@@ -2,7 +2,11 @@ import os
 import pickle
 import numpy as np
 from PIL import Image
-from tqdm import tqdm  # 可选，用于显示进度条
+try:
+    from tqdm import tqdm
+except ImportError:  # progress display is optional for PNG export
+    def tqdm(iterable, **kwargs):
+        return iterable
 
 def extract_cifar_to_images(dataset_name, root_dir, output_dir, is_train=True):
     """
@@ -66,13 +70,13 @@ def extract_cifar_to_images(dataset_name, root_dir, output_dir, is_train=True):
     print("图片文件名示例: 00000.png (对应数据集第0个样本), 00001.png (第1个样本), ...")
     print("注意: 确保你的dataloader加载数据的顺序与pickle文件一致，这样索引idx就能直接对应图片。")
 
-# 示例用法（根据你的参数调整）
 if __name__ == "__main__":
-    dataset_name = 'cifar100'  # 'cifar10' 或 'cifar100'
-    root_dir = './datasets/cifar-100-python'  # 从你的路径映射获取
-    output_dir = f"./datasets/{dataset_name}_images/train"  # 训练集输出目录
-    extract_cifar_to_images(dataset_name, root_dir, output_dir, is_train=True)
-    
-    # 如果需要测试集
-    # test_output_dir = f"./datasets/{dataset_name}_images/test"
-    # extract_cifar_to_images(dataset_name, root_dir, test_output_dir, is_train=False)
+    import argparse
+    parser = argparse.ArgumentParser(description="Export CIFAR images in official sample order")
+    parser.add_argument('--dataset_name', choices=['cifar10', 'cifar100'], required=True)
+    parser.add_argument('--root_dir', required=True)
+    parser.add_argument('--output_dir', default=None)
+    parser.add_argument('--split', choices=['train', 'test'], default='train')
+    args = parser.parse_args()
+    output = args.output_dir or f'./datasets/{args.dataset_name}_images/{args.split}'
+    extract_cifar_to_images(args.dataset_name, args.root_dir, output, args.split == 'train')

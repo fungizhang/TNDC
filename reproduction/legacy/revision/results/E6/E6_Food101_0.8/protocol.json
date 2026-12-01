@@ -1,0 +1,35 @@
+{
+  "dataset": "Food101",
+  "rate": 0.8,
+  "noise_seed": 42,
+  "correction_seed": 42,
+  "manifest_sha256": "a1ae77b226ef1f45d54ee26ae742988fac83244b75046ef68472095b3a56585a",
+  "noise": "Original class-specific random-linear-map IDN construction on RGB images resized to32x32 with bilinear interpolation, raw CHW pixels0..255, truncated-normal flip probability std0.1; no seed or class selection",
+  "TNDC": "R3 core; frozen DINOv2 ViT-L/14 reg4; Qwen2.5-VL7B; K10,N5,tau0.4,mcs5,correlation,M1000,top_ratio0.9,open percentile95,no per-class alpha; same parameters across all datasets and noise settings",
+  "scope": "TNDC correction only. Overall/NDC/nonNDC correction accuracy, harmful and beneficial transitions, retention. No downstream training.",
+  "truth": "Used only for synthetic noise generation and reporting; never in semantic selection or parameter choice",
+  "guard": {
+    "time": 1791978120.7423177,
+    "task": "E6_Food101_0.8",
+    "gpu": [
+      "3",
+      "GPU-c252e3d0-d401-4428-bc33-df89f25b6121",
+      "24576",
+      "1",
+      "24124",
+      "24"
+    ],
+    "processes": [
+      {
+        "uuid": "GPU-de0352ae-7135-088c-2e1e-acd34161496b",
+        "pid": 3061583,
+        "owner": "gxd",
+        "memory": "1964",
+        "cmd": ""
+      }
+    ],
+    "pid": 3226912,
+    "memory_fraction": 0.9
+  },
+  "smoke": false
+}

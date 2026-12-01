@@ -1,0 +1,6 @@
+2026-11-02用户新授权，校准依赖/频率有限预设，结果前锁定。
+Clothing原train15766，共同E3493，T4930。A=原R224，B=原历史嵌套R448去掉A的互补224，各每类16；A/B与train/E/T按组隔离，但历史使用非盲。44/45配对种子，冻结CLIP原prompt、原增强、batch32、lr.002、动量.9、wd.0005、cosine50，前3轮共享CE克隆，e4—50多臂，各24650更新、每图50曝光。文本math SDPA，视觉原FP16。
+reference bundle: CE、原half(A)、half_B、shuffle_B、joint_B、half_rotate。half判定自身来源梯度与指定R宏CE梯度内积<0权重.5，否则1，原batch分母。shuffle_B随机排列同batch half_B权重，mass及平方和严格相同；joint_B=.5噪声CE+.5B宏CE。half_rotate每轮bi从0开始，偶数A、奇数B，整个可访问干净资源448，多于固定单组224，必须公开，不把其收益归于纯频率。
+frequency bundle: CE、原half(A)、half_stride5、shuffle_stride5、half_stale5。stride仅bi%5==0判断并减权，其余batch CE；shuffle严格同batch同质量乱序。stale每轮清空缓存，bi%5==0刷新detached A参照ctx梯度，其余批用缓存参照向量与当前模型当前来源梯度点积，每批依然判断。stride同时改变干预次数和减权剂量，stale检验梯度陈旧性，不能单独证明参照过拟合。
+各臂同时评价R_A(文件reference)、R_B(reference_B)、E、末5T。固定末46—50均值，完整逐类/纠正新增错/CE/margin/权重/位移/耗时。A/B仅一对固定集合，不虚构抽样方差。噪声训练真值禁止定权，只允许R真实标签。E/T不参与训练；T不选方案。
+真实32图预检JVP/逐来源、每臂两批次加权梯度/含非零动量衰减SGD、stale实际改变模型后对缓存向量核对，rtol2e-4 atol2e-5及SGD绝对2e-6不放宽。CE/half旧44项逐图argmax精确重放与CE/margin原容差，重复控制不当新独立证据。预检完成退出且同代码SHA才正式启动。源文件/输入manifest全SHA后独立终点审计。

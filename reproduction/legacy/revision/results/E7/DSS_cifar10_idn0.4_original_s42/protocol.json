@@ -1,0 +1,73 @@
+{
+  "method": "DSS, standard BASE+MDA+CCS, not DSS+",
+  "implementation": "Official PreResNet and DSS selector classes unchanged; training update follows official _train_epoch",
+  "epochs": 150,
+  "warmup": 30,
+  "batch_size": 128,
+  "lr": 0.02,
+  "momentum": 0.9,
+  "weight_decay": 0.001,
+  "alpha": 0.1,
+  "prior_decay": 0.99,
+  "adaptations": "All50000 matched images, no clean validation split or early stopping; primary last10 test accuracy as official reporting. Skip unused strong augmentation. Reuse manuscript corruption rather than generating new official noise.",
+  "source_hashes": {
+    "model/PreResNet.py": "1900d038cc27306a0c1e6987e46c7bd9760febb1c6377f21f415ef78c4e2171d",
+    "model/SampleSelector.py": "a35336b14c4f3c5c2fdb947bc018a3bd6a315e9be7e6964d2d6ee49f50d7cb2d",
+    "algorithm/dynamic_sample_selection.py": "7fd73536258bd057319ebe1e3a062a7a4260ee2e9d66f80439f2bd544d8340d7"
+  },
+  "dataset": "cifar10",
+  "noise_rate": 0.4,
+  "seed": 42,
+  "condition": "original",
+  "smoke": false,
+  "inputs": {
+    "noisy_file": "/home/zfj/dataset/cifar-10-batches-py/noise_file/cifar10_idn_0.4",
+    "noisy_sha256": "a2b19d43830740c2c43064e90cfddc1822b7a14b2843360bc8ce4ff4224aa232",
+    "corrected_file": "/home/zfj/dataset/dino_mod/cifar10/dino_mod_labels_idn_0.4.json",
+    "corrected_sha256": "c033e5fd64acc3aa085904735f7f06ca568676a179d8c355baeff084313a761a",
+    "original_label_accuracy": 0.60202,
+    "corrected_label_accuracy": 0.94582,
+    "changed_labels": 18291,
+    "policy": "Use all 50000 original train images. Replace labels only; preserve all other controls. Fixed existing corruption across training seeds."
+  },
+  "guard": {
+    "time": 1791948568.4172518,
+    "task": "DSS_cifar10_idn0.4_original_s42",
+    "gpu": [
+      "2",
+      "GPU-b720ec1c-5bc2-9e04-e617-87754ea83064",
+      "24576",
+      "8605",
+      "15520",
+      "100"
+    ],
+    "processes": [
+      {
+        "uuid": "GPU-de0352ae-7135-088c-2e1e-acd34161496b",
+        "pid": 2558246,
+        "owner": "gxd",
+        "memory": "1932",
+        "cmd": ""
+      },
+      {
+        "uuid": "GPU-b720ec1c-5bc2-9e04-e617-87754ea83064",
+        "pid": 2553543,
+        "owner": "zfj",
+        "memory": "6790",
+        "cmd": "/home/zfj/env/dld/bin/python -u /home/zfj/projects/paper1/TNDC-main/revision4_20261013/scripts/warmup_small_loss.py --condition original --gpu 2 "
+      },
+      {
+        "uuid": "GPU-b720ec1c-5bc2-9e04-e617-87754ea83064",
+        "pid": 2588825,
+        "owner": "zfj",
+        "memory": "1800",
+        "cmd": "/home/zfj/env/dld/bin/python -u /home/zfj/projects/paper1/TNDC-main/revision4_20261013/scripts/run_e4_noisecluster.py --gpu 2 "
+      }
+    ],
+    "pid": 2637582,
+    "memory_fraction": 0.55
+  },
+  "initial_weights_sha256": "e4a7c4547e230bded5dec130e263e8b86791b4994f8d3631f545c569a2ff91d4",
+  "test_policy": "Test set used only for reporting. No test-based early stopping, hyperparameter tuning, or checkpoint selection.",
+  "source_runner_sha256": "28e718da5bed37e9ef5fbf5186e45d7fe6dce8c5fbd5f33a27d9517c1fcceb0f"
+}

@@ -1,0 +1,103 @@
+{
+  "dependency_audit_passed": true,
+  "test_used_for_selection": false,
+  "development_selection_sha256": "985818ca8227d194d3a5171c2e31741a82243b6b943c3bd8e4ce858b348cead3",
+  "source_analysis_sha256": {
+    "NLL相关算法对比_20261101\\glmask_s44\\对比_分析结果.json": "7fc4db1f31eb693747fd2ac3c17b25802a3fde25a6d726a844efef28a8128777",
+    "NLL机制优化与泛化_20261102\\clothing_strength_s44\\clothing_分析结果.json": "f4f6ab3da07a840d4226e34e044ecc02887b107dedcfff02421b755db46e098d",
+    "NLL机制优化与泛化_20261102\\clothing_timing_s44\\clothing_分析结果.json": "add647032de7ba9a5942a314ee89006ac3868c1ba9fd1289a871a7f605f8cdda",
+    "NLL相关算法对比_20261101\\glmask_s45\\对比_分析结果.json": "1593f5dc498fcd7a946009a72c3e89f0f61e4f62683868ff087b508c70c0d9a8",
+    "NLL机制优化与泛化_20261102\\clothing_strength_s45\\clothing_分析结果.json": "d14d83f7bc4ff9c5c515e4547d43bf426b9f836e4323e2900104fffaf0d573bf",
+    "NLL机制优化与泛化_20261102\\clothing_timing_s45\\clothing_分析结果.json": "039d206eb60fe74a49cdd23f8a6d301afe333ca9fefc2c6c19a14578b74fc67e"
+  },
+  "frozen_arm": "quarter_e41",
+  "new_candidate_selected": true,
+  "arms": [
+    "ce",
+    "influence_half",
+    "glmask_e41",
+    "quarter_e41"
+  ],
+  "confirmation_seeds": [
+    46,
+    47
+  ],
+  "gate_recomputed_from_e_only": true,
+  "exact_tie_order": [
+    "half_e41",
+    "quarter_e4",
+    "threequarter_e4",
+    "quarter_e41",
+    "threequarter_e41",
+    "half_mass",
+    "half_renorm",
+    "linear_ramp",
+    "soft_score"
+  ],
+  "development_gate_records": [
+    {
+      "arm": "quarter_e4",
+      "component": "clothing_strength",
+      "qualifies": false,
+      "minimum_development_gain_pp": 0.6470339119948543,
+      "tie_priority": 1
+    },
+    {
+      "arm": "threequarter_e4",
+      "component": "clothing_strength",
+      "qualifies": false,
+      "minimum_development_gain_pp": -3.004880620079764,
+      "tie_priority": 2
+    },
+    {
+      "arm": "quarter_e41",
+      "component": "clothing_timing",
+      "qualifies": true,
+      "minimum_development_gain_pp": 0.8095329625175895,
+      "tie_priority": 3
+    },
+    {
+      "arm": "half_e41",
+      "component": "clothing_timing",
+      "qualifies": false,
+      "minimum_development_gain_pp": -0.8370792898041768,
+      "tie_priority": 0
+    },
+    {
+      "arm": "threequarter_e41",
+      "component": "clothing_timing",
+      "qualifies": false,
+      "minimum_development_gain_pp": -3.0346407099914097,
+      "tie_priority": 4
+    },
+    {
+      "arm": "linear_ramp",
+      "component": "clothing_timing",
+      "qualifies": false,
+      "minimum_development_gain_pp": -0.47107769270628985,
+      "tie_priority": 7
+    },
+    {
+      "arm": "soft_score",
+      "component": "clothing_timing",
+      "qualifies": false,
+      "minimum_development_gain_pp": -1.4199828227884237,
+      "tie_priority": 8
+    },
+    {
+      "arm": "half_mass",
+      "component": "clothing_strength",
+      "qualifies": false,
+      "minimum_development_gain_pp": -4.924133982250211,
+      "tie_priority": 5
+    },
+    {
+      "arm": "half_renorm",
+      "component": "clothing_strength",
+      "qualifies": false,
+      "minimum_development_gain_pp": -0.05153163469796551,
+      "tie_priority": 6
+    }
+  ],
+  "stage": "confirmation after finite development; not started by this lock tool"
+}

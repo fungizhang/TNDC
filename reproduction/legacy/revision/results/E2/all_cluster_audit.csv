@@ -1,0 +1,100 @@
+observed_class,class_name,cluster_id,size,dominant_ids,dominant_names,purity,target_fraction,credibility,accepted,agreement_with_dominant,representatives,judgments
+0,T-shirt,10,313,0,T-shirt,0.3961661341853035,0.3961661341853035,0.8,True,True,18502;10878;15747;2187;10729,True;False;True;True;True
+0,T-shirt,12,190,0,T-shirt,0.5631578947368421,0.5631578947368421,1.0,True,True,23718;1278;11543;18945;17619,True;True;True;True;True
+0,T-shirt,13,62,1,shirt,1.0,0.0,0.0,False,True,8808;15887;7437;6308;3265,False;False;False;False;False
+0,T-shirt,8,54,4,sweater,0.5370370370370371,0.18518518518518517,0.4,True,False,14519;9548;23460;13596;20005,False;True;False;False;True
+0,T-shirt,9,41,0,T-shirt,0.926829268292683,0.926829268292683,1.0,True,True,3572;16200;23581;6394;13209,True;True;True;True;True
+0,T-shirt,4,17,3,chiffon,0.7647058823529411,0.11764705882352941,1.0,True,False,16168;24426;5889;15808;11787,True;True;True;True;True
+0,T-shirt,5,14,5,hoodie,1.0,0.0,0.0,False,True,1855;8419;14346;16487;3234,False;False;False;False;False
+0,T-shirt,3,13,2,knitwear,0.5384615384615384,0.07692307692307693,0.2,False,True,20428;22369;6837;9392;18313,False;False;False;False;True
+0,T-shirt,2,11,1,shirt,1.0,0.0,0.0,False,True,6405;23036;6689;11489;4619,False;False;False;False;False
+0,T-shirt,1,11,5,hoodie,0.8181818181818182,0.0,0.0,False,True,21002;17684;17688;2992;11026,False;False;False;False;False
+1,shirt,14,178,1,shirt,0.949438202247191,0.949438202247191,1.0,True,True,8811;22573;21401;9947;20724,True;True;True;True;True
+1,shirt,11,162,1,shirt,0.7530864197530864,0.7530864197530864,0.8,True,True,3451;19553;5105;217;19342,True;True;True;True;False
+1,shirt,2,109,1,shirt,0.9908256880733946,0.9908256880733946,1.0,True,True,17785;8895;14637;12186;4684,True;True;True;True;True
+1,shirt,9,23,1,shirt,0.5652173913043478,0.5652173913043478,1.0,True,True,4776;19044;22975;7113;12449,True;True;True;True;True
+1,shirt,10,20,3,chiffon,0.7,0.25,1.0,True,False,14663;14390;15702;1791;14046,True;True;True;True;True
+1,shirt,8,17,3,chiffon,0.9411764705882353,0.0,1.0,True,False,7027;1013;2364;1583;3377,True;True;True;True;True
+1,shirt,12,15,1,shirt,0.9333333333333333,0.9333333333333333,1.0,True,True,7664;16270;16578;10041;14634,True;True;True;True;True
+1,shirt,0,11,9,suit,1.0,0.0,0.8,True,False,3977;4231;17184;3279;15728,True;True;False;True;True
+1,shirt,3,9,1,shirt,1.0,1.0,1.0,True,True,19533;19301;23070;15623;4176,True;True;True;True;True
+1,shirt,13,9,1,shirt,1.0,1.0,1.0,True,True,22139;11663;12485;3846;18791,True;True;True;True;True
+2,knitwear,3,334,4,sweater,0.5898203592814372,0.1407185628742515,1.0,True,False,24565;16387;4077;23251;11550,True;True;True;True;True
+2,knitwear,4,196,2,knitwear,0.5459183673469388,0.5459183673469388,1.0,True,True,13840;13042;15245;6624;7799,True;True;True;True;True
+2,knitwear,6,146,4,sweater,0.8356164383561644,0.03424657534246575,1.0,True,False,7690;11805;7182;23268;22181,True;True;True;True;True
+2,knitwear,8,132,4,sweater,0.9318181818181818,0.045454545454545456,1.0,True,False,18234;23863;19621;6354;6520,True;True;True;True;True
+2,knitwear,5,85,2,knitwear,0.5294117647058824,0.5294117647058824,1.0,True,True,21716;2598;2141;3701;12002,True;True;True;True;True
+2,knitwear,1,28,5,hoodie,0.6785714285714286,0.07142857142857142,1.0,True,False,6464;14893;7717;9945;10070,True;True;True;True;True
+2,knitwear,9,16,5,hoodie,1.0,0.0,1.0,True,False,12773;5431;7992;5531;6015,True;True;True;True;True
+2,knitwear,7,13,4,sweater,1.0,0.0,1.0,True,False,17821;1369;23750;16743;20731,True;True;True;True;True
+2,knitwear,0,7,4,sweater,1.0,0.0,1.0,True,False,14681;5378;514;14610;425,True;True;True;True;True
+2,knitwear,2,7,11,dress,0.8571428571428571,0.0,0.0,False,True,7926;23781;22495;12188;20063,False;False;False;False;False
+3,chiffon,0,1199,3,chiffon,0.8582151793160967,0.8582151793160967,0.6,True,True,23496;7576;10521;567;3952,True;True;True;False;False
+3,chiffon,1,27,3,chiffon,0.8888888888888888,0.8888888888888888,1.0,True,True,13065;4130;648;17162;12984,True;True;True;True;True
+4,sweater,5,109,4,sweater,0.4036697247706422,0.4036697247706422,0.8,True,True,18365;7738;9410;9625;22835,False;True;True;True;True
+4,sweater,2,71,2,knitwear,0.5633802816901409,0.352112676056338,1.0,True,False,5475;10040;22815;4484;3911,True;True;True;True;True
+4,sweater,0,64,2,knitwear,0.75,0.15625,1.0,True,False,6035;24223;17522;3326;9236,True;True;True;True;True
+4,sweater,3,37,2,knitwear,0.43243243243243246,0.2972972972972973,1.0,True,False,2451;3858;20187;6705;10921,True;True;True;True;True
+4,sweater,4,27,2,knitwear,0.5925925925925926,0.37037037037037035,1.0,True,False,16390;15660;6617;1607;14620,True;True;True;True;True
+4,sweater,1,7,2,knitwear,0.5714285714285714,0.2857142857142857,1.0,True,False,17750;16819;21228;1624;23872,True;True;True;True;True
+5,hoodie,8,393,5,hoodie,0.9363867684478372,0.9363867684478372,0.8,True,True,18991;7081;10369;15105;13993,True;True;True;False;True
+5,hoodie,4,106,5,hoodie,0.9056603773584906,0.9056603773584906,1.0,True,True,17118;11067;12696;8588;17450,True;True;True;True;True
+5,hoodie,5,38,5,hoodie,0.9736842105263158,0.9736842105263158,1.0,True,True,15097;1445;10685;2641;20124,True;True;True;True;True
+5,hoodie,3,35,5,hoodie,0.8857142857142857,0.8857142857142857,0.2,False,False,4641;1960;19198;1211;22600,True;False;False;False;False
+5,hoodie,2,21,0,T-shirt,0.42857142857142855,0.23809523809523808,0.6,True,False,15296;2175;2087;22706;10527,False;True;True;True;False
+5,hoodie,0,11,5,hoodie,1.0,1.0,0.0,False,False,12921;21485;9242;13479;12483,False;False;False;False;False
+5,hoodie,1,8,0,T-shirt,0.375,0.125,0.0,False,True,17079;12413;20085;4104;8152,False;False;False;False;False
+5,hoodie,6,8,5,hoodie,0.75,0.75,0.6,True,True,21064;11356;9037;6050;3090,True;True;False;False;True
+5,hoodie,7,5,5,hoodie,1.0,1.0,1.0,True,True,14379;1149;15387;19888;11828,True;True;True;True;True
+6,windbreaker,3,392,8,down coat,0.4642857142857143,0.11224489795918367,0.2,False,True,9252;14527;20815;2558;18398,False;True;False;False;False
+6,windbreaker,5,338,6,windbreaker,0.6153846153846154,0.6153846153846154,0.0,False,False,3522;13587;8235;11698;4349,False;False;False;False;False
+6,windbreaker,4,29,9,suit,0.7241379310344828,0.20689655172413793,0.0,False,True,2548;10447;6871;23018;1666,False;False;False;False;False
+6,windbreaker,1,24,8,down coat,0.5416666666666666,0.4166666666666667,0.0,False,True,16288;4078;4359;19854;18116,False;False;False;False;False
+6,windbreaker,0,22,9,suit,0.7272727272727273,0.22727272727272727,0.0,False,True,7166;17005;11129;3577;1355,False;False;False;False;False
+6,windbreaker,2,22,6,windbreaker,0.7272727272727273,0.7272727272727273,0.0,False,False,6824;1602;21833;15014;6971,False;False;False;False;False
+6,windbreaker,6,16,6,windbreaker,0.75,0.75,0.0,False,False,13871;4372;12122;24349;2080,False;False;False;False;False
+7,jacket,19,87,5,hoodie,0.9540229885057471,0.034482758620689655,1.0,True,False,7462;1714;8773;13540;8888,True;True;True;True;True
+7,jacket,16,58,8,down coat,0.5689655172413793,0.05172413793103448,1.0,True,False,11340;21994;6187;18852;14539,True;True;True;True;True
+7,jacket,17,52,8,down coat,0.5,0.38461538461538464,1.0,True,False,10758;3865;19246;4324;24180,True;True;True;True;True
+7,jacket,11,49,7,jacket,0.40816326530612246,0.40816326530612246,1.0,True,True,19022;20548;18412;16958;2298,True;True;True;True;True
+7,jacket,0,45,12,vest,0.4888888888888889,0.0,0.0,False,True,11738;11890;6857;2011;1204,False;False;False;False;False
+7,jacket,13,41,5,hoodie,0.9512195121951219,0.0,1.0,True,False,20809;19461;14423;21640;4161,True;True;True;True;True
+7,jacket,3,28,9,suit,0.8571428571428571,0.07142857142857142,1.0,True,False,11425;7435;24538;23132;20402,True;True;True;True;True
+7,jacket,9,27,8,down coat,0.5925925925925926,0.2222222222222222,1.0,True,False,8971;17073;5124;14190;12404,True;True;True;True;True
+7,jacket,2,21,9,suit,0.5238095238095238,0.047619047619047616,1.0,True,False,10697;14729;12217;151;18797,True;True;True;True;True
+7,jacket,18,13,8,down coat,1.0,0.0,1.0,True,False,12137;5982;7801;6502;23083,True;True;True;True;True
+8,down coat,0,673,8,down coat,0.7592867756315007,0.7592867756315007,1.0,True,True,23823;19229;11323;7966;6392,True;True;True;True;True
+8,down coat,1,31,6,windbreaker,0.5161290322580645,0.4838709677419355,0.6,True,False,10560;12097;12598;8406;24272,True;True;False;True;False
+8,down coat,2,5,6,windbreaker,0.8,0.2,1.0,True,False,8764;3313;19956;21533;17062,True;True;True;True;True
+9,suit,7,130,9,suit,0.9846153846153847,0.9846153846153847,0.8,True,True,18876;4551;21478;19034;13285,True;True;False;True;True
+9,suit,6,110,9,suit,0.990909090909091,0.990909090909091,1.0,True,True,23561;15038;4582;23279;19991,True;True;True;True;True
+9,suit,2,89,9,suit,0.898876404494382,0.898876404494382,0.6,True,True,15549;20230;21803;9554;2378,True;True;False;True;False
+9,suit,1,43,9,suit,1.0,1.0,0.6,True,True,13701;23157;191;589;16167,True;True;True;False;False
+9,suit,4,35,9,suit,0.6857142857142857,0.6857142857142857,0.8,True,True,7414;20081;15777;9089;3547,True;True;False;True;True
+9,suit,0,17,9,suit,0.7647058823529411,0.7647058823529411,0.6,True,True,8485;1988;12170;21028;7369,False;True;False;True;True
+9,suit,3,7,9,suit,0.8571428571428571,0.8571428571428571,1.0,True,True,1998;7486;799;3741;2266,True;True;True;True;True
+9,suit,5,5,9,suit,1.0,1.0,0.6,True,True,13769;9103;10832;6836;22905,False;True;False;True;True
+10,shawl,4,573,10,shawl,0.9982547993019197,0.9982547993019197,0.2,False,False,4823;21637;21598;23004;14608,False;False;False;True;False
+10,shawl,2,93,10,shawl,0.989247311827957,0.989247311827957,0.6,True,True,20029;12694;2284;2366;7418,False;True;False;True;True
+10,shawl,0,16,10,shawl,1.0,1.0,0.6,True,True,21348;16936;19893;16950;10417,True;True;False;True;False
+10,shawl,5,16,10,shawl,1.0,1.0,1.0,True,True,23348;22883;22140;6305;10917,True;True;True;True;True
+10,shawl,3,10,10,shawl,1.0,1.0,1.0,True,True,3725;4034;13761;17180;22238,True;True;True;True;True
+10,shawl,1,5,10,shawl,1.0,1.0,0.8,True,True,9220;20914;5403;9697;14772,True;True;True;False;True
+11,dress,3,1223,11,dress,0.428454619787408,0.428454619787408,1.0,True,True,19751;13985;14944;896;3098,True;True;True;True;True
+11,dress,2,49,9,suit,0.9591836734693877,0.04081632653061224,1.0,True,False,13158;23108;6301;9309;4543,True;True;True;True;True
+11,dress,0,19,12,vest,0.5789473684210527,0.3684210526315789,1.0,True,False,24167;11678;5867;23360;8042,True;True;True;True;True
+11,dress,1,19,6,windbreaker,0.5789473684210527,0.05263157894736842,0.4,True,False,24239;2603;15711;17401;23067,True;False;False;True;False
+11,dress,4,8,11,dress,0.5,0.5,0.6,True,True,18479;5231;8500;10449;17712,True;False;False;True;True
+12,vest,2,1025,12,vest,0.6741463414634147,0.6741463414634147,0.6,True,True,18515;7228;2849;1304;4388,True;True;False;True;False
+12,vest,1,227,8,down coat,0.8766519823788547,0.00881057268722467,1.0,True,False,13795;17025;1638;20994;2735,True;True;True;True;True
+12,vest,0,6,2,knitwear,0.5,0.16666666666666666,0.8,True,False,660;7406;782;5222;20949,False;True;True;True;True
+13,underwear,10,392,13,underwear,0.9668367346938775,0.9668367346938775,0.0,False,False,1284;2333;17668;12315;17229,False;False;False;False;False
+13,underwear,11,323,13,underwear,0.9009287925696594,0.9009287925696594,0.4,True,True,22686;10352;12610;12196;20788,False;True;False;False;True
+13,underwear,5,61,13,underwear,0.9508196721311475,0.9508196721311475,1.0,True,True,7818;13577;10732;23023;10093,True;True;True;True;True
+13,underwear,3,49,13,underwear,0.7959183673469388,0.7959183673469388,0.0,False,False,24296;15442;23298;16255;4014,False;False;False;False;False
+13,underwear,9,44,13,underwear,0.5454545454545454,0.5454545454545454,1.0,True,True,4464;774;15768;10365;16045,True;True;True;True;True
+13,underwear,8,37,13,underwear,0.972972972972973,0.972972972972973,0.0,False,False,10482;13997;19761;20239;7429,False;False;False;False;False
+13,underwear,7,16,13,underwear,0.9375,0.9375,0.6,True,True,15920;1769;20101;14071;9261,True;False;True;False;True
+13,underwear,0,12,13,underwear,1.0,1.0,0.2,False,False,13788;9239;22025;17390;16495,False;False;True;False;False
+13,underwear,6,9,13,underwear,1.0,1.0,1.0,True,True,1208;24190;4222;366;8070,True;True;True;True;True
+13,underwear,1,8,13,underwear,0.625,0.625,0.0,False,False,15548;7444;3261;22212;11227,False;False;False;False;False

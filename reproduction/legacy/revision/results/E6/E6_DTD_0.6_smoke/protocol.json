@@ -1,0 +1,56 @@
+{
+  "dataset": "DTD",
+  "rate": 0.6,
+  "noise_seed": 42,
+  "correction_seed": 42,
+  "manifest_sha256": "58a5e6b6fd2d823f806d4d7a957a1131160959a89a9b383fe3470da54fb9ffd6",
+  "noise": "Original class-specific random-linear-map IDN construction on RGB images resized to32x32 with bilinear interpolation, raw CHW pixels0..255, truncated-normal flip probability std0.1; no seed or class selection",
+  "TNDC": "R3 core; frozen DINOv2 ViT-L/14 reg4; Qwen2.5-VL7B; K10,N5,tau0.4,mcs5,correlation,M1000,top_ratio0.9,open percentile95,no per-class alpha; same parameters for all8settings",
+  "scope": "TNDC correction only. Overall/NDC/nonNDC correction accuracy, harmful and beneficial transitions, retention. No downstream training.",
+  "truth": "Used only for synthetic noise generation and reporting; never in semantic selection or parameter choice",
+  "guard": {
+    "time": 1791948296.9869752,
+    "task": "E6_DTD_0.6_smoke",
+    "gpu": [
+      "3",
+      "GPU-c252e3d0-d401-4428-bc33-df89f25b6121",
+      "24576",
+      "1",
+      "24124",
+      "0"
+    ],
+    "processes": [
+      {
+        "uuid": "GPU-de0352ae-7135-088c-2e1e-acd34161496b",
+        "pid": 2558246,
+        "owner": "gxd",
+        "memory": "1932",
+        "cmd": ""
+      },
+      {
+        "uuid": "GPU-1073184b-63a4-9299-d0bb-e32647894e03",
+        "pid": 2589097,
+        "owner": "zfj",
+        "memory": "16584",
+        "cmd": "/home/zfj/env/dld/bin/python -u /home/zfj/projects/paper1/TNDC-main/revision4_20261013/scripts/run_e5_tiny.py --gpu 1 "
+      },
+      {
+        "uuid": "GPU-b720ec1c-5bc2-9e04-e617-87754ea83064",
+        "pid": 2553543,
+        "owner": "zfj",
+        "memory": "6790",
+        "cmd": "/home/zfj/env/dld/bin/python -u /home/zfj/projects/paper1/TNDC-main/revision4_20261013/scripts/warmup_small_loss.py --condition original --gpu 2 "
+      },
+      {
+        "uuid": "GPU-b720ec1c-5bc2-9e04-e617-87754ea83064",
+        "pid": 2588825,
+        "owner": "zfj",
+        "memory": "1800",
+        "cmd": "/home/zfj/env/dld/bin/python -u /home/zfj/projects/paper1/TNDC-main/revision4_20261013/scripts/run_e4_noisecluster.py --gpu 2 "
+      }
+    ],
+    "pid": 2631400,
+    "memory_fraction": 0.9
+  },
+  "smoke": true
+}

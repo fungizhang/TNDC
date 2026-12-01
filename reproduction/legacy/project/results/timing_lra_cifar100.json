@@ -1,0 +1,13 @@
+{
+  "method": "LRA",
+  "dataset": "cifar100",
+  "n_samples": 50000,
+  "batch_size": 256,
+  "k_knn": 10,
+  "n_class": 100,
+  "feature_loading_s": 0.32977551920339465,
+  "one_pass_total_s": 0.5910445181652904,
+  "one_pass_total_min": 0.009850741969421506,
+  "avg_per_batch_ms": 2.993285143985508,
+  "samples_per_sec": 84595.996516826
+}

@@ -1,0 +1,25 @@
+{
+  "dataset": "cifar100n",
+  "source_sha256": {
+    "train": "735e79b04f092ca3d2e6d07f368c0a7d70d48c48d28865950cc24454cf45129b",
+    "test": "4b67687d9933c4db8f0831104447f15b93774f4f464bd0516f0f0f2ac83b7864",
+    "meta": "a5d4786345c961390f865e93b434dbd5c6904ce880667e0cb888c97d449f28b9",
+    "CIFAR-100_human.pt": "3ca5e261fcff3a50f5c19044daa342e6b5392eb0ef70c5b9761766f5f9c68192"
+  },
+  "prompt_source_sha256": "28e718da5bed37e9ef5fbf5186e45d7fe6dce8c5fbd5f33a27d9517c1fcceb0f",
+  "excluded_matching_test_n": 10,
+  "train_noise_rate_for_posthoc_report_only": 0.4019499377679436,
+  "split_sha256": "c78bf6b963428055f72ab353cfe5d498b4ea21cb56bed68b0b709abdd71792dc",
+  "counts": {
+    "train_ids": 43386,
+    "reference_ids": 1600,
+    "evaluation_ids": 5000,
+    "test_ids": 10000,
+    "excluded_train_ids": 14
+  },
+  "per_class": {
+    "R": 16,
+    "E": 50
+  },
+  "gpu_used": false
+}

@@ -1,0 +1,23 @@
+# Personal reproduction notes and machine-local artifacts
+.README_REPRODUCE.zh-CN.md
+artifacts/
+runtime/
+downloads/
+.local/
+# Python/build/run byproducts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+.env
+*.log
+# Downloaded / generated binary data (release manifest documents these)
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+*.npy
+*.npz
+*.pkl
+*.h5
+*.hdf5

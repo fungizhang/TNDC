@@ -1,0 +1,8 @@
+{
+  "arm": "original",
+  "best_epoch": 6,
+  "val_accuracy": 73.11534968210718,
+  "test_accuracy": 72.85768573057192,
+  "test_n": 10526,
+  "epochs": 80
+}

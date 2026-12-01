@@ -1,0 +1,6 @@
+{
+  "epoch": 67,
+  "best_epoch": 6,
+  "best_val_accuracy": 73.1223363375952,
+  "model_storage": "CPU RAM only; no disk checkpoints"
+}

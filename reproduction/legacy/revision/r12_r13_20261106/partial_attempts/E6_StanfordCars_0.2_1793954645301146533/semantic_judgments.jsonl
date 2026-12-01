@@ -1,0 +1,105 @@
+{"class_name": "AM General Hummer SUV 2000", "answer": true, "error": null}
+{"class_name": "AM General Hummer SUV 2000", "answer": true, "error": null}
+{"class_name": "AM General Hummer SUV 2000", "answer": true, "error": null}
+{"class_name": "AM General Hummer SUV 2000", "answer": true, "error": null}
+{"class_name": "AM General Hummer SUV 2000", "answer": true, "error": null}
+{"class_name": "AM General Hummer SUV 2000", "answer": true, "error": null}
+{"class_name": "AM General Hummer SUV 2000", "answer": true, "error": null}
+{"class_name": "AM General Hummer SUV 2000", "answer": true, "error": null}
+{"class_name": "AM General Hummer SUV 2000", "answer": true, "error": null}
+{"class_name": "AM General Hummer SUV 2000", "answer": true, "error": null}
+{"class_name": "Acura TL Sedan 2012", "answer": true, "error": null}
+{"class_name": "Acura TL Sedan 2012", "answer": true, "error": null}
+{"class_name": "Acura TL Sedan 2012", "answer": true, "error": null}
+{"class_name": "Acura TL Sedan 2012", "answer": true, "error": null}
+{"class_name": "Acura TL Sedan 2012", "answer": false, "error": "[MLLM ERROR] class=Acura TL Sedan 2012: CUDA out of memory. Tried to allocate 150.00 MiB. GPU 0 has a total capacity of 23.80 GiB of which 2.77 GiB is free. Process 3702073 has 3.72 GiB memory in use. Including non-PyTorch memory, this process has 17.30 GiB memory in use. 17.09 GiB allowed; Of the allocated memory 16.71 GiB is allocated by PyTorch, and 283.50 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)\n"}
+{"class_name": "Acura TL Sedan 2012", "answer": false, "error": null}
+{"class_name": "Acura TL Sedan 2012", "answer": false, "error": null}
+{"class_name": "Acura TL Sedan 2012", "answer": false, "error": null}
+{"class_name": "Acura TL Sedan 2012", "answer": false, "error": null}
+{"class_name": "Acura TL Sedan 2012", "answer": false, "error": null}
+{"class_name": "Aston Martin Virage Convertible 2012", "answer": true, "error": null}
+{"class_name": "Aston Martin Virage Convertible 2012", "answer": true, "error": null}
+{"class_name": "Aston Martin Virage Convertible 2012", "answer": true, "error": null}
+{"class_name": "Aston Martin Virage Convertible 2012", "answer": true, "error": null}
+{"class_name": "Aston Martin Virage Convertible 2012", "answer": true, "error": null}
+{"class_name": "Aston Martin Virage Convertible 2012", "answer": false, "error": null}
+{"class_name": "Aston Martin Virage Convertible 2012", "answer": false, "error": null}
+{"class_name": "Aston Martin Virage Convertible 2012", "answer": false, "error": null}
+{"class_name": "Aston Martin Virage Convertible 2012", "answer": false, "error": null}
+{"class_name": "Aston Martin Virage Convertible 2012", "answer": false, "error": null}
+{"class_name": "Aston Martin Virage Convertible 2012", "answer": false, "error": null}
+{"class_name": "Aston Martin Virage Convertible 2012", "answer": false, "error": null}
+{"class_name": "Aston Martin Virage Convertible 2012", "answer": false, "error": null}
+{"class_name": "Aston Martin Virage Convertible 2012", "answer": false, "error": null}
+{"class_name": "Aston Martin Virage Convertible 2012", "answer": false, "error": null}
+{"class_name": "Audi V8 Sedan 1994", "answer": false, "error": null}
+{"class_name": "Audi V8 Sedan 1994", "answer": false, "error": null}
+{"class_name": "Audi V8 Sedan 1994", "answer": true, "error": null}
+{"class_name": "Audi V8 Sedan 1994", "answer": true, "error": null}
+{"class_name": "Audi V8 Sedan 1994", "answer": true, "error": null}
+{"class_name": "Audi V8 Sedan 1994", "answer": false, "error": null}
+{"class_name": "Audi V8 Sedan 1994", "answer": false, "error": null}
+{"class_name": "Audi V8 Sedan 1994", "answer": false, "error": null}
+{"class_name": "Audi V8 Sedan 1994", "answer": false, "error": null}
+{"class_name": "Audi V8 Sedan 1994", "answer": false, "error": null}
+{"class_name": "Audi 100 Wagon 1994", "answer": true, "error": null}
+{"class_name": "Audi 100 Wagon 1994", "answer": true, "error": null}
+{"class_name": "Audi 100 Wagon 1994", "answer": true, "error": null}
+{"class_name": "Audi 100 Wagon 1994", "answer": true, "error": null}
+{"class_name": "Audi 100 Wagon 1994", "answer": true, "error": null}
+{"class_name": "Audi 100 Wagon 1994", "answer": false, "error": null}
+{"class_name": "Audi 100 Wagon 1994", "answer": false, "error": null}
+{"class_name": "Audi 100 Wagon 1994", "answer": false, "error": null}
+{"class_name": "Audi 100 Wagon 1994", "answer": false, "error": null}
+{"class_name": "Audi 100 Wagon 1994", "answer": false, "error": null}
+{"class_name": "BMW X6 SUV 2012", "answer": false, "error": null}
+{"class_name": "BMW X6 SUV 2012", "answer": true, "error": null}
+{"class_name": "BMW X6 SUV 2012", "answer": true, "error": null}
+{"class_name": "BMW X6 SUV 2012", "answer": false, "error": null}
+{"class_name": "BMW X6 SUV 2012", "answer": true, "error": null}
+{"class_name": "BMW X6 SUV 2012", "answer": false, "error": null}
+{"class_name": "BMW X6 SUV 2012", "answer": false, "error": null}
+{"class_name": "BMW X6 SUV 2012", "answer": false, "error": null}
+{"class_name": "BMW X6 SUV 2012", "answer": false, "error": null}
+{"class_name": "BMW X6 SUV 2012", "answer": false, "error": null}
+{"class_name": "Chevrolet Silverado 1500 Hybrid Crew Cab 2012", "answer": false, "error": null}
+{"class_name": "Chevrolet Silverado 1500 Hybrid Crew Cab 2012", "answer": false, "error": null}
+{"class_name": "Chevrolet Silverado 1500 Hybrid Crew Cab 2012", "answer": false, "error": null}
+{"class_name": "Chevrolet Silverado 1500 Hybrid Crew Cab 2012", "answer": true, "error": null}
+{"class_name": "Chevrolet Silverado 1500 Hybrid Crew Cab 2012", "answer": true, "error": null}
+{"class_name": "Chevrolet Silverado 1500 Hybrid Crew Cab 2012", "answer": false, "error": null}
+{"class_name": "Chevrolet Silverado 1500 Hybrid Crew Cab 2012", "answer": false, "error": null}
+{"class_name": "Chevrolet Silverado 1500 Hybrid Crew Cab 2012", "answer": false, "error": null}
+{"class_name": "Chevrolet Silverado 1500 Hybrid Crew Cab 2012", "answer": false, "error": null}
+{"class_name": "Chevrolet Silverado 1500 Hybrid Crew Cab 2012", "answer": false, "error": null}
+{"class_name": "Chevrolet Silverado 1500 Hybrid Crew Cab 2012", "answer": false, "error": null}
+{"class_name": "Chevrolet Silverado 1500 Hybrid Crew Cab 2012", "answer": false, "error": null}
+{"class_name": "Chevrolet Silverado 1500 Hybrid Crew Cab 2012", "answer": false, "error": null}
+{"class_name": "Chevrolet Silverado 1500 Hybrid Crew Cab 2012", "answer": false, "error": null}
+{"class_name": "Chevrolet Silverado 1500 Hybrid Crew Cab 2012", "answer": false, "error": null}
+{"class_name": "Chevrolet Malibu Sedan 2007", "answer": true, "error": null}
+{"class_name": "Chevrolet Malibu Sedan 2007", "answer": true, "error": null}
+{"class_name": "Chevrolet Malibu Sedan 2007", "answer": true, "error": null}
+{"class_name": "Chevrolet Malibu Sedan 2007", "answer": true, "error": null}
+{"class_name": "Chevrolet Malibu Sedan 2007", "answer": true, "error": null}
+{"class_name": "Chevrolet Malibu Sedan 2007", "answer": false, "error": null}
+{"class_name": "Chevrolet Malibu Sedan 2007", "answer": false, "error": null}
+{"class_name": "Chevrolet Malibu Sedan 2007", "answer": false, "error": null}
+{"class_name": "Chevrolet Malibu Sedan 2007", "answer": false, "error": null}
+{"class_name": "Chevrolet Malibu Sedan 2007", "answer": false, "error": null}
+{"class_name": "Dodge Ram Pickup 3500 Crew Cab 2010", "answer": true, "error": null}
+{"class_name": "Dodge Ram Pickup 3500 Crew Cab 2010", "answer": true, "error": null}
+{"class_name": "Dodge Ram Pickup 3500 Crew Cab 2010", "answer": true, "error": null}
+{"class_name": "Dodge Ram Pickup 3500 Crew Cab 2010", "answer": true, "error": null}
+{"class_name": "Dodge Ram Pickup 3500 Crew Cab 2010", "answer": true, "error": null}
+{"class_name": "Dodge Ram Pickup 3500 Crew Cab 2010", "answer": false, "error": null}
+{"class_name": "Dodge Ram Pickup 3500 Crew Cab 2010", "answer": false, "error": null}
+{"class_name": "Dodge Ram Pickup 3500 Crew Cab 2010", "answer": false, "error": null}
+{"class_name": "Dodge Ram Pickup 3500 Crew Cab 2010", "answer": false, "error": null}
+{"class_name": "Dodge Ram Pickup 3500 Crew Cab 2010", "answer": false, "error": null}
+{"class_name": "Dodge Ram Pickup 3500 Quad Cab 2009", "answer": true, "error": null}
+{"class_name": "Dodge Ram Pickup 3500 Quad Cab 2009", "answer": true, "error": null}
+{"class_name": "Dodge Ram Pickup 3500 Quad Cab 2009", "answer": true, "error": null}
+{"class_name": "Dodge Ram Pickup 3500 Quad Cab 2009", "answer": true, "error": null}
+{"class_name": "Dodge Ram Pickup 3500 Quad Cab 2009", "answer": true, "error": null}

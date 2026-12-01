@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "study": "CIFAR-N paired human-noise and clean-label mechanism generalization",
+  "runner_sha256": "bda04dc2eaec0d8c5ba2cdb96a808ac582e5864f25dec170157e1af740cd7b17",
+  "data_helper_sha256": "af854ede3212a3e2d4b8d5eb416f8211542a8536ba8a2a89ad3d47dd69560cf6",
+  "seeds": [
+    44,
+    45
+  ],
+  "conditions": [
+    "human",
+    "clean"
+  ],
+  "epochs": 50,
+  "warmup_epochs": 3,
+  "batch_size": 32,
+  "lr": 0.002,
+  "momentum": 0.9,
+  "weight_decay": 0.0005,
+  "cosine_T_max": 50,
+  "arms": [
+    "ce",
+    "influence_half",
+    "glmask_e4",
+    "glmask_e41",
+    "joint"
+  ],
+  "datasets": {
+    "cifar100n": {
+      "dataset": "cifar100n",
+      "source_sha256": {
+        "train": "735e79b04f092ca3d2e6d07f368c0a7d70d48c48d28865950cc24454cf45129b",
+        "test": "4b67687d9933c4db8f0831104447f15b93774f4f464bd0516f0f0f2ac83b7864",
+        "meta": "a5d4786345c961390f865e93b434dbd5c6904ce880667e0cb888c97d449f28b9",
+        "CIFAR-100_human.pt": "3ca5e261fcff3a50f5c19044daa342e6b5392eb0ef70c5b9761766f5f9c68192"
+      },
+      "prompt_source_sha256": "28e718da5bed37e9ef5fbf5186e45d7fe6dce8c5fbd5f33a27d9517c1fcceb0f",
+      "excluded_matching_test_n": 10,
+      "train_noise_rate_for_posthoc_report_only": 0.4019499377679436,
+      "split_sha256": "c78bf6b963428055f72ab353cfe5d498b4ea21cb56bed68b0b709abdd71792dc",
+      "counts": {
+        "train_ids": 43386,
+        "reference_ids": 1600,
+        "evaluation_ids": 5000,
+        "test_ids": 10000,
+        "excluded_train_ids": 14
+      },
+      "per_class": {
+        "R": 16,
+        "E": 50
+      },
+      "gpu_used": false,
+      "human_label_key": "noisy_label",
+      "expected_updates_per_arm": 67800
+    }
+  },
+  "rules": {
+    "ce": "ordinary CE",
+    "influence_half": "epoch4 onward: own current gradient dot macro-R gradient <0 -> .5 else1; original batch denominator",
+    "glmask_e4": "epoch4 onward dot>0 ->1 else0; original batch denominator",
+    "glmask_e41": "same hard mask enabled epoch41 onward",
+    "joint": "epoch4 onward .5 noisy(or explicit clean-condition) CE+.5 R macroCE",
+    "all_zero_mask": "zero data gradient but retain SGD momentum and weight-decay step",
+    "reference": "official clean labels allowed; fixed 16/class; all five arms share R list",
+    "warmup": "epochs1-3 CE shared then clone ctx, momentum, scheduler, counters; all arms 50 passes",
+    "condition_pairing": "identical image IDs, initial context seed, epoch data-order/augmentation seeds; only train target source changes",
+    "selection": "group-disjoint R/E selected by fixed pixel-hash order and official class; noisy train is never filtered/reweighted by clean truth"
+  },
+  "endpoint": "fixed mean epochs46-50; E overall/macro primary; original test fixed report only; no best epoch/seed choice",
+  "splits": "R/E/train/test disjoint by SHA256 exact RGB group; no near-duplicate claim",
+  "model": "frozen CLIP ViT-B/16, 16 shared prompt tokens, FP32 prompt/text mathSDPA, default frozen visual FP16 autocast",
+  "storage": "no model or large feature disk saves; CPU RAM eval features only",
+  "preflight": "32 real sources: two-estimator guarded scores vs independent scalar CE gradients at original tolerance; weighted gradients and actual SGD; actual full-arm timings",
+  "limitations": [
+    "prompt-learning mechanism track; not an original CNN/full-backbone benchmark",
+    "1600 clean R on CIFAR100N, 160 on CIFAR10N; clean resources explicitly accounted",
+    "two seeds; images/last5 epochs are not independent training repeats",
+    "CIFAR10N official file spells worst branch as worse_label"
+  ],
+  "numeric_revision": {
+    "original_protocol_sha256": "eaf65c69a6e18f0eef190d3ffc41ecc5be8a5031ffdb2c1f04ffff3195a33b89",
+    "original_runner_sha256": "17a5e9f348b48b3949c6a93c0aa62863b6a6d82dc57a0b52279c5647e58e97df",
+    "reason": "Unchanged FP32 dot-product target with conservative exact-source fallback avoids costly all-source backward; raw forward AD alone fails strict tolerance in held-out validation.",
+    "score_path": "FP32 forward-AD and reverse-JVP guard with exact per-source fallback",
+    "tolerances_unchanged": true,
+    "scientific_rules_unchanged": true,
+    "preflight_not_yet_run": true,
+    "previous_exact_runner_sha256": "be0978ce2187aad0040c8e294f7343b0202eaaa66efad97123250b587e37dfe3",
+    "previous_exact_protocol_sha256": "ae0bc6299ace794bc93a30314bc6b680fdd1a117afaa797fec933a5c1f05a8d6",
+    "guard_safety": 8,
+    "cancellation_ratio": 0.01,
+    "independent_audit_epochs": [
+      4,
+      10,
+      25,
+      40,
+      41,
+      46,
+      47,
+      48,
+      49,
+      50
+    ],
+    "independent_audit_batch_index": 0,
+    "independent_audit_rule": "all 32 source scores, sign0, actual arm weighted gradient and SGD; failure stops",
+    "validation_uses_accuracy": false,
+    "independent_validation": {
+      "cifar100_hybrid_validation_plan.json": "79ca49bf91cfc4bf0a219468873d215f0a57677aedea24a073a84815d986ed6a",
+      "cifar100_numeric_diag_hybrid_validation.py": "df61dbe0895c46623eb41f4873f4d531974a3a7194ff6cb974ee3b4e9426fa00",
+      "cifar_hybrid_validation_result.json": "bef5bdeaf72a04a7665719af0379453faf68494a7951220d44775bb1837b9baf",
+      "cifar_hybrid_validation_summary.json": "4191e7291a5fba1ff2bf1a9d6421614cc1efc53af81160415c5a41a2372ebfb4"
+    }
+  }
+}

@@ -1,0 +1,12 @@
+[
+  {
+    "file": "vbl.zip",
+    "source": "https://github.com/cswjl/variation-bounded-loss",
+    "sha256": "bc3eda1ee0d84b0ec527f2dc241c4481a3e91c0111faaac0c57edfa17b68adbe"
+  },
+  {
+    "file": "fine.zip",
+    "source": "https://github.com/shengmengmeng/FINE",
+    "sha256": "d4102f6e925518217ccb4fffb83bad8f30132d48aca8b3a6879327f751583f3a"
+  }
+]

@@ -1,0 +1,54 @@
+{
+  "condition": "original",
+  "seed": 42,
+  "pool": 1000000,
+  "epochs": 81,
+  "warmup_epochs": 1,
+  "warmup_samples_per_network": 64000,
+  "formal_pool_per_network_per_epoch": 32000,
+  "source_url": "https://github.com/LiJunnan1992/DivideMix/blob/master/Train_clothing1M.py",
+  "source_sha256": "89da3e2b56b56403912e08855bc71b192f327f5b800659eb3b9776d08d66e617",
+  "sampling": "Fresh class-balanced samples each round from full pool; original observed classes fix the shared image schedule for both arms",
+  "label_change_only": true,
+  "rejected_samples_removed": false,
+  "lr": 0.002,
+  "lr_decay_epoch": 40,
+  "batch_size": 32,
+  "precision": "float32",
+  "backbone": "ResNet50",
+  "pretrained_weights": "/home/zfj/.cache/torch/hub/checkpoints/resnet50-0676ba61.pth",
+  "initial_weights_sha256": "3c58e8cd228c659e5050fc85a494d07132c8c040438f90cfbaba5e1b00513704",
+  "manifest_sha256": "081c79d5757a4ebe87b306076a706850359d404e66a8d916cd7bd21c47cee07f",
+  "validation_selection": "best validation checkpoint separately for each network; final sum-logit ensemble test once",
+  "guard": {
+    "time": 1791875138.451659,
+    "task": "E3_original_smoke",
+    "selected": [
+      "2",
+      "GPU-b720ec1c-5bc2-9e04-e617-87754ea83064",
+      "NVIDIA GeForce RTX 3090",
+      "24576",
+      "1",
+      "0"
+    ],
+    "processes": [
+      {
+        "uuid": "GPU-de0352ae-7135-088c-2e1e-acd34161496b",
+        "pid": 1112603,
+        "owner": "gxd",
+        "memory": "1932"
+      },
+      {
+        "uuid": "GPU-1073184b-63a4-9299-d0bb-e32647894e03",
+        "pid": 1134781,
+        "owner": "zfj",
+        "memory": "16256"
+      }
+    ],
+    "own_pid": 1137310,
+    "own_uid": 1010,
+    "all_gpu": "0, GPU-de0352ae-7135-088c-2e1e-acd34161496b, NVIDIA GeForce RTX 3090, 24576, 1942, 15\n1, GPU-1073184b-63a4-9299-d0bb-e32647894e03, NVIDIA GeForce RTX 3090, 24576, 16266, 1\n2, GPU-b720ec1c-5bc2-9e04-e617-87754ea83064, NVIDIA GeForce RTX 3090, 24576, 1, 0\n3, GPU-c252e3d0-d401-4428-bc33-df89f25b6121, NVIDIA GeForce RTX 3090, 24576, 1, 0\n4, GPU-4511805d-675b-ea40-1d0a-5266fb1bacf3, NVIDIA GeForce RTX 3090, 24576, 1, 0\n5, GPU-5968c00e-9cb0-1cc2-7cf1-026fa27d00ab, NVIDIA GeForce RTX 3090, 24576, 1, 0\n6, GPU-5d83d08b-5be6-3b5d-80c5-f48b2ad79f19, NVIDIA GeForce RTX 3090, 24576, 1, 0\n7, GPU-9b3736f2-9399-3217-b7a4-5cdecba1dbcc, NVIDIA GeForce RTX 3090, 24576, 1, 0\n"
+  },
+  "smoke": true,
+  "deadline_hours": 70
+}

@@ -1,0 +1,135 @@
+{"class_name": "forest", "answer": false, "error": null}
+{"class_name": "forest", "answer": false, "error": null}
+{"class_name": "forest", "answer": true, "error": null}
+{"class_name": "forest", "answer": false, "error": null}
+{"class_name": "forest", "answer": false, "error": null}
+{"class_name": "forest", "answer": false, "error": null}
+{"class_name": "forest", "answer": false, "error": null}
+{"class_name": "forest", "answer": false, "error": null}
+{"class_name": "forest", "answer": false, "error": null}
+{"class_name": "forest", "answer": false, "error": null}
+{"class_name": "herbaceous vegetation", "answer": true, "error": null}
+{"class_name": "herbaceous vegetation", "answer": false, "error": null}
+{"class_name": "herbaceous vegetation", "answer": true, "error": null}
+{"class_name": "herbaceous vegetation", "answer": false, "error": null}
+{"class_name": "herbaceous vegetation", "answer": false, "error": null}
+{"class_name": "herbaceous vegetation", "answer": false, "error": null}
+{"class_name": "herbaceous vegetation", "answer": false, "error": null}
+{"class_name": "herbaceous vegetation", "answer": false, "error": null}
+{"class_name": "herbaceous vegetation", "answer": false, "error": null}
+{"class_name": "herbaceous vegetation", "answer": false, "error": null}
+{"class_name": "herbaceous vegetation", "answer": false, "error": null}
+{"class_name": "herbaceous vegetation", "answer": false, "error": null}
+{"class_name": "herbaceous vegetation", "answer": false, "error": null}
+{"class_name": "herbaceous vegetation", "answer": false, "error": null}
+{"class_name": "herbaceous vegetation", "answer": false, "error": null}
+{"class_name": "herbaceous vegetation", "answer": false, "error": null}
+{"class_name": "herbaceous vegetation", "answer": false, "error": null}
+{"class_name": "herbaceous vegetation", "answer": false, "error": null}
+{"class_name": "herbaceous vegetation", "answer": false, "error": null}
+{"class_name": "herbaceous vegetation", "answer": false, "error": null}
+{"class_name": "herbaceous vegetation", "answer": false, "error": null}
+{"class_name": "herbaceous vegetation", "answer": false, "error": null}
+{"class_name": "herbaceous vegetation", "answer": false, "error": null}
+{"class_name": "herbaceous vegetation", "answer": false, "error": null}
+{"class_name": "herbaceous vegetation", "answer": false, "error": null}
+{"class_name": "highway", "answer": true, "error": null}
+{"class_name": "highway", "answer": false, "error": null}
+{"class_name": "highway", "answer": false, "error": null}
+{"class_name": "highway", "answer": true, "error": null}
+{"class_name": "highway", "answer": true, "error": null}
+{"class_name": "highway", "answer": true, "error": null}
+{"class_name": "highway", "answer": true, "error": null}
+{"class_name": "highway", "answer": true, "error": null}
+{"class_name": "highway", "answer": true, "error": null}
+{"class_name": "highway", "answer": true, "error": null}
+{"class_name": "industrial area", "answer": true, "error": null}
+{"class_name": "industrial area", "answer": false, "error": null}
+{"class_name": "industrial area", "answer": true, "error": null}
+{"class_name": "industrial area", "answer": true, "error": null}
+{"class_name": "industrial area", "answer": true, "error": null}
+{"class_name": "industrial area", "answer": false, "error": null}
+{"class_name": "industrial area", "answer": false, "error": null}
+{"class_name": "industrial area", "answer": false, "error": null}
+{"class_name": "industrial area", "answer": false, "error": null}
+{"class_name": "industrial area", "answer": false, "error": null}
+{"class_name": "pasture", "answer": true, "error": null}
+{"class_name": "pasture", "answer": true, "error": null}
+{"class_name": "pasture", "answer": false, "error": null}
+{"class_name": "pasture", "answer": false, "error": null}
+{"class_name": "pasture", "answer": false, "error": null}
+{"class_name": "pasture", "answer": false, "error": null}
+{"class_name": "pasture", "answer": false, "error": null}
+{"class_name": "pasture", "answer": false, "error": null}
+{"class_name": "pasture", "answer": false, "error": null}
+{"class_name": "pasture", "answer": false, "error": null}
+{"class_name": "permanent crop", "answer": false, "error": null}
+{"class_name": "permanent crop", "answer": false, "error": null}
+{"class_name": "permanent crop", "answer": false, "error": null}
+{"class_name": "permanent crop", "answer": false, "error": null}
+{"class_name": "permanent crop", "answer": false, "error": null}
+{"class_name": "permanent crop", "answer": false, "error": null}
+{"class_name": "permanent crop", "answer": false, "error": null}
+{"class_name": "permanent crop", "answer": false, "error": null}
+{"class_name": "permanent crop", "answer": false, "error": null}
+{"class_name": "permanent crop", "answer": false, "error": null}
+{"class_name": "river", "answer": true, "error": null}
+{"class_name": "river", "answer": false, "error": null}
+{"class_name": "river", "answer": true, "error": null}
+{"class_name": "river", "answer": true, "error": null}
+{"class_name": "river", "answer": true, "error": null}
+{"class_name": "river", "answer": true, "error": null}
+{"class_name": "river", "answer": false, "error": null}
+{"class_name": "river", "answer": false, "error": null}
+{"class_name": "river", "answer": true, "error": null}
+{"class_name": "river", "answer": true, "error": null}
+{"class_name": "sea or lake", "answer": false, "error": null}
+{"class_name": "sea or lake", "answer": true, "error": null}
+{"class_name": "sea or lake", "answer": false, "error": null}
+{"class_name": "sea or lake", "answer": false, "error": null}
+{"class_name": "sea or lake", "answer": false, "error": null}
+{"class_name": "sea or lake", "answer": false, "error": null}
+{"class_name": "sea or lake", "answer": false, "error": null}
+{"class_name": "sea or lake", "answer": false, "error": null}
+{"class_name": "sea or lake", "answer": false, "error": null}
+{"class_name": "sea or lake", "answer": false, "error": null}
+{"class_name": "sea or lake", "answer": false, "error": null}
+{"class_name": "sea or lake", "answer": false, "error": null}
+{"class_name": "sea or lake", "answer": false, "error": null}
+{"class_name": "sea or lake", "answer": true, "error": null}
+{"class_name": "sea or lake", "answer": true, "error": null}
+{"class_name": "sea or lake", "answer": false, "error": null}
+{"class_name": "sea or lake", "answer": false, "error": null}
+{"class_name": "sea or lake", "answer": false, "error": null}
+{"class_name": "sea or lake", "answer": false, "error": null}
+{"class_name": "sea or lake", "answer": false, "error": null}
+{"class_name": "sea or lake", "answer": false, "error": null}
+{"class_name": "sea or lake", "answer": false, "error": null}
+{"class_name": "sea or lake", "answer": false, "error": null}
+{"class_name": "sea or lake", "answer": false, "error": null}
+{"class_name": "sea or lake", "answer": false, "error": null}
+{"class_name": "sea or lake", "answer": false, "error": null}
+{"class_name": "sea or lake", "answer": true, "error": null}
+{"class_name": "sea or lake", "answer": false, "error": null}
+{"class_name": "sea or lake", "answer": false, "error": null}
+{"class_name": "sea or lake", "answer": false, "error": null}
+{"class_name": "sea or lake", "answer": false, "error": null}
+{"class_name": "sea or lake", "answer": false, "error": null}
+{"class_name": "sea or lake", "answer": false, "error": null}
+{"class_name": "sea or lake", "answer": false, "error": null}
+{"class_name": "sea or lake", "answer": false, "error": null}
+{"class_name": "sea or lake", "answer": false, "error": null}
+{"class_name": "sea or lake", "answer": false, "error": null}
+{"class_name": "sea or lake", "answer": false, "error": null}
+{"class_name": "sea or lake", "answer": false, "error": null}
+{"class_name": "sea or lake", "answer": false, "error": null}
+{"class_name": "sea or lake", "answer": false, "error": null}
+{"class_name": "sea or lake", "answer": false, "error": null}
+{"class_name": "sea or lake", "answer": false, "error": null}
+{"class_name": "sea or lake", "answer": false, "error": null}
+{"class_name": "sea or lake", "answer": false, "error": null}
+{"class_name": "sea or lake", "answer": false, "error": null}
+{"class_name": "sea or lake", "answer": true, "error": null}
+{"class_name": "sea or lake", "answer": false, "error": null}
+{"class_name": "sea or lake", "answer": false, "error": null}
+{"class_name": "sea or lake", "answer": true, "error": null}

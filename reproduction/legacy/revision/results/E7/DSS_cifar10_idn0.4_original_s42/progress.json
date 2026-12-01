@@ -1,0 +1,9 @@
+{
+  "epoch": 150,
+  "accuracy": 90.6,
+  "mean_loss": 0.011182139154374599,
+  "seconds": 8.954496383666992,
+  "elapsed_seconds": 2331.4278421401978,
+  "selected": 30237,
+  "ignored_candidates": 24403
+}

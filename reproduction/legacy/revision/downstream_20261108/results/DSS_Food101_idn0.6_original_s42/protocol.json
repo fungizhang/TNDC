@@ -1,0 +1,38 @@
+{
+  "method": "DSS",
+  "dataset": "Food101",
+  "rate": 0.6,
+  "condition": "original",
+  "seed": 42,
+  "n_train": 15150,
+  "n_test": 5050,
+  "classes": 101,
+  "epochs": 50,
+  "warmup": 10,
+  "batch_size": 32,
+  "lr": 0.01,
+  "l1": 0.0,
+  "l2": 0.001,
+  "precision": "float32",
+  "source": {
+    "author": "https://github.com/Aliinton/DSS",
+    "selector_sha256": "a35336b14c4f3c5c2fdb947bc018a3bd6a315e9be7e6964d2d6ee49f50d7cb2d",
+    "variant": "BASE + MDA + CCS, unchanged author selector",
+    "pretrained_weight_sha256": "f37072fd47e89c5e827621c5baffa7500819f7896bbacec160b1a16c560e07ec",
+    "config": "New-domain extension: ResNet18 pretrained, 224 input, 50 epochs, 10 warmup, lr .01, milestone30; selector defaults preserved."
+  },
+  "inputs": {
+    "train_manifest": "/home/zfj/projects/paper1/TNDC-main/revision4_20261013/results/E6/E6_Food101_0.6/manifest.json",
+    "train_manifest_sha256": "a1ae77b226ef1f45d54ee26ae742988fac83244b75046ef68472095b3a56585a",
+    "noisy_sha256": "72dbf6e45155cd41ad6bba561854c3d6024eb69d7e56431f723191af4ded7d7b",
+    "corrected_sha256": "0bfd35b2f0b50044a23b93c317597cdd05dcbe6ce82f3db2bc4d94cd5ede27ae",
+    "test_manifest_sha256": "f8bddcbe35022cee9a7dd1941517cb9b082986808bef80ff336813c04d17da79",
+    "split": "Fixed seed42 class-stratified 60/20/20 of reviewed official test pool. Existing 15150 training images preserved; 5050 held-out test images. NOT standard Food101 full benchmark."
+  },
+  "initial_weights_sha256": "3e81ecaf2134ae1852ebf6a7917d6b2a9afed95f79095ed187cb2109e9bec496",
+  "runner_sha256": "47f151cd91ce7fdcda3cc50fa34913a292f4fc5c22048ebf2b886777f8894636",
+  "primary_metric": "Final test top1 for VBL, last10 test top1 mean for DSS/FINE; report both final and last10 for all",
+  "test_policy": "Fixed independent test set; never used to select epoch, tune settings, construct prototypes or correct labels.",
+  "scope": "Downstream classification, retain all training images; labels only replaced; no additional open-set deletion",
+  "smoke": false
+}

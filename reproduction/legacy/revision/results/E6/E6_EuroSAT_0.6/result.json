@@ -1,0 +1,214 @@
+{
+  "status": "complete",
+  "elapsed_seconds": 56.72348213195801,
+  "groups": [
+    {
+      "method": "Original",
+      "group": "all",
+      "n": 16200,
+      "before_accuracy": 0.3984567901234568,
+      "after_accuracy": 0.3984567901234568,
+      "changed": 0,
+      "correct_to_wrong": 0,
+      "wrong_to_correct": 0,
+      "wrong_to_wrong": 0
+    },
+    {
+      "method": "Original",
+      "group": "NDC",
+      "n": 12363,
+      "before_accuracy": 0.2594839440265308,
+      "after_accuracy": 0.2594839440265308,
+      "changed": 0,
+      "correct_to_wrong": 0,
+      "wrong_to_correct": 0,
+      "wrong_to_wrong": 0
+    },
+    {
+      "method": "Original",
+      "group": "non_NDC",
+      "n": 3837,
+      "before_accuracy": 0.8462340370080792,
+      "after_accuracy": 0.8462340370080792,
+      "changed": 0,
+      "correct_to_wrong": 0,
+      "wrong_to_correct": 0,
+      "wrong_to_wrong": 0
+    },
+    {
+      "method": "TNDC",
+      "group": "all",
+      "n": 16200,
+      "before_accuracy": 0.3984567901234568,
+      "after_accuracy": 0.5932098765432099,
+      "changed": 10206,
+      "correct_to_wrong": 2218,
+      "wrong_to_correct": 5373,
+      "wrong_to_wrong": 2615,
+      "retained_n": 15390,
+      "retained_accuracy": 0.603183885640026
+    },
+    {
+      "method": "TNDC",
+      "group": "NDC",
+      "n": 12363,
+      "before_accuracy": 0.2594839440265308,
+      "after_accuracy": 0.5356305103939173,
+      "changed": 9333,
+      "correct_to_wrong": 1847,
+      "wrong_to_correct": 5261,
+      "wrong_to_wrong": 2225,
+      "retained_n": 11748,
+      "retained_accuracy": 0.5476676881171263
+    },
+    {
+      "method": "TNDC",
+      "group": "non_NDC",
+      "n": 3837,
+      "before_accuracy": 0.8462340370080792,
+      "after_accuracy": 0.7787333854573886,
+      "changed": 873,
+      "correct_to_wrong": 371,
+      "wrong_to_correct": 112,
+      "wrong_to_wrong": 390,
+      "retained_n": 3642,
+      "retained_accuracy": 0.7822624931356398
+    }
+  ],
+  "audit": {
+    "samples": 16200,
+    "noise_rate": 0.6015432098765432,
+    "ndc_ids": [
+      2,
+      3,
+      4,
+      6,
+      9
+    ],
+    "ndc_samples": 12363,
+    "transition_counts_observed_by_true": [
+      [
+        720,
+        0,
+        0,
+        0,
+        0,
+        0,
+        4,
+        0,
+        0,
+        60
+      ],
+      [
+        0,
+        712,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        696,
+        899,
+        0,
+        0,
+        0,
+        31,
+        26,
+        751
+      ],
+      [
+        0,
+        0,
+        0,
+        601,
+        0,
+        0,
+        896,
+        0,
+        0,
+        0
+      ],
+      [
+        1080,
+        0,
+        0,
+        0,
+        601,
+        0,
+        0,
+        0,
+        6,
+        0
+      ],
+      [
+        0,
+        0,
+        247,
+        0,
+        0,
+        503,
+        0,
+        0,
+        0,
+        266
+      ],
+      [
+        0,
+        1088,
+        0,
+        0,
+        0,
+        697,
+        588,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        12,
+        703,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        609,
+        0
+      ],
+      [
+        0,
+        0,
+        857,
+        0,
+        899,
+        0,
+        0,
+        1066,
+        859,
+        722
+      ]
+    ]
+  },
+  "mllm_errors": [],
+  "smoke": false
+}

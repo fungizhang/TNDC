@@ -1,0 +1,173 @@
+{
+  "status": "complete",
+  "evidence_type": "new replay with original configuration; not a recovered historical judgment log",
+  "prediction_mismatches": 0,
+  "total": 24637,
+  "elapsed_seconds": 153.08976674079895,
+  "results": {
+    "orig_accuracy": 0.6173641271258676,
+    "overall_accuracy": 0.5943093720826399,
+    "total_samples": 24637,
+    "per_class_accuracy": {
+      "13": 0.44636363636363635,
+      "3": 0.7445736434108527,
+      "0": 0.46287262872628726,
+      "7": 0.4739652870493992,
+      "12": 0.3159387407827567,
+      "6": 0.6023842917251052,
+      "9": 0.7658227848101266,
+      "1": 0.6269881990764494,
+      "11": 0.6288117770767613,
+      "4": 0.43853073463268366,
+      "8": 0.5586071603727317,
+      "5": 0.7027316550615962,
+      "10": 0.8743801652892562,
+      "2": 0.39644351464435146
+    },
+    "class_representative_counts": {
+      "13": 453,
+      "1": 553,
+      "5": 571,
+      "7": 376,
+      "3": 1000,
+      "0": 615,
+      "6": 1842,
+      "9": 436,
+      "11": 1000,
+      "8": 709,
+      "10": 140,
+      "2": 957,
+      "12": 1000,
+      "4": 315
+    },
+    "open_set_count": 1232,
+    "corrected_count": 22167,
+    "n_labels_changed": 10709,
+    "elbow_plot_data": {}
+  },
+  "source": "/home/zfj/NewEra/Projects/TNDC-main",
+  "core_sha256": "1aff69890fc31d0d333ba2c0fa987df71cf4ecf5c4ed70adcb5a696c501cb8f6",
+  "gpu": {
+    "time": 1791875031.6096656,
+    "task": "E2_replay",
+    "selected": [
+      "1",
+      "GPU-1073184b-63a4-9299-d0bb-e32647894e03",
+      "NVIDIA GeForce RTX 3090",
+      "24576",
+      "1",
+      "0"
+    ],
+    "processes": [
+      {
+        "uuid": "GPU-de0352ae-7135-088c-2e1e-acd34161496b",
+        "pid": 1112603,
+        "owner": "gxd",
+        "memory": "1932"
+      }
+    ],
+    "own_pid": 1134781,
+    "own_uid": 1010,
+    "all_gpu": "0, GPU-de0352ae-7135-088c-2e1e-acd34161496b, NVIDIA GeForce RTX 3090, 24576, 1942, 46\n1, GPU-1073184b-63a4-9299-d0bb-e32647894e03, NVIDIA GeForce RTX 3090, 24576, 1, 0\n2, GPU-b720ec1c-5bc2-9e04-e617-87754ea83064, NVIDIA GeForce RTX 3090, 24576, 1, 0\n3, GPU-c252e3d0-d401-4428-bc33-df89f25b6121, NVIDIA GeForce RTX 3090, 24576, 1, 0\n4, GPU-4511805d-675b-ea40-1d0a-5266fb1bacf3, NVIDIA GeForce RTX 3090, 24576, 1, 0\n5, GPU-5968c00e-9cb0-1cc2-7cf1-026fa27d00ab, NVIDIA GeForce RTX 3090, 24576, 1, 0\n6, GPU-5d83d08b-5be6-3b5d-80c5-f48b2ad79f19, NVIDIA GeForce RTX 3090, 24576, 1, 0\n7, GPU-9b3736f2-9399-3217-b7a4-5cdecba1dbcc, NVIDIA GeForce RTX 3090, 24576, 1, 0\n"
+  },
+  "cluster_stats": {
+    "0": {
+      "total_samples_in_class": 2532,
+      "found_representative": true,
+      "total_checked_samples": 50,
+      "total_qualified_samples": 615,
+      "num_qualified_clusters": 5
+    },
+    "1": {
+      "total_samples_in_class": 2336,
+      "found_representative": true,
+      "total_checked_samples": 50,
+      "total_qualified_samples": 553,
+      "num_qualified_clusters": 10
+    },
+    "2": {
+      "total_samples_in_class": 1760,
+      "found_representative": true,
+      "total_checked_samples": 50,
+      "total_qualified_samples": 957,
+      "num_qualified_clusters": 9
+    },
+    "3": {
+      "total_samples_in_class": 1402,
+      "found_representative": true,
+      "total_checked_samples": 10,
+      "total_qualified_samples": 1000,
+      "num_qualified_clusters": 2
+    },
+    "4": {
+      "total_samples_in_class": 497,
+      "found_representative": true,
+      "total_checked_samples": 30,
+      "total_qualified_samples": 315,
+      "num_qualified_clusters": 6
+    },
+    "5": {
+      "total_samples_in_class": 1532,
+      "found_representative": true,
+      "total_checked_samples": 45,
+      "total_qualified_samples": 571,
+      "num_qualified_clusters": 6
+    },
+    "6": {
+      "total_samples_in_class": 1842,
+      "found_representative": true,
+      "total_checked_samples": 35,
+      "total_qualified_samples": 1842,
+      "num_qualified_clusters": 0
+    },
+    "7": {
+      "total_samples_in_class": 1357,
+      "found_representative": true,
+      "total_checked_samples": 50,
+      "total_qualified_samples": 376,
+      "num_qualified_clusters": 9
+    },
+    "8": {
+      "total_samples_in_class": 1466,
+      "found_representative": true,
+      "total_checked_samples": 15,
+      "total_qualified_samples": 709,
+      "num_qualified_clusters": 3
+    },
+    "9": {
+      "total_samples_in_class": 1824,
+      "found_representative": true,
+      "total_checked_samples": 40,
+      "total_qualified_samples": 436,
+      "num_qualified_clusters": 8
+    },
+    "10": {
+      "total_samples_in_class": 1762,
+      "found_representative": true,
+      "total_checked_samples": 30,
+      "total_qualified_samples": 140,
+      "num_qualified_clusters": 5
+    },
+    "11": {
+      "total_samples_in_class": 2854,
+      "found_representative": true,
+      "total_checked_samples": 25,
+      "total_qualified_samples": 1000,
+      "num_qualified_clusters": 5
+    },
+    "12": {
+      "total_samples_in_class": 1508,
+      "found_representative": true,
+      "total_checked_samples": 15,
+      "total_qualified_samples": 1000,
+      "num_qualified_clusters": 3
+    },
+    "13": {
+      "total_samples_in_class": 1965,
+      "found_representative": true,
+      "total_checked_samples": 50,
+      "total_qualified_samples": 453,
+      "num_qualified_clusters": 5
+    }
+  }
+}

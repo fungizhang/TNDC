@@ -1,0 +1,40 @@
+{
+  "method": "DSS",
+  "dataset": "UCF101",
+  "rate": 0.6,
+  "condition": "dld",
+  "seed": 42,
+  "n_train": 7639,
+  "n_test": 3783,
+  "classes": 101,
+  "epochs": 50,
+  "warmup": 10,
+  "batch_size": 32,
+  "lr": 0.01,
+  "l1": 0.0,
+  "l2": 0.001,
+  "precision": "float32",
+  "source": {
+    "author": "https://github.com/Aliinton/DSS",
+    "selector_sha256": "a35336b14c4f3c5c2fdb947bc018a3bd6a315e9be7e6964d2d6ee49f50d7cb2d",
+    "variant": "BASE + MDA + CCS, unchanged author selector",
+    "pretrained_weight_sha256": "f37072fd47e89c5e827621c5baffa7500819f7896bbacec160b1a16c560e07ec",
+    "config": "New-domain extension: ResNet18 pretrained, 224 input, 50 epochs, 10 warmup, lr .01, milestone30; selector defaults preserved."
+  },
+  "inputs": {
+    "train_manifest": "/home/zfj/projects/paper1/TNDC-main/revision4_20261013/results/E6/E6_UCF101_0.6/manifest.json",
+    "train_manifest_sha256": "48513cbbd5a14616bfff26e874a44c7eccd78f4bac78811ff8d95aa6b701bb13",
+    "noisy_sha256": "cf00b6fa3f396ab7ca5994ade6b9b40c61c056aef539aaecf182db429101ca56",
+    "corrected_sha256": "e29af8f91196a65f64d500eccf431d6a1dbfa526bdc5b3c415e9a3da271ce051",
+    "test_manifest_sha256": "97416ac0bf8a1ea81db54dac6d6ac7da8fe7dc020fb1ac0a894602812c34d168",
+    "split": "Existing CoOp split_zhou_UCF101 train preserved; official corresponding test middle frames, no test leakage.",
+    "selected_condition": "dld",
+    "selected_label_sha256": "e5b85acaf7a23fe52603cb4ba91be9fc38dda901bde78d2aab00d0c251450db0"
+  },
+  "initial_weights_sha256": "3e81ecaf2134ae1852ebf6a7917d6b2a9afed95f79095ed187cb2109e9bec496",
+  "runner_sha256": "d2658cb02bf02098e0bd925a75326640833a7fbe83a096cb17293d51202a1981",
+  "primary_metric": "Final test top1 for VBL, last10 test top1 mean for DSS/FINE; report both final and last10 for all",
+  "test_policy": "Fixed independent test set; never used to select epoch, tune settings, construct prototypes or correct labels.",
+  "scope": "Downstream classification, retain all training images; labels only replaced; no additional open-set deletion",
+  "smoke": false
+}

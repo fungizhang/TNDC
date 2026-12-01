@@ -1,0 +1,76 @@
+{
+  "dataset": "CIFAR100",
+  "samples": 50000,
+  "seed": 42,
+  "noise": "existing IDN0.6; no regeneration",
+  "noise_sha256": "302626038c7d41a08cfdb1587a948a802ed4f8f150e09bb9cf64f7394670358e",
+  "dino_sha256": "c9e92d86819c5865ba1d924e1278932849983ecc6dc02202c92e20aa6f3acea4",
+  "tndc_output": "/home/zfj/NewEra/Projects/TNDC-main/tndc_outputs/dino_mod_labels_cifar100_idn_0.6_seed42_R42_default_N5_tau0.4.json",
+  "tndc_sha256": "6fa87a3f2ddb1c2ac22fca7266d7851e5ed4ea5e2961d1514ab7f3fb2593281f",
+  "noisecluster_source_sha256": "fa502e6d506bd3d3a7341ad475998f47a56a6d94841c8c8a9b2b068a3edeb0f2",
+  "source_url": "https://github.com/tmllab/2023_NeurIPS_SDN",
+  "feature_training": {
+    "backbone": "official CIFAR ResNet34",
+    "pretrained": false,
+    "epochs_before_correction": 80,
+    "batch_size": 128,
+    "lr": 0.02,
+    "momentum": 0.9,
+    "weight_decay": 0.0005,
+    "cosine_Tmax": 300,
+    "cosine_eta_min": 0.0002,
+    "augmentation": "RandomCrop32 padding4, RandomHorizontalFlip, Normalize(.507,.487,.441)/(.267,.256,.276)",
+    "loss": "CrossEntropy"
+  },
+  "clustering": {
+    "tsne": "MulticoreTSNE locally built; exact upstream defaults, random_state0,4threads",
+    "eps": 0.02,
+    "min_samples": 100,
+    "close_point": 20
+  },
+  "adaptations": [
+    "100 classes instead of official 20-class superclass SDN experiment",
+    "All 50000 shared training images, no original 90/10 train split",
+    "Report correction stage only; no claim of complete 300-epoch downstream method",
+    "Second variant uses the exact saved DINOv2 features used by TNDC"
+  ],
+  "clean_labels_used_for": "post hoc metrics and feature/label alignment only",
+  "guard": {
+    "time": 1791946105.802752,
+    "task": "E4",
+    "gpu": [
+      "2",
+      "GPU-b720ec1c-5bc2-9e04-e617-87754ea83064",
+      "24576",
+      "6758",
+      "17368",
+      "98"
+    ],
+    "processes": [
+      {
+        "uuid": "GPU-de0352ae-7135-088c-2e1e-acd34161496b",
+        "pid": 2558246,
+        "owner": "gxd",
+        "memory": "1932",
+        "cmd": ""
+      },
+      {
+        "uuid": "GPU-b720ec1c-5bc2-9e04-e617-87754ea83064",
+        "pid": 2553543,
+        "owner": "zfj",
+        "memory": "6748",
+        "cmd": "/home/zfj/env/dld/bin/python -u /home/zfj/projects/paper1/TNDC-main/revision4_20261013/scripts/warmup_small_loss.py --condition original --gpu 2 "
+      },
+      {
+        "uuid": "GPU-c252e3d0-d401-4428-bc33-df89f25b6121",
+        "pid": 2553800,
+        "owner": "zfj",
+        "memory": "6748",
+        "cmd": "/home/zfj/env/dld/bin/python -u /home/zfj/projects/paper1/TNDC-main/revision4_20261013/scripts/warmup_small_loss.py --condition tndc --gpu 3 "
+      }
+    ],
+    "pid": 2588825,
+    "memory_fraction": 0.28
+  },
+  "smoke": false
+}

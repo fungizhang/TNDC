@@ -1,0 +1,11 @@
+{
+  "seed": 42,
+  "input": "/home/zfj/projects/paper1/TNDC-main/revision4_20261013/results/E6/E6_StanfordCars_0.6",
+  "noise_sha256": "91fe1ece46464a033c5f6973b125ee876b108a3d7385233eae93899c2893ce80",
+  "source_hashes": {
+    "4_LRA/utils/knn_utils.py": "0a9207a485f847966f4e9ce1b6b5521345e8181d4eb8e45d7878a6e275145388",
+    "5_DLD/utils/pre_correction.py": "f440690b401f59a700bb3ab504d95569ffabdd028a439b759a92a075f93886c6"
+  },
+  "scope": "E5 fixed-feature LRA* and DLD* components, not full training; all images evaluated before open-set filtering; same feature, image order and noise as TNDC",
+  "batch_size": 256
+}

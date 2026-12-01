@@ -1,0 +1,23 @@
+{
+  "resume_epoch": 60,
+  "completed_epochs": 60,
+  "remaining_epochs": 25,
+  "guard": {
+    "time": 1792374641.3475854,
+    "task": "E3_ratio10_resume_20261019",
+    "gpu": [
+      "3",
+      "GPU-c252e3d0-d401-4428-bc33-df89f25b6121",
+      "24576",
+      "1",
+      "24372",
+      "0"
+    ],
+    "processes": [],
+    "pid": 2498914,
+    "memory_fraction": 0.7
+  },
+  "checkpoint_epoch": 59,
+  "source_sha256": "57d5676fb8e8ce1f8dd62a7d03c9d1761607a7b77c676e1883b994723c114f09",
+  "note": "Restore both networks, optimizers, DivideMix probabilities, selected indices, history, best scores, coverage. Existing per-network per-epoch RNG reseeding retained."
+}

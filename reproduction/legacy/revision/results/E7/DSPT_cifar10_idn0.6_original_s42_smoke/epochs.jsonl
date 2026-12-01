@@ -1,0 +1,2 @@
+{"epoch": 1, "accuracy": 87.5, "mean_loss": 2.226352055867513, "seconds": 1.4498867988586426, "elapsed_seconds": 5.083616733551025}
+{"epoch": 2, "accuracy": 86.71875, "mean_loss": 2.190859238306681, "seconds": 0.6743447780609131, "elapsed_seconds": 5.75851035118103}

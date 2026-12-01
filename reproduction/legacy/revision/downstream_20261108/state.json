@@ -1,0 +1,114 @@
+{
+  "time": 1794130366.5438395,
+  "night": false,
+  "zfj_memory_mib": 0,
+  "projected_zfj_mib": 0,
+  "active_stage": 99,
+  "full_completed": 40,
+  "full_total": 40,
+  "smokes_complete": 12,
+  "failures": {},
+  "running": [],
+  "gpus": [
+    {
+      "index": 0,
+      "uuid": "GPU-de0352ae-7135-088c-2e1e-acd34161496b",
+      "free": 23217,
+      "util": 53,
+      "processes": [
+        {
+          "pid": 3559468,
+          "owner": "qy",
+          "mib": 1150,
+          "gpu": "GPU-de0352ae-7135-088c-2e1e-acd34161496b"
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "uuid": "GPU-1073184b-63a4-9299-d0bb-e32647894e03",
+      "free": 24370,
+      "util": 0,
+      "processes": []
+    },
+    {
+      "index": 2,
+      "uuid": "GPU-b720ec1c-5bc2-9e04-e617-87754ea83064",
+      "free": 24370,
+      "util": 0,
+      "processes": []
+    },
+    {
+      "index": 3,
+      "uuid": "GPU-c252e3d0-d401-4428-bc33-df89f25b6121",
+      "free": 19917,
+      "util": 100,
+      "processes": [
+        {
+          "pid": 2552375,
+          "owner": "qy",
+          "mib": 4450,
+          "gpu": "GPU-c252e3d0-d401-4428-bc33-df89f25b6121"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "uuid": "GPU-4511805d-675b-ea40-1d0a-5266fb1bacf3",
+      "free": 22439,
+      "util": 71,
+      "processes": [
+        {
+          "pid": 3561103,
+          "owner": "qy",
+          "mib": 1928,
+          "gpu": "GPU-4511805d-675b-ea40-1d0a-5266fb1bacf3"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "uuid": "GPU-5968c00e-9cb0-1cc2-7cf1-026fa27d00ab",
+      "free": 9265,
+      "util": 94,
+      "processes": [
+        {
+          "pid": 3454321,
+          "owner": "wfy",
+          "mib": 15102,
+          "gpu": "GPU-5968c00e-9cb0-1cc2-7cf1-026fa27d00ab"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "uuid": "GPU-5d83d08b-5be6-3b5d-80c5-f48b2ad79f19",
+      "free": 23137,
+      "util": 78,
+      "processes": [
+        {
+          "pid": 3550738,
+          "owner": "qy",
+          "mib": 1230,
+          "gpu": "GPU-5d83d08b-5be6-3b5d-80c5-f48b2ad79f19"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "uuid": "GPU-9b3736f2-9399-3217-b7a4-5cdecba1dbcc",
+      "free": 9993,
+      "util": 97,
+      "processes": [
+        {
+          "pid": 3454322,
+          "owner": "wfy",
+          "mib": 14374,
+          "gpu": "GPU-9b3736f2-9399-3217-b7a4-5cdecba1dbcc"
+        }
+      ]
+    }
+  ],
+  "pending": [],
+  "blocked_inputs": []
+}

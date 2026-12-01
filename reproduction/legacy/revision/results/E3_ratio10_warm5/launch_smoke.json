@@ -1,0 +1,13 @@
+{
+  "pid": 1717231,
+  "cmd": [
+    "/home/zfj/env/dld/bin/python",
+    "-u",
+    "/home/zfj/projects/paper1/TNDC-main/revision4_20261013/scripts/train_dividemix_ratio10_warm5.py",
+    "--condition",
+    "tndc",
+    "--gpu",
+    "1",
+    "--smoke"
+  ]
+}

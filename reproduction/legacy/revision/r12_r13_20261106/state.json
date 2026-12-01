@@ -1,0 +1,866 @@
+{
+  "time": "2026-11-07T00:05:33.044783+08:00",
+  "night": true,
+  "zfj_used_mib": 38790,
+  "day_limit_mib": 48000,
+  "jobs": [
+    {
+      "id": "E6_DTD_0.2_components",
+      "status": "complete",
+      "pid": null
+    },
+    {
+      "id": "E6_DTD_0.4_components",
+      "status": "complete",
+      "pid": null
+    },
+    {
+      "id": "E6_DTD_0.6_components",
+      "status": "complete",
+      "pid": null
+    },
+    {
+      "id": "E6_DTD_0.8_components",
+      "status": "complete",
+      "pid": null
+    },
+    {
+      "id": "E6_EuroSAT_0.2_components",
+      "status": "complete",
+      "pid": null
+    },
+    {
+      "id": "E6_EuroSAT_0.4_components",
+      "status": "complete",
+      "pid": null
+    },
+    {
+      "id": "E6_EuroSAT_0.6_components",
+      "status": "complete",
+      "pid": null
+    },
+    {
+      "id": "E6_EuroSAT_0.8_components",
+      "status": "complete",
+      "pid": null
+    },
+    {
+      "id": "E6_Caltech101_0.2_components",
+      "status": "complete",
+      "pid": null
+    },
+    {
+      "id": "E6_Caltech101_0.4_components",
+      "status": "complete",
+      "pid": null
+    },
+    {
+      "id": "E6_Caltech101_0.6_components",
+      "status": "complete",
+      "pid": null
+    },
+    {
+      "id": "E6_Caltech101_0.8_components",
+      "status": "complete",
+      "pid": null
+    },
+    {
+      "id": "E6_Food101_0.2_components",
+      "status": "complete",
+      "pid": null
+    },
+    {
+      "id": "E6_Food101_0.4_components",
+      "status": "complete",
+      "pid": null
+    },
+    {
+      "id": "E6_Food101_0.6_components",
+      "status": "complete",
+      "pid": null
+    },
+    {
+      "id": "E6_Food101_0.8_components",
+      "status": "complete",
+      "pid": null
+    },
+    {
+      "id": "E6_StanfordCars_0.2_TNDC",
+      "status": "complete",
+      "pid": null
+    },
+    {
+      "id": "E6_StanfordCars_0.2_components",
+      "status": "complete",
+      "pid": null
+    },
+    {
+      "id": "E6_StanfordCars_0.4_TNDC",
+      "status": "complete",
+      "pid": null
+    },
+    {
+      "id": "E6_StanfordCars_0.4_components",
+      "status": "complete",
+      "pid": null
+    },
+    {
+      "id": "E6_StanfordCars_0.6_TNDC",
+      "status": "complete",
+      "pid": null
+    },
+    {
+      "id": "E6_StanfordCars_0.6_components",
+      "status": "complete",
+      "pid": null
+    },
+    {
+      "id": "E6_StanfordCars_0.8_TNDC",
+      "status": "complete",
+      "pid": null
+    },
+    {
+      "id": "E6_StanfordCars_0.8_components",
+      "status": "complete",
+      "pid": null
+    },
+    {
+      "id": "E6_OxfordPets_0.2_TNDC",
+      "status": "complete",
+      "pid": null
+    },
+    {
+      "id": "E6_OxfordPets_0.2_components",
+      "status": "complete",
+      "pid": null
+    },
+    {
+      "id": "E6_OxfordPets_0.4_TNDC",
+      "status": "complete",
+      "pid": null
+    },
+    {
+      "id": "E6_OxfordPets_0.4_components",
+      "status": "complete",
+      "pid": null
+    },
+    {
+      "id": "E6_OxfordPets_0.6_TNDC",
+      "status": "complete",
+      "pid": null
+    },
+    {
+      "id": "E6_OxfordPets_0.6_components",
+      "status": "complete",
+      "pid": null
+    },
+    {
+      "id": "E6_OxfordPets_0.8_TNDC",
+      "status": "complete",
+      "pid": null
+    },
+    {
+      "id": "E6_OxfordPets_0.8_components",
+      "status": "complete",
+      "pid": null
+    },
+    {
+      "id": "E6_Flowers102_0.2_TNDC",
+      "status": "complete",
+      "pid": null
+    },
+    {
+      "id": "E6_Flowers102_0.2_components",
+      "status": "complete",
+      "pid": null
+    },
+    {
+      "id": "E6_Flowers102_0.4_TNDC",
+      "status": "complete",
+      "pid": null
+    },
+    {
+      "id": "E6_Flowers102_0.4_components",
+      "status": "complete",
+      "pid": null
+    },
+    {
+      "id": "E6_Flowers102_0.6_TNDC",
+      "status": "complete",
+      "pid": null
+    },
+    {
+      "id": "E6_Flowers102_0.6_components",
+      "status": "complete",
+      "pid": null
+    },
+    {
+      "id": "E6_Flowers102_0.8_TNDC",
+      "status": "complete",
+      "pid": null
+    },
+    {
+      "id": "E6_Flowers102_0.8_components",
+      "status": "complete",
+      "pid": null
+    },
+    {
+      "id": "E6_FGVCAircraft_0.2_TNDC",
+      "status": "complete",
+      "pid": null
+    },
+    {
+      "id": "E6_FGVCAircraft_0.2_components",
+      "status": "complete",
+      "pid": null
+    },
+    {
+      "id": "E6_FGVCAircraft_0.4_TNDC",
+      "status": "complete",
+      "pid": null
+    },
+    {
+      "id": "E6_FGVCAircraft_0.4_components",
+      "status": "complete",
+      "pid": null
+    },
+    {
+      "id": "E6_FGVCAircraft_0.6_TNDC",
+      "status": "complete",
+      "pid": null
+    },
+    {
+      "id": "E6_FGVCAircraft_0.6_components",
+      "status": "complete",
+      "pid": null
+    },
+    {
+      "id": "E6_FGVCAircraft_0.8_TNDC",
+      "status": "complete",
+      "pid": null
+    },
+    {
+      "id": "E6_FGVCAircraft_0.8_components",
+      "status": "complete",
+      "pid": null
+    },
+    {
+      "id": "E6_UCF101_0.2_TNDC",
+      "status": "complete",
+      "pid": null
+    },
+    {
+      "id": "E6_UCF101_0.2_components",
+      "status": "complete",
+      "pid": null
+    },
+    {
+      "id": "E6_UCF101_0.4_TNDC",
+      "status": "complete",
+      "pid": null
+    },
+    {
+      "id": "E6_UCF101_0.4_components",
+      "status": "complete",
+      "pid": null
+    },
+    {
+      "id": "E6_UCF101_0.6_TNDC",
+      "status": "complete",
+      "pid": null
+    },
+    {
+      "id": "E6_UCF101_0.6_components",
+      "status": "complete",
+      "pid": null
+    },
+    {
+      "id": "E6_UCF101_0.8_TNDC",
+      "status": "complete",
+      "pid": null
+    },
+    {
+      "id": "E6_UCF101_0.8_components",
+      "status": "complete",
+      "pid": null
+    }
+  ],
+  "gpu_processes": [
+    {
+      "pid": 3896014,
+      "owner": "wfy",
+      "mib": 14462,
+      "gpu": "GPU-de0352ae-7135-088c-2e1e-acd34161496b"
+    },
+    {
+      "pid": 3702073,
+      "owner": "qy",
+      "mib": 4450,
+      "gpu": "GPU-1073184b-63a4-9299-d0bb-e32647894e03"
+    },
+    {
+      "pid": 1959997,
+      "owner": "zfj",
+      "mib": 10274,
+      "gpu": "GPU-1073184b-63a4-9299-d0bb-e32647894e03"
+    },
+    {
+      "pid": 4073210,
+      "owner": "qy",
+      "mib": 3808,
+      "gpu": "GPU-b720ec1c-5bc2-9e04-e617-87754ea83064"
+    },
+    {
+      "pid": 2774780,
+      "owner": "qy",
+      "mib": 4450,
+      "gpu": "GPU-c252e3d0-d401-4428-bc33-df89f25b6121"
+    },
+    {
+      "pid": 1953195,
+      "owner": "zfj",
+      "mib": 14258,
+      "gpu": "GPU-4511805d-675b-ea40-1d0a-5266fb1bacf3"
+    },
+    {
+      "pid": 3807317,
+      "owner": "wfy",
+      "mib": 14448,
+      "gpu": "GPU-5968c00e-9cb0-1cc2-7cf1-026fa27d00ab"
+    },
+    {
+      "pid": 3884869,
+      "owner": "wfy",
+      "mib": 14210,
+      "gpu": "GPU-5d83d08b-5be6-3b5d-80c5-f48b2ad79f19"
+    },
+    {
+      "pid": 1964701,
+      "owner": "zfj",
+      "mib": 14258,
+      "gpu": "GPU-9b3736f2-9399-3217-b7a4-5cdecba1dbcc"
+    }
+  ],
+  "history": [
+    {
+      "id": "E6_StanfordCars_0.2_TNDC",
+      "event": "start",
+      "pid": 3801990,
+      "gpu": 1,
+      "time": 1793954645.302326
+    },
+    {
+      "id": "E6_StanfordCars_0.2_TNDC",
+      "event": "complete",
+      "exit_code": 0,
+      "time": 1793955454.6531217
+    },
+    {
+      "id": "E6_StanfordCars_0.2_components",
+      "event": "start",
+      "pid": 3813331,
+      "gpu": 1,
+      "time": 1793955454.8337722
+    },
+    {
+      "id": "E6_StanfordCars_0.2_components",
+      "event": "complete",
+      "exit_code": 0,
+      "time": 1793955459.8657591
+    },
+    {
+      "id": "E6_StanfordCars_0.4_TNDC",
+      "event": "start",
+      "pid": 3813450,
+      "gpu": 1,
+      "time": 1793955460.0885596
+    },
+    {
+      "id": "E6_StanfordCars_0.4_TNDC",
+      "event": "complete",
+      "exit_code": 0,
+      "time": 1793956991.450811
+    },
+    {
+      "id": "E6_StanfordCars_0.4_components",
+      "event": "start",
+      "pid": 3835136,
+      "gpu": 3,
+      "time": 1793956991.6444874
+    },
+    {
+      "id": "E6_StanfordCars_0.4_components",
+      "event": "complete",
+      "exit_code": 0,
+      "time": 1793956996.6933594
+    },
+    {
+      "id": "E6_StanfordCars_0.6_TNDC",
+      "event": "start",
+      "pid": 3835206,
+      "gpu": 3,
+      "time": 1793956996.9225361
+    },
+    {
+      "id": "E6_StanfordCars_0.6_TNDC",
+      "event": "complete",
+      "exit_code": 0,
+      "time": 1793959295.2643528
+    },
+    {
+      "id": "E6_StanfordCars_0.6_components",
+      "event": "start",
+      "pid": 3864725,
+      "gpu": 3,
+      "time": 1793959295.460173
+    },
+    {
+      "id": "E6_StanfordCars_0.6_components",
+      "event": "complete",
+      "exit_code": 0,
+      "time": 1793959300.4877098
+    },
+    {
+      "id": "E6_StanfordCars_0.8_TNDC",
+      "event": "start",
+      "pid": 3864799,
+      "gpu": 3,
+      "time": 1793959300.7155137
+    },
+    {
+      "id": "E6_StanfordCars_0.8_TNDC",
+      "event": "complete",
+      "exit_code": 0,
+      "time": 1793962041.965142
+    },
+    {
+      "id": "E6_StanfordCars_0.8_components",
+      "event": "start",
+      "pid": 3902752,
+      "gpu": 3,
+      "time": 1793962042.180051
+    },
+    {
+      "id": "E6_StanfordCars_0.8_components",
+      "event": "complete",
+      "exit_code": 0,
+      "time": 1793962047.2422113
+    },
+    {
+      "id": "E6_OxfordPets_0.2_TNDC",
+      "event": "start",
+      "pid": 3902826,
+      "gpu": 3,
+      "time": 1793962047.4182367
+    },
+    {
+      "id": "E6_OxfordPets_0.2_TNDC",
+      "event": "complete",
+      "exit_code": 0,
+      "time": 1793963092.6061285
+    },
+    {
+      "id": "E6_OxfordPets_0.2_components",
+      "event": "start",
+      "pid": 3916559,
+      "gpu": 3,
+      "time": 1793963092.8483746
+    },
+    {
+      "id": "E6_OxfordPets_0.2_components",
+      "event": "complete",
+      "exit_code": 0,
+      "time": 1793963097.9142568
+    },
+    {
+      "id": "E6_OxfordPets_0.4_TNDC",
+      "event": "start",
+      "pid": 3916640,
+      "gpu": 3,
+      "time": 1793963098.115236
+    },
+    {
+      "id": "E6_OxfordPets_0.4_TNDC",
+      "event": "complete",
+      "exit_code": 0,
+      "time": 1793964476.6172743
+    },
+    {
+      "id": "E6_OxfordPets_0.4_components",
+      "event": "start",
+      "pid": 3933442,
+      "gpu": 3,
+      "time": 1793964476.8236363
+    },
+    {
+      "id": "E6_OxfordPets_0.4_components",
+      "event": "complete",
+      "exit_code": 0,
+      "time": 1793964481.8905318
+    },
+    {
+      "id": "E6_OxfordPets_0.6_TNDC",
+      "event": "start",
+      "pid": 3933523,
+      "gpu": 3,
+      "time": 1793964482.1294384
+    },
+    {
+      "id": "E6_OxfordPets_0.6_TNDC",
+      "event": "complete",
+      "exit_code": 0,
+      "time": 1793965967.7203238
+    },
+    {
+      "id": "E6_OxfordPets_0.6_components",
+      "event": "start",
+      "pid": 3954215,
+      "gpu": 2,
+      "time": 1793965967.90089
+    },
+    {
+      "id": "E6_OxfordPets_0.6_components",
+      "event": "complete",
+      "exit_code": 0,
+      "time": 1793965972.9359345
+    },
+    {
+      "id": "E6_OxfordPets_0.8_TNDC",
+      "event": "start",
+      "pid": 3954290,
+      "gpu": 2,
+      "time": 1793965973.163678
+    },
+    {
+      "id": "E6_OxfordPets_0.8_TNDC",
+      "event": "complete",
+      "exit_code": 0,
+      "time": 1793967477.8386564
+    },
+    {
+      "id": "E6_OxfordPets_0.8_components",
+      "event": "start",
+      "pid": 3974771,
+      "gpu": 2,
+      "time": 1793967478.0550165
+    },
+    {
+      "id": "E6_OxfordPets_0.8_components",
+      "event": "complete",
+      "exit_code": 0,
+      "time": 1793967483.1236396
+    },
+    {
+      "id": "E6_Flowers102_0.2_TNDC",
+      "event": "start",
+      "pid": 3974845,
+      "gpu": 2,
+      "time": 1793967483.3581712
+    },
+    {
+      "id": "E6_Flowers102_0.2_TNDC",
+      "event": "complete",
+      "exit_code": 0,
+      "time": 1793967525.2146885
+    },
+    {
+      "id": "E6_Flowers102_0.2_components",
+      "event": "start",
+      "pid": 3975494,
+      "gpu": 2,
+      "time": 1793967525.417934
+    },
+    {
+      "id": "E6_Flowers102_0.2_components",
+      "event": "complete",
+      "exit_code": 0,
+      "time": 1793967530.4850633
+    },
+    {
+      "id": "E6_Flowers102_0.4_TNDC",
+      "event": "start",
+      "pid": 3975571,
+      "gpu": 2,
+      "time": 1793967530.6840389
+    },
+    {
+      "id": "E6_Flowers102_0.4_TNDC",
+      "event": "complete",
+      "exit_code": 0,
+      "time": 1793967556.7830515
+    },
+    {
+      "id": "E6_Flowers102_0.4_components",
+      "event": "start",
+      "pid": 3975941,
+      "gpu": 2,
+      "time": 1793967556.9924111
+    },
+    {
+      "id": "E6_Flowers102_0.4_components",
+      "event": "complete",
+      "exit_code": 0,
+      "time": 1793967562.062328
+    },
+    {
+      "id": "E6_Flowers102_0.6_TNDC",
+      "event": "start",
+      "pid": 3976174,
+      "gpu": 2,
+      "time": 1793967562.29106
+    },
+    {
+      "id": "E6_Flowers102_0.6_TNDC",
+      "event": "complete",
+      "exit_code": 0,
+      "time": 1793967588.4490943
+    },
+    {
+      "id": "E6_Flowers102_0.6_components",
+      "event": "start",
+      "pid": 3976511,
+      "gpu": 2,
+      "time": 1793967588.6367824
+    },
+    {
+      "id": "E6_Flowers102_0.6_components",
+      "event": "complete",
+      "exit_code": 0,
+      "time": 1793967593.6891656
+    },
+    {
+      "id": "E6_Flowers102_0.8_TNDC",
+      "event": "start",
+      "pid": 3976743,
+      "gpu": 2,
+      "time": 1793967593.9014363
+    },
+    {
+      "id": "E6_Flowers102_0.8_TNDC",
+      "event": "complete",
+      "exit_code": 0,
+      "time": 1793967620.066077
+    },
+    {
+      "id": "E6_Flowers102_0.8_components",
+      "event": "start",
+      "pid": 3977135,
+      "gpu": 2,
+      "time": 1793967620.302432
+    },
+    {
+      "id": "E6_Flowers102_0.8_components",
+      "event": "complete",
+      "exit_code": 0,
+      "time": 1793967625.3745134
+    },
+    {
+      "id": "E6_FGVCAircraft_0.2_TNDC",
+      "event": "start",
+      "pid": 3977257,
+      "gpu": 2,
+      "time": 1793967625.5539286
+    },
+    {
+      "id": "E6_FGVCAircraft_0.2_TNDC",
+      "event": "complete",
+      "exit_code": 0,
+      "time": 1793967746.185608
+    },
+    {
+      "id": "E6_FGVCAircraft_0.2_components",
+      "event": "start",
+      "pid": 3979183,
+      "gpu": 2,
+      "time": 1793967746.402567
+    },
+    {
+      "id": "E6_FGVCAircraft_0.2_components",
+      "event": "complete",
+      "exit_code": 0,
+      "time": 1793967751.4734256
+    },
+    {
+      "id": "E6_FGVCAircraft_0.4_TNDC",
+      "event": "start",
+      "pid": 3979265,
+      "gpu": 2,
+      "time": 1793967751.7239594
+    },
+    {
+      "id": "E6_FGVCAircraft_0.4_TNDC",
+      "event": "complete",
+      "exit_code": 0,
+      "time": 1793968285.2226012
+    },
+    {
+      "id": "E6_FGVCAircraft_0.4_components",
+      "event": "start",
+      "pid": 3987032,
+      "gpu": 2,
+      "time": 1793968285.4333124
+    },
+    {
+      "id": "E6_FGVCAircraft_0.4_components",
+      "event": "complete",
+      "exit_code": 0,
+      "time": 1793968290.505919
+    },
+    {
+      "id": "E6_FGVCAircraft_0.6_TNDC",
+      "event": "start",
+      "pid": 3987191,
+      "gpu": 2,
+      "time": 1793968295.9895937
+    },
+    {
+      "id": "E6_FGVCAircraft_0.6_TNDC",
+      "event": "complete",
+      "exit_code": 0,
+      "time": 1793969140.8251548
+    },
+    {
+      "id": "E6_FGVCAircraft_0.6_components",
+      "event": "start",
+      "pid": 3998591,
+      "gpu": 2,
+      "time": 1793969141.0491612
+    },
+    {
+      "id": "E6_FGVCAircraft_0.6_components",
+      "event": "complete",
+      "exit_code": 0,
+      "time": 1793969146.1141238
+    },
+    {
+      "id": "E6_FGVCAircraft_0.8_TNDC",
+      "event": "start",
+      "pid": 3998670,
+      "gpu": 2,
+      "time": 1793969146.3793736
+    },
+    {
+      "id": "E6_FGVCAircraft_0.8_TNDC",
+      "event": "complete",
+      "exit_code": 0,
+      "time": 1793970187.786869
+    },
+    {
+      "id": "E6_FGVCAircraft_0.8_components",
+      "event": "start",
+      "pid": 4012781,
+      "gpu": 2,
+      "time": 1793970187.960713
+    },
+    {
+      "id": "E6_FGVCAircraft_0.8_components",
+      "event": "complete",
+      "exit_code": 0,
+      "time": 1793970192.9989963
+    },
+    {
+      "id": "E6_UCF101_0.2_TNDC",
+      "event": "start",
+      "pid": 4012860,
+      "gpu": 2,
+      "time": 1793970193.1717424
+    },
+    {
+      "id": "E6_UCF101_0.2_TNDC",
+      "event": "complete",
+      "exit_code": 0,
+      "time": 1793972169.340927
+    },
+    {
+      "id": "E6_UCF101_0.2_components",
+      "event": "start",
+      "pid": 4041713,
+      "gpu": 2,
+      "time": 1793972169.5993845
+    },
+    {
+      "id": "E6_UCF101_0.2_components",
+      "event": "complete",
+      "exit_code": 0,
+      "time": 1793972174.6763291
+    },
+    {
+      "id": "E6_UCF101_0.4_TNDC",
+      "event": "start",
+      "pid": 4041783,
+      "gpu": 2,
+      "time": 1793972174.8965213
+    },
+    {
+      "id": "E6_UCF101_0.4_TNDC",
+      "event": "complete",
+      "exit_code": 0,
+      "time": 1793974497.4663754
+    },
+    {
+      "id": "E6_UCF101_0.4_components",
+      "event": "start",
+      "pid": 4073061,
+      "gpu": 2,
+      "time": 1793974497.7022715
+    },
+    {
+      "id": "E6_UCF101_0.4_components",
+      "event": "complete",
+      "exit_code": 0,
+      "time": 1793974502.7781808
+    },
+    {
+      "id": "E6_UCF101_0.6_TNDC",
+      "event": "start",
+      "pid": 4073143,
+      "gpu": 2,
+      "time": 1793974502.9834983
+    },
+    {
+      "id": "E6_UCF101_0.6_TNDC",
+      "event": "complete",
+      "exit_code": 0,
+      "time": 1793977875.0273945
+    },
+    {
+      "id": "E6_UCF101_0.6_components",
+      "event": "start",
+      "pid": 4117863,
+      "gpu": 2,
+      "time": 1793977875.2639747
+    },
+    {
+      "id": "E6_UCF101_0.6_components",
+      "event": "complete",
+      "exit_code": 0,
+      "time": 1793977880.3411248
+    },
+    {
+      "id": "E6_UCF101_0.8_TNDC",
+      "event": "start",
+      "pid": 4117956,
+      "gpu": 2,
+      "time": 1793977880.574124
+    },
+    {
+      "id": "E6_UCF101_0.8_TNDC",
+      "event": "complete",
+      "exit_code": 0,
+      "time": 1793981127.5628414
+    },
+    {
+      "id": "E6_UCF101_0.8_components",
+      "event": "start",
+      "pid": 4163975,
+      "gpu": 2,
+      "time": 1793981127.793622
+    },
+    {
+      "id": "E6_UCF101_0.8_components",
+      "event": "complete",
+      "exit_code": 0,
+      "time": 1793981132.8442228
+    }
+  ]
+}

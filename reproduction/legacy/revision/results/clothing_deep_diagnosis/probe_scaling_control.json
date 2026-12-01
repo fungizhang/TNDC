@@ -1,0 +1,12 @@
+{
+  "cosine": {
+    "accuracy": 0.717051589073345,
+    "correct_to_wrong": 3130,
+    "wrong_to_correct": 5586
+  },
+  "euclidean": {
+    "accuracy": 0.7161992125664651,
+    "correct_to_wrong": 3172,
+    "wrong_to_correct": 5607
+  }
+}

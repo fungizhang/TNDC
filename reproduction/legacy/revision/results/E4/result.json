@@ -1,0 +1,151 @@
+{
+  "status": "complete",
+  "elapsed_hours": 1.2708851563268238,
+  "groups": [
+    {
+      "method": "Original",
+      "group": "all",
+      "n": 50000,
+      "before_accuracy": 0.39578,
+      "after_accuracy": 0.39578,
+      "changed": 0,
+      "correct_to_wrong": 0,
+      "wrong_to_correct": 0,
+      "wrong_to_wrong": 0
+    },
+    {
+      "method": "Original",
+      "group": "NDC",
+      "n": 17211,
+      "before_accuracy": 0.28475974667363896,
+      "after_accuracy": 0.28475974667363896,
+      "changed": 0,
+      "correct_to_wrong": 0,
+      "wrong_to_correct": 0,
+      "wrong_to_wrong": 0
+    },
+    {
+      "method": "Original",
+      "group": "non_NDC",
+      "n": 32789,
+      "before_accuracy": 0.45405471347098114,
+      "after_accuracy": 0.45405471347098114,
+      "changed": 0,
+      "correct_to_wrong": 0,
+      "wrong_to_correct": 0,
+      "wrong_to_wrong": 0
+    },
+    {
+      "method": "TNDC",
+      "group": "all",
+      "n": 50000,
+      "before_accuracy": 0.39578,
+      "after_accuracy": 0.84438,
+      "changed": 28818,
+      "correct_to_wrong": 1743,
+      "wrong_to_correct": 24173,
+      "wrong_to_wrong": 2902
+    },
+    {
+      "method": "TNDC",
+      "group": "NDC",
+      "n": 17211,
+      "before_accuracy": 0.28475974667363896,
+      "after_accuracy": 0.8247632328162222,
+      "changed": 11525,
+      "correct_to_wrong": 502,
+      "wrong_to_correct": 9796,
+      "wrong_to_wrong": 1227
+    },
+    {
+      "method": "TNDC",
+      "group": "non_NDC",
+      "n": 32789,
+      "before_accuracy": 0.45405471347098114,
+      "after_accuracy": 0.8546768733416694,
+      "changed": 17293,
+      "correct_to_wrong": 1241,
+      "wrong_to_correct": 14377,
+      "wrong_to_wrong": 1675
+    },
+    {
+      "method": "NoiseCluster_trained",
+      "group": "all",
+      "n": 50000,
+      "before_accuracy": 0.39578,
+      "after_accuracy": 0.40068,
+      "changed": 6400,
+      "correct_to_wrong": 2900,
+      "wrong_to_correct": 3145,
+      "wrong_to_wrong": 355,
+      "retained_n": 27622,
+      "retained_accuracy": 0.5819274491347477
+    },
+    {
+      "method": "NoiseCluster_trained",
+      "group": "NDC",
+      "n": 17211,
+      "before_accuracy": 0.28475974667363896,
+      "after_accuracy": 0.2448434140956365,
+      "changed": 3823,
+      "correct_to_wrong": 2148,
+      "wrong_to_correct": 1461,
+      "wrong_to_wrong": 214,
+      "retained_n": 9896,
+      "retained_accuracy": 0.2992118027485853
+    },
+    {
+      "method": "NoiseCluster_trained",
+      "group": "non_NDC",
+      "n": 32789,
+      "before_accuracy": 0.45405471347098114,
+      "after_accuracy": 0.4824788801122328,
+      "changed": 2577,
+      "correct_to_wrong": 752,
+      "wrong_to_correct": 1684,
+      "wrong_to_wrong": 141,
+      "retained_n": 17726,
+      "retained_accuracy": 0.7397608033397269
+    },
+    {
+      "method": "NoiseCluster_DINO_fixed",
+      "group": "all",
+      "n": 50000,
+      "before_accuracy": 0.39578,
+      "after_accuracy": 0.3879,
+      "changed": 1340,
+      "correct_to_wrong": 867,
+      "wrong_to_correct": 473,
+      "wrong_to_wrong": 0,
+      "retained_n": 25916,
+      "retained_accuracy": 0.5168235838864023
+    },
+    {
+      "method": "NoiseCluster_DINO_fixed",
+      "group": "NDC",
+      "n": 17211,
+      "before_accuracy": 0.28475974667363896,
+      "after_accuracy": 0.25599907036197783,
+      "changed": 989,
+      "correct_to_wrong": 742,
+      "wrong_to_correct": 247,
+      "wrong_to_wrong": 0,
+      "retained_n": 6727,
+      "retained_accuracy": 0.22000891928051136
+    },
+    {
+      "method": "NoiseCluster_DINO_fixed",
+      "group": "non_NDC",
+      "n": 32789,
+      "before_accuracy": 0.45405471347098114,
+      "after_accuracy": 0.45713501479154595,
+      "changed": 351,
+      "correct_to_wrong": 125,
+      "wrong_to_correct": 226,
+      "wrong_to_wrong": 0,
+      "retained_n": 19189,
+      "retained_accuracy": 0.6208765438532493
+    }
+  ],
+  "scope": "Correction-stage comparison; trained-feature and fixed-feature variants reported separately"
+}

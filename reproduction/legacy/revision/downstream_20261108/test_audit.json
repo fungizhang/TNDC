@@ -1,0 +1,23 @@
+[
+  {
+    "dataset": "Food101",
+    "status": "ready",
+    "train_n": 15150,
+    "test_n": 5050,
+    "split": "Fixed seed42 class-stratified 60/20/20 of reviewed official test pool. Existing 15150 training images preserved; 5050 held-out test images. NOT standard Food101 full benchmark."
+  },
+  {
+    "dataset": "UCF101",
+    "status": "ready",
+    "train_n": 7639,
+    "test_n": 3783,
+    "split": "Existing CoOp split_zhou_UCF101 train preserved; official corresponding test middle frames, no test leakage."
+  },
+  {
+    "dataset": "OxfordPets",
+    "status": "ready",
+    "train_n": 3680,
+    "test_n": 3669,
+    "split": "timm/oxford-iiit-pet official test, 3669 images; existing official train 3680 preserved; encoded train/test hashes disjoint."
+  }
+]

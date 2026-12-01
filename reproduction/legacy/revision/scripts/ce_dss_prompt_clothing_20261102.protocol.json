@@ -1,0 +1,45 @@
+{
+  "dataset": "clothing",
+  "seeds": [
+    44,
+    45
+  ],
+  "arms": [
+    "ce",
+    "dss_plain",
+    "dss_joint"
+  ],
+  "epochs": 50,
+  "warmup_epochs": 3,
+  "batch_size": 32,
+  "lr": 0.002,
+  "momentum": 0.9,
+  "weight_decay": 0.0005,
+  "cosine_T_max": 50,
+  "alpha": 0.5,
+  "prior_decay": 0.99,
+  "temperature": null,
+  "MDA": true,
+  "CCS": true,
+  "relabeling": false,
+  "runner_sha256": "4c2277de33845a509a5403004f7786315d2d9dead7c3900c5062ddc84207d33b",
+  "helper_sha256": {
+    "dss_prompt_rules.py": "69de9affcbb59f7313f73e3ae5deb48ec850d8d5ebe2bf9c2e3d307721916873",
+    "dss_prompt_official.py": "c725c0cdd5b7e8cae9f51884f4d91c74a9e02378bccd09a7b2e57e88b258b470",
+    "dss_prompt_official_selector.py": "a35336b14c4f3c5c2fdb947bc018a3bd6a315e9be7e6964d2d6ee49f50d7cb2d",
+    "dss_prompt_official_trainer.py": "7fd73536258bd057319ebe1e3a062a7a4260ee2e9d66f80439f2bd544d8340d7"
+  },
+  "reference_file_sha256": "e33e9b33857a5f9e36fd1cc0fe876062f96b215a7bc145a0155ef0d8050e7364",
+  "cpu_official_check_sha256": "1117a9270f5f04bcf5d0c0df3a777de3513586b17a87f5c4c1138531fcd8688b",
+  "source": "official single-network train.py + algorithm/dynamic_sample_selection.py + model/SampleSelector.py; CLIP script alpha=.5 and default prior_decay=.99",
+  "method_name": "DSS规则适配",
+  "full_author_method_reproduction": false,
+  "selection_denominator": "original batch count",
+  "mask_timing": "end epoch t -> used epoch t+1; first masks end e3",
+  "joint_formula": ".5 DSS selected CE + .5 R macro CE",
+  "observed_training_targets_only": true,
+  "test_used_for_selection": false,
+  "old_completed_results_reused": true,
+  "final_endpoint": "fixed epochs 46 through 50 mean",
+  "train_scope": "frozen CLIP prompt parameters only"
+}

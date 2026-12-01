@@ -73,10 +73,10 @@ def main():
     p.add_argument('--save_path', type=str,
                    default='./saved_features/webvision_mini_features_no_aug.pth')
     p.add_argument('--dino_repo',  type=str,
-                   default='/mnt/zfj/projects/dinov2-main',
+                   default='./third_party/dinov2',
                    help='Local DINOv2 repo (torch.hub source=local).')
     p.add_argument('--dino_weight', type=str,
-                   default='/mnt/zfj/dataset/models/dinov2_vitl14_reg4_pretrain.pth',
+                   default='./pretrained/dinov2_vitl14_reg4_pretrain.pth',
                    help='DINOv2 ViT-L/14 (with registers) checkpoint.')
     p.add_argument('--dino_arch', type=str, default='dinov2_vitl14_reg',
                    help='Hub model name. Use the same as your CIFAR features '
@@ -88,7 +88,7 @@ def main():
                    help='Input image size (DINOv2 expects 224 standard).')
     args = p.parse_args()
 
-    os.makedirs(os.path.dirname(args.save_path), exist_ok=True)
+    os.makedirs(os.path.dirname(args.save_path) or '.', exist_ok=True)
     device = torch.device(f'cuda:{args.gpu}' if torch.cuda.is_available() else 'cpu')
     print(f"[env] device={device}, save_path={args.save_path}")
 

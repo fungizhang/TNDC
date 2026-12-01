@@ -1,0 +1,8 @@
+{
+  "epoch": 120,
+  "accuracy": 89.9,
+  "mean_loss": -15.548846252136231,
+  "seconds": 11.062040090560913,
+  "elapsed_seconds": 1320.1400401592255,
+  "peak_reserved_mib": 528.0
+}

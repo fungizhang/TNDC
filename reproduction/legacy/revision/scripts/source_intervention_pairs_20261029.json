@@ -1,0 +1,1259 @@
+{
+  "created_at": "2026-10-29T19:56:53.030416+08:00",
+  "protocol_sha256": "9853809da3ea12123e7bacb06c0832a81ede040105abb75d91cb582e8eb6a8f7",
+  "source_csv_sha256": "216163fa3755f988a3713a57297d92be158e7e4e445e55db006e61c288030366",
+  "selection_seed": 42,
+  "selection_reference": "A only",
+  "source_truth_used": false,
+  "B_used": false,
+  "test_used": false,
+  "target_ids": [
+    174,
+    315,
+    1143,
+    1164,
+    1361,
+    1974,
+    2877,
+    2947,
+    3383,
+    3465,
+    4036,
+    5031,
+    5180,
+    6930,
+    6989,
+    7340,
+    7703,
+    7803,
+    9074,
+    9471,
+    9482,
+    9923,
+    9954,
+    10334,
+    10499,
+    10627,
+    10638,
+    10664,
+    10763,
+    11501,
+    11549,
+    11812,
+    12189,
+    12444,
+    12607,
+    12713,
+    13453,
+    13674,
+    13804,
+    13966,
+    14120,
+    14148,
+    14908,
+    15250,
+    15320,
+    15787,
+    16096,
+    16756,
+    16860,
+    18159,
+    18325,
+    19068,
+    19089,
+    19163,
+    19616,
+    20505,
+    21023,
+    21629,
+    21774,
+    22021,
+    22327,
+    22395,
+    22538,
+    22608,
+    22827,
+    23178,
+    23297
+  ],
+  "control_pool_ids": [
+    61,
+    296,
+    367,
+    473,
+    549,
+    1029,
+    1224,
+    1323,
+    2085,
+    2213,
+    2755,
+    2976,
+    3495,
+    3537,
+    4322,
+    4358,
+    4396,
+    4522,
+    4764,
+    4850,
+    4885,
+    4972,
+    5230,
+    5308,
+    6001,
+    6288,
+    6676,
+    7034,
+    7132,
+    7234,
+    7273,
+    7597,
+    7790,
+    7827,
+    8245,
+    8599,
+    8620,
+    8801,
+    9258,
+    9269,
+    9270,
+    9436,
+    10033,
+    10254,
+    10287,
+    10565,
+    10935,
+    11530,
+    11715,
+    11716,
+    11746,
+    11849,
+    11923,
+    12085,
+    12235,
+    12354,
+    12407,
+    12654,
+    12716,
+    12725,
+    12741,
+    13150,
+    13426,
+    13512,
+    14021,
+    14055,
+    14298,
+    14548,
+    14829,
+    14966,
+    15142,
+    15145,
+    15263,
+    15321,
+    15377,
+    15480,
+    15649,
+    16077,
+    16220,
+    16274,
+    16666,
+    17090,
+    17171,
+    17191,
+    17220,
+    17268,
+    17510,
+    17518,
+    17682,
+    17831,
+    17998,
+    18117,
+    18288,
+    18362,
+    18410,
+    18547,
+    18676,
+    18761,
+    18808,
+    19019,
+    19065,
+    19282,
+    20048,
+    20117,
+    20287,
+    20652,
+    20684,
+    21026,
+    21071,
+    21416,
+    21492,
+    22673,
+    22715,
+    23124,
+    23309,
+    23770,
+    24023,
+    24124,
+    24477
+  ],
+  "pairs": [
+    {
+      "target_id": 315,
+      "control_id": 14298,
+      "observed": 2,
+      "target_e3": {
+        "source_id": 315,
+        "epoch": 3,
+        "observed": 2,
+        "source_loss": 0.5857753753662109,
+        "gradient_norm": 6.936326503753662,
+        "q_observed": 0.375,
+        "influence": 2.824722954205104,
+        "source_group": "315"
+      },
+      "control_e3": {
+        "source_id": 14298,
+        "epoch": 3,
+        "observed": 2,
+        "source_loss": 0.4629008173942566,
+        "gradient_norm": 6.714158535003662,
+        "q_observed": 0.4375,
+        "influence": -0.8790454268455505,
+        "source_group": "14298"
+      },
+      "target_A_e10": 1.7531554847955704,
+      "control_A_e10": -0.31493609717914034,
+      "loss_difference": 0.12287455797195435,
+      "norm_ratio": 1.0330894731769806,
+      "q_difference": 0.0625,
+      "cost": 0.9510366687355424
+    },
+    {
+      "target_id": 1361,
+      "control_id": 296,
+      "observed": 10,
+      "target_e3": {
+        "source_id": 1361,
+        "epoch": 3,
+        "observed": 10,
+        "source_loss": 0.04054531455039978,
+        "gradient_norm": 1.0920898914337158,
+        "q_observed": 0.84375,
+        "influence": 0.07631955082927432,
+        "source_group": "1361"
+      },
+      "control_e3": {
+        "source_id": 296,
+        "epoch": 3,
+        "observed": 10,
+        "source_loss": 0.04904019832611084,
+        "gradient_norm": 1.1551322937011719,
+        "q_observed": 0.9375,
+        "influence": -0.017859379095690592,
+        "source_group": "296"
+      },
+      "target_A_e10": 0.10547401596392904,
+      "control_A_e10": -0.023990340530872345,
+      "loss_difference": 0.00849488377571106,
+      "norm_ratio": 1.0577263856775496,
+      "q_difference": 0.09375,
+      "cost": 1.092902874365763
+    },
+    {
+      "target_id": 5031,
+      "control_id": 21416,
+      "observed": 12,
+      "target_e3": {
+        "source_id": 5031,
+        "epoch": 3,
+        "observed": 12,
+        "source_loss": 1.0674599409103394,
+        "gradient_norm": 24.775672912597656,
+        "q_observed": 0.34375,
+        "influence": 0.8184648922511509,
+        "source_group": "5031"
+      },
+      "control_e3": {
+        "source_id": 21416,
+        "epoch": 3,
+        "observed": 12,
+        "source_loss": 1.137603521347046,
+        "gradient_norm": 16.799875259399414,
+        "q_observed": 0.28125,
+        "influence": -7.500878146716526,
+        "source_group": "21416"
+      },
+      "target_A_e10": 1.3498003530715192,
+      "control_A_e10": -4.764890023640224,
+      "loss_difference": 0.07014358043670654,
+      "norm_ratio": 1.4747533853702777,
+      "q_difference": 0.0625,
+      "cost": 1.7234233153415892
+    },
+    {
+      "target_id": 5180,
+      "control_id": 17510,
+      "observed": 5,
+      "target_e3": {
+        "source_id": 5180,
+        "epoch": 3,
+        "observed": 5,
+        "source_loss": 2.135497808456421,
+        "gradient_norm": 31.322668075561523,
+        "q_observed": 0.125,
+        "influence": 3.0612030710492815,
+        "source_group": "5180"
+      },
+      "control_e3": {
+        "source_id": 17510,
+        "epoch": 3,
+        "observed": 5,
+        "source_loss": 2.1249969005584717,
+        "gradient_norm": 25.094900131225586,
+        "q_observed": 0.0625,
+        "influence": -5.985618506159101,
+        "source_group": "17510"
+      },
+      "target_A_e10": 0.6947343413318906,
+      "control_A_e10": -0.4283605899129595,
+      "loss_difference": 0.010500907897949219,
+      "norm_ratio": 1.2481686682062834,
+      "q_difference": 0.0625,
+      "cost": 1.1927255836086623
+    },
+    {
+      "target_id": 7340,
+      "control_id": 12716,
+      "observed": 1,
+      "target_e3": {
+        "source_id": 7340,
+        "epoch": 3,
+        "observed": 1,
+        "source_loss": 1.622552514076233,
+        "gradient_norm": 14.484588623046875,
+        "q_observed": 0.25,
+        "influence": 6.425463029316494,
+        "source_group": "7340"
+      },
+      "control_e3": {
+        "source_id": 12716,
+        "epoch": 3,
+        "observed": 1,
+        "source_loss": 1.275525689125061,
+        "gradient_norm": 16.622074127197266,
+        "q_observed": 0.25,
+        "influence": -2.095911456005914,
+        "source_group": "12716"
+      },
+      "target_A_e10": 4.126678683928081,
+      "control_A_e10": -0.1664609376873289,
+      "loss_difference": 0.3470268249511719,
+      "norm_ratio": 1.1475696383084966,
+      "q_difference": 0.0,
+      "cost": 1.0335313147808356
+    },
+    {
+      "target_id": 9074,
+      "control_id": 17220,
+      "observed": 12,
+      "target_e3": {
+        "source_id": 9074,
+        "epoch": 3,
+        "observed": 12,
+        "source_loss": 0.17874658107757568,
+        "gradient_norm": 7.947972297668457,
+        "q_observed": 0.25,
+        "influence": 2.2863031370299205,
+        "source_group": "9074"
+      },
+      "control_e3": {
+        "source_id": 17220,
+        "epoch": 3,
+        "observed": 12,
+        "source_loss": 0.2441626638174057,
+        "gradient_norm": 6.435210704803467,
+        "q_observed": 0.21875,
+        "influence": -2.1668406980378285,
+        "source_group": "17220"
+      },
+      "target_A_e10": 1.9861369941915785,
+      "control_A_e10": -0.3216976150870323,
+      "loss_difference": 0.06541608273983002,
+      "norm_ratio": 1.2350756893998531,
+      "q_difference": 0.03125,
+      "cost": 0.9640483774134676
+    },
+    {
+      "target_id": 10627,
+      "control_id": 11923,
+      "observed": 0,
+      "target_e3": {
+        "source_id": 10627,
+        "epoch": 3,
+        "observed": 0,
+        "source_loss": 0.49467915296554565,
+        "gradient_norm": 8.756669998168945,
+        "q_observed": 0.375,
+        "influence": 1.4972158329827445,
+        "source_group": "10627"
+      },
+      "control_e3": {
+        "source_id": 11923,
+        "epoch": 3,
+        "observed": 0,
+        "source_loss": 0.44498544931411743,
+        "gradient_norm": 6.338926792144775,
+        "q_observed": 0.34375,
+        "influence": -0.20889473812920706,
+        "source_group": "11923"
+      },
+      "target_A_e10": 0.8875041412455695,
+      "control_A_e10": -0.29048148010458263,
+      "loss_difference": 0.04969370365142822,
+      "norm_ratio": 1.3814120726272225,
+      "q_difference": 0.03125,
+      "cost": 1.2087653891263295
+    },
+    {
+      "target_id": 10638,
+      "control_id": 8599,
+      "observed": 2,
+      "target_e3": {
+        "source_id": 10638,
+        "epoch": 3,
+        "observed": 2,
+        "source_loss": 0.5710439085960388,
+        "gradient_norm": 6.5721845626831055,
+        "q_observed": 0.25,
+        "influence": 0.17481122804539545,
+        "source_group": "10638"
+      },
+      "control_e3": {
+        "source_id": 8599,
+        "epoch": 3,
+        "observed": 2,
+        "source_loss": 0.9133234620094299,
+        "gradient_norm": 8.307768821716309,
+        "q_observed": 0.25,
+        "influence": -1.0683684945106506,
+        "source_group": "8599"
+      },
+      "target_A_e10": 0.17272246841873443,
+      "control_A_e10": -0.058695077896118164,
+      "loss_difference": 0.3422795534133911,
+      "norm_ratio": 1.2640802677526524,
+      "q_difference": 0.0,
+      "cost": 1.262524490261928
+    },
+    {
+      "target_id": 14148,
+      "control_id": 15145,
+      "observed": 0,
+      "target_e3": {
+        "source_id": 14148,
+        "epoch": 3,
+        "observed": 0,
+        "source_loss": 0.9555394649505615,
+        "gradient_norm": 7.787635803222656,
+        "q_observed": 0.28125,
+        "influence": 1.1583594658545084,
+        "source_group": "14148"
+      },
+      "control_e3": {
+        "source_id": 15145,
+        "epoch": 3,
+        "observed": 0,
+        "source_loss": 0.6029056310653687,
+        "gradient_norm": 7.738068103790283,
+        "q_observed": 0.25,
+        "influence": -0.35579889161246164,
+        "source_group": "15145"
+      },
+      "target_A_e10": 1.3240988552570343,
+      "control_A_e10": -0.5977514641625541,
+      "loss_difference": 0.35263383388519287,
+      "norm_ratio": 1.0064056943887705,
+      "q_difference": 0.03125,
+      "cost": 1.0335156692550647
+    },
+    {
+      "target_id": 15250,
+      "control_id": 11715,
+      "observed": 8,
+      "target_e3": {
+        "source_id": 15250,
+        "epoch": 3,
+        "observed": 8,
+        "source_loss": 1.2077568769454956,
+        "gradient_norm": 25.43516731262207,
+        "q_observed": 0.46875,
+        "influence": 3.332918507712228,
+        "source_group": "15250"
+      },
+      "control_e3": {
+        "source_id": 11715,
+        "epoch": 3,
+        "observed": 8,
+        "source_loss": 1.0619757175445557,
+        "gradient_norm": 23.44619369506836,
+        "q_observed": 0.53125,
+        "influence": -4.788969574230058,
+        "source_group": "11715"
+      },
+      "target_A_e10": 1.5808022362845284,
+      "control_A_e10": -4.382336693150656,
+      "loss_difference": 0.14578115940093994,
+      "norm_ratio": 1.0848314077509336,
+      "q_difference": 0.0625,
+      "cost": 1.1173800679235093
+    },
+    {
+      "target_id": 15787,
+      "control_id": 1029,
+      "observed": 10,
+      "target_e3": {
+        "source_id": 15787,
+        "epoch": 3,
+        "observed": 10,
+        "source_loss": 0.0077341157011687756,
+        "gradient_norm": 0.20152948796749115,
+        "q_observed": 0.96875,
+        "influence": 0.016115625788058554,
+        "source_group": "15787"
+      },
+      "control_e3": {
+        "source_id": 1029,
+        "epoch": 3,
+        "observed": 10,
+        "source_loss": 0.00943818036466837,
+        "gradient_norm": 0.24148297309875488,
+        "q_observed": 0.9375,
+        "influence": -0.081742303046797,
+        "source_group": "1029"
+      },
+      "target_A_e10": 0.0016349776914077146,
+      "control_A_e10": -0.0153915582756911,
+      "loss_difference": 0.0017040646634995937,
+      "norm_ratio": 1.1982513106851571,
+      "q_difference": 0.03125,
+      "cost": 0.7619717961457997
+    },
+    {
+      "target_id": 21774,
+      "control_id": 22715,
+      "observed": 6,
+      "target_e3": {
+        "source_id": 21774,
+        "epoch": 3,
+        "observed": 6,
+        "source_loss": 1.0619995594024658,
+        "gradient_norm": 19.643537521362305,
+        "q_observed": 0.46875,
+        "influence": 8.219944630350385,
+        "source_group": "21774"
+      },
+      "control_e3": {
+        "source_id": 22715,
+        "epoch": 3,
+        "observed": 6,
+        "source_loss": 1.1047744750976562,
+        "gradient_norm": 18.68328094482422,
+        "q_observed": 0.46875,
+        "influence": -1.9458765813282557,
+        "source_group": "22715"
+      },
+      "target_A_e10": 3.4751342428582057,
+      "control_A_e10": -0.713083320430347,
+      "loss_difference": 0.04277491569519043,
+      "norm_ratio": 1.0513965710505522,
+      "q_difference": 0.0,
+      "cost": 0.2091593530925669
+    },
+    {
+      "target_id": 22327,
+      "control_id": 5230,
+      "observed": 7,
+      "target_e3": {
+        "source_id": 22327,
+        "epoch": 3,
+        "observed": 7,
+        "source_loss": 1.3934619426727295,
+        "gradient_norm": 30.1905460357666,
+        "q_observed": 0.625,
+        "influence": 17.83418373976435,
+        "source_group": "22327"
+      },
+      "control_e3": {
+        "source_id": 5230,
+        "epoch": 3,
+        "observed": 7,
+        "source_loss": 1.2474758625030518,
+        "gradient_norm": 30.179553985595703,
+        "q_observed": 0.53125,
+        "influence": -18.431342371872493,
+        "source_group": "5230"
+      },
+      "target_A_e10": 7.9084011146000455,
+      "control_A_e10": -4.679517303194318,
+      "loss_difference": 0.14598608016967773,
+      "norm_ratio": 1.000364221756761,
+      "q_difference": 0.09375,
+      "cost": 1.2303702781720272
+    },
+    {
+      "target_id": 22608,
+      "control_id": 8245,
+      "observed": 12,
+      "target_e3": {
+        "source_id": 22608,
+        "epoch": 3,
+        "observed": 12,
+        "source_loss": 0.45372405648231506,
+        "gradient_norm": 11.151223182678223,
+        "q_observed": 0.40625,
+        "influence": 0.37474197149276733,
+        "source_group": "22608"
+      },
+      "control_e3": {
+        "source_id": 8245,
+        "epoch": 3,
+        "observed": 12,
+        "source_loss": 0.4723873734474182,
+        "gradient_norm": 8.854071617126465,
+        "q_observed": 0.3125,
+        "influence": -1.8958335050514765,
+        "source_group": "8245"
+      },
+      "target_A_e10": 0.2082432976790837,
+      "control_A_e10": -0.7784912213683128,
+      "loss_difference": 0.01866331696510315,
+      "norm_ratio": 1.259445785496965,
+      "q_difference": 0.09375,
+      "cost": 1.543733222454847
+    }
+  ],
+  "unmatched": [
+    {
+      "target_id": 174,
+      "counts": {
+        "same_observed_class": 0,
+        "also_loss": 0,
+        "also_norm": 0,
+        "also_q": 0
+      },
+      "reason": "no eligible edge"
+    },
+    {
+      "target_id": 1143,
+      "counts": {
+        "same_observed_class": 0,
+        "also_loss": 0,
+        "also_norm": 0,
+        "also_q": 0
+      },
+      "reason": "no eligible edge"
+    },
+    {
+      "target_id": 1164,
+      "counts": {
+        "same_observed_class": 2,
+        "also_loss": 1,
+        "also_norm": 0,
+        "also_q": 0
+      },
+      "reason": "no eligible edge"
+    },
+    {
+      "target_id": 1974,
+      "counts": {
+        "same_observed_class": 0,
+        "also_loss": 0,
+        "also_norm": 0,
+        "also_q": 0
+      },
+      "reason": "no eligible edge"
+    },
+    {
+      "target_id": 2877,
+      "counts": {
+        "same_observed_class": 2,
+        "also_loss": 1,
+        "also_norm": 1,
+        "also_q": 0
+      },
+      "reason": "no eligible edge"
+    },
+    {
+      "target_id": 2947,
+      "counts": {
+        "same_observed_class": 2,
+        "also_loss": 1,
+        "also_norm": 0,
+        "also_q": 0
+      },
+      "reason": "no eligible edge"
+    },
+    {
+      "target_id": 3383,
+      "counts": {
+        "same_observed_class": 2,
+        "also_loss": 1,
+        "also_norm": 0,
+        "also_q": 0
+      },
+      "reason": "no eligible edge"
+    },
+    {
+      "target_id": 3465,
+      "counts": {
+        "same_observed_class": 4,
+        "also_loss": 0,
+        "also_norm": 0,
+        "also_q": 0
+      },
+      "reason": "no eligible edge"
+    },
+    {
+      "target_id": 4036,
+      "counts": {
+        "same_observed_class": 2,
+        "also_loss": 1,
+        "also_norm": 0,
+        "also_q": 0
+      },
+      "reason": "no eligible edge"
+    },
+    {
+      "target_id": 6930,
+      "counts": {
+        "same_observed_class": 4,
+        "also_loss": 3,
+        "also_norm": 3,
+        "also_q": 1
+      },
+      "reason": "no remaining unique control under maximum-cardinality matching"
+    },
+    {
+      "target_id": 6989,
+      "counts": {
+        "same_observed_class": 2,
+        "also_loss": 1,
+        "also_norm": 1,
+        "also_q": 0
+      },
+      "reason": "no eligible edge"
+    },
+    {
+      "target_id": 7703,
+      "counts": {
+        "same_observed_class": 2,
+        "also_loss": 1,
+        "also_norm": 1,
+        "also_q": 1
+      },
+      "reason": "no remaining unique control under maximum-cardinality matching"
+    },
+    {
+      "target_id": 7803,
+      "counts": {
+        "same_observed_class": 0,
+        "also_loss": 0,
+        "also_norm": 0,
+        "also_q": 0
+      },
+      "reason": "no eligible edge"
+    },
+    {
+      "target_id": 9471,
+      "counts": {
+        "same_observed_class": 15,
+        "also_loss": 0,
+        "also_norm": 0,
+        "also_q": 0
+      },
+      "reason": "no eligible edge"
+    },
+    {
+      "target_id": 9482,
+      "counts": {
+        "same_observed_class": 4,
+        "also_loss": 4,
+        "also_norm": 2,
+        "also_q": 0
+      },
+      "reason": "no eligible edge"
+    },
+    {
+      "target_id": 9923,
+      "counts": {
+        "same_observed_class": 2,
+        "also_loss": 1,
+        "also_norm": 1,
+        "also_q": 1
+      },
+      "reason": "no remaining unique control under maximum-cardinality matching"
+    },
+    {
+      "target_id": 9954,
+      "counts": {
+        "same_observed_class": 0,
+        "also_loss": 0,
+        "also_norm": 0,
+        "also_q": 0
+      },
+      "reason": "no eligible edge"
+    },
+    {
+      "target_id": 10334,
+      "counts": {
+        "same_observed_class": 0,
+        "also_loss": 0,
+        "also_norm": 0,
+        "also_q": 0
+      },
+      "reason": "no eligible edge"
+    },
+    {
+      "target_id": 10499,
+      "counts": {
+        "same_observed_class": 0,
+        "also_loss": 0,
+        "also_norm": 0,
+        "also_q": 0
+      },
+      "reason": "no eligible edge"
+    },
+    {
+      "target_id": 10664,
+      "counts": {
+        "same_observed_class": 2,
+        "also_loss": 1,
+        "also_norm": 1,
+        "also_q": 0
+      },
+      "reason": "no eligible edge"
+    },
+    {
+      "target_id": 10763,
+      "counts": {
+        "same_observed_class": 10,
+        "also_loss": 3,
+        "also_norm": 2,
+        "also_q": 0
+      },
+      "reason": "no eligible edge"
+    },
+    {
+      "target_id": 11501,
+      "counts": {
+        "same_observed_class": 11,
+        "also_loss": 1,
+        "also_norm": 0,
+        "also_q": 0
+      },
+      "reason": "no eligible edge"
+    },
+    {
+      "target_id": 11549,
+      "counts": {
+        "same_observed_class": 2,
+        "also_loss": 1,
+        "also_norm": 0,
+        "also_q": 0
+      },
+      "reason": "no eligible edge"
+    },
+    {
+      "target_id": 11812,
+      "counts": {
+        "same_observed_class": 0,
+        "also_loss": 0,
+        "also_norm": 0,
+        "also_q": 0
+      },
+      "reason": "no eligible edge"
+    },
+    {
+      "target_id": 12189,
+      "counts": {
+        "same_observed_class": 0,
+        "also_loss": 0,
+        "also_norm": 0,
+        "also_q": 0
+      },
+      "reason": "no eligible edge"
+    },
+    {
+      "target_id": 12444,
+      "counts": {
+        "same_observed_class": 0,
+        "also_loss": 0,
+        "also_norm": 0,
+        "also_q": 0
+      },
+      "reason": "no eligible edge"
+    },
+    {
+      "target_id": 12607,
+      "counts": {
+        "same_observed_class": 10,
+        "also_loss": 3,
+        "also_norm": 0,
+        "also_q": 0
+      },
+      "reason": "no eligible edge"
+    },
+    {
+      "target_id": 12713,
+      "counts": {
+        "same_observed_class": 0,
+        "also_loss": 0,
+        "also_norm": 0,
+        "also_q": 0
+      },
+      "reason": "no eligible edge"
+    },
+    {
+      "target_id": 13453,
+      "counts": {
+        "same_observed_class": 2,
+        "also_loss": 0,
+        "also_norm": 0,
+        "also_q": 0
+      },
+      "reason": "no eligible edge"
+    },
+    {
+      "target_id": 13674,
+      "counts": {
+        "same_observed_class": 2,
+        "also_loss": 0,
+        "also_norm": 0,
+        "also_q": 0
+      },
+      "reason": "no eligible edge"
+    },
+    {
+      "target_id": 13804,
+      "counts": {
+        "same_observed_class": 2,
+        "also_loss": 1,
+        "also_norm": 1,
+        "also_q": 1
+      },
+      "reason": "no remaining unique control under maximum-cardinality matching"
+    },
+    {
+      "target_id": 13966,
+      "counts": {
+        "same_observed_class": 9,
+        "also_loss": 0,
+        "also_norm": 0,
+        "also_q": 0
+      },
+      "reason": "no eligible edge"
+    },
+    {
+      "target_id": 14120,
+      "counts": {
+        "same_observed_class": 4,
+        "also_loss": 0,
+        "also_norm": 0,
+        "also_q": 0
+      },
+      "reason": "no eligible edge"
+    },
+    {
+      "target_id": 14908,
+      "counts": {
+        "same_observed_class": 2,
+        "also_loss": 1,
+        "also_norm": 0,
+        "also_q": 0
+      },
+      "reason": "no eligible edge"
+    },
+    {
+      "target_id": 15320,
+      "counts": {
+        "same_observed_class": 2,
+        "also_loss": 0,
+        "also_norm": 0,
+        "also_q": 0
+      },
+      "reason": "no eligible edge"
+    },
+    {
+      "target_id": 16096,
+      "counts": {
+        "same_observed_class": 10,
+        "also_loss": 3,
+        "also_norm": 3,
+        "also_q": 0
+      },
+      "reason": "no eligible edge"
+    },
+    {
+      "target_id": 16756,
+      "counts": {
+        "same_observed_class": 0,
+        "also_loss": 0,
+        "also_norm": 0,
+        "also_q": 0
+      },
+      "reason": "no eligible edge"
+    },
+    {
+      "target_id": 16860,
+      "counts": {
+        "same_observed_class": 4,
+        "also_loss": 2,
+        "also_norm": 2,
+        "also_q": 0
+      },
+      "reason": "no eligible edge"
+    },
+    {
+      "target_id": 18159,
+      "counts": {
+        "same_observed_class": 10,
+        "also_loss": 5,
+        "also_norm": 2,
+        "also_q": 0
+      },
+      "reason": "no eligible edge"
+    },
+    {
+      "target_id": 18325,
+      "counts": {
+        "same_observed_class": 2,
+        "also_loss": 0,
+        "also_norm": 0,
+        "also_q": 0
+      },
+      "reason": "no eligible edge"
+    },
+    {
+      "target_id": 19068,
+      "counts": {
+        "same_observed_class": 9,
+        "also_loss": 4,
+        "also_norm": 4,
+        "also_q": 0
+      },
+      "reason": "no eligible edge"
+    },
+    {
+      "target_id": 19089,
+      "counts": {
+        "same_observed_class": 4,
+        "also_loss": 0,
+        "also_norm": 0,
+        "also_q": 0
+      },
+      "reason": "no eligible edge"
+    },
+    {
+      "target_id": 19163,
+      "counts": {
+        "same_observed_class": 0,
+        "also_loss": 0,
+        "also_norm": 0,
+        "also_q": 0
+      },
+      "reason": "no eligible edge"
+    },
+    {
+      "target_id": 19616,
+      "counts": {
+        "same_observed_class": 4,
+        "also_loss": 2,
+        "also_norm": 1,
+        "also_q": 1
+      },
+      "reason": "no remaining unique control under maximum-cardinality matching"
+    },
+    {
+      "target_id": 20505,
+      "counts": {
+        "same_observed_class": 2,
+        "also_loss": 1,
+        "also_norm": 0,
+        "also_q": 0
+      },
+      "reason": "no eligible edge"
+    },
+    {
+      "target_id": 21023,
+      "counts": {
+        "same_observed_class": 4,
+        "also_loss": 0,
+        "also_norm": 0,
+        "also_q": 0
+      },
+      "reason": "no eligible edge"
+    },
+    {
+      "target_id": 21629,
+      "counts": {
+        "same_observed_class": 4,
+        "also_loss": 0,
+        "also_norm": 0,
+        "also_q": 0
+      },
+      "reason": "no eligible edge"
+    },
+    {
+      "target_id": 22021,
+      "counts": {
+        "same_observed_class": 4,
+        "also_loss": 0,
+        "also_norm": 0,
+        "also_q": 0
+      },
+      "reason": "no eligible edge"
+    },
+    {
+      "target_id": 22395,
+      "counts": {
+        "same_observed_class": 2,
+        "also_loss": 1,
+        "also_norm": 0,
+        "also_q": 0
+      },
+      "reason": "no eligible edge"
+    },
+    {
+      "target_id": 22538,
+      "counts": {
+        "same_observed_class": 0,
+        "also_loss": 0,
+        "also_norm": 0,
+        "also_q": 0
+      },
+      "reason": "no eligible edge"
+    },
+    {
+      "target_id": 22827,
+      "counts": {
+        "same_observed_class": 4,
+        "also_loss": 0,
+        "also_norm": 0,
+        "also_q": 0
+      },
+      "reason": "no eligible edge"
+    },
+    {
+      "target_id": 23178,
+      "counts": {
+        "same_observed_class": 2,
+        "also_loss": 1,
+        "also_norm": 0,
+        "also_q": 0
+      },
+      "reason": "no eligible edge"
+    },
+    {
+      "target_id": 23297,
+      "counts": {
+        "same_observed_class": 0,
+        "also_loss": 0,
+        "also_norm": 0,
+        "also_q": 0
+      },
+      "reason": "no eligible edge"
+    }
+  ],
+  "class_composition": [
+    {
+      "observed": 0,
+      "target_count": 7,
+      "control_pool_count": 4,
+      "matched_count": 2
+    },
+    {
+      "observed": 1,
+      "target_count": 10,
+      "control_pool_count": 2,
+      "matched_count": 1
+    },
+    {
+      "observed": 2,
+      "target_count": 8,
+      "control_pool_count": 4,
+      "matched_count": 2
+    },
+    {
+      "observed": 3,
+      "target_count": 1,
+      "control_pool_count": 15,
+      "matched_count": 0
+    },
+    {
+      "observed": 4,
+      "target_count": 0,
+      "control_pool_count": 16,
+      "matched_count": 0
+    },
+    {
+      "observed": 5,
+      "target_count": 2,
+      "control_pool_count": 11,
+      "matched_count": 1
+    },
+    {
+      "observed": 6,
+      "target_count": 11,
+      "control_pool_count": 2,
+      "matched_count": 1
+    },
+    {
+      "observed": 7,
+      "target_count": 5,
+      "control_pool_count": 10,
+      "matched_count": 1
+    },
+    {
+      "observed": 8,
+      "target_count": 1,
+      "control_pool_count": 7,
+      "matched_count": 1
+    },
+    {
+      "observed": 9,
+      "target_count": 0,
+      "control_pool_count": 13,
+      "matched_count": 0
+    },
+    {
+      "observed": 10,
+      "target_count": 2,
+      "control_pool_count": 11,
+      "matched_count": 2
+    },
+    {
+      "observed": 11,
+      "target_count": 15,
+      "control_pool_count": 0,
+      "matched_count": 0
+    },
+    {
+      "observed": 12,
+      "target_count": 5,
+      "control_pool_count": 9,
+      "matched_count": 3
+    },
+    {
+      "observed": 13,
+      "target_count": 0,
+      "control_pool_count": 15,
+      "matched_count": 0
+    }
+  ],
+  "coverage": 0.208955223880597,
+  "minimum_resource_gate_passed": true,
+  "matched_classes": 9,
+  "confirm_in_seed43_without_reselection": true,
+  "causal_result": false
+}

@@ -58,18 +58,19 @@ def build_balanced_subset(root: str, num_samples: int, num_class: int = 14):
     this exactly (no shuffle).
     """
     # noisy labels for ALL ~1M training images
+    from artifact_paths import clothing_image_path
     train_labels = {}
     with open(os.path.join(root, 'noisy_label_kv.txt'), 'r') as f:
         for l in f.read().splitlines():
             entry = l.split()
-            img_path = os.path.join(root, entry[0][7:])  # strip "images/" prefix
+            img_path = clothing_image_path(root, entry[0])
             train_labels[img_path] = int(entry[1])
 
     # the noisy train key list (~1M entries)
     train_imgs = []
     with open(os.path.join(root, 'noisy_train_key_list.txt'), 'r') as f:
         for l in f.read().splitlines():
-            train_imgs.append(os.path.join(root, l[7:]))
+            train_imgs.append(clothing_image_path(root, l))
 
     # apply per-class quota
     per_class_quota = num_samples / num_class
@@ -124,14 +125,14 @@ def main():
     p.add_argument('--device', type=str,
                    default='cuda' if torch.cuda.is_available() else 'cpu')
     p.add_argument('--dinov2_repo', type=str,
-                   default='/mnt/zfj/projects/dinov2-main',
+                   default='./third_party/dinov2',
                    help='Local DINOv2 repo (torch.hub source=local).')
     p.add_argument('--dinov2_model', type=str,
                    default='dinov2_vitl14_reg',
                    help='DINOv2 model name (default: dinov2_vitl14_reg, '
                         'matches the rest of the project).')
     p.add_argument('--dinov2_weights', type=str,
-                   default='/mnt/zfj/dataset/models/dinov2_vitl14_reg4_pretrain.pth',
+                   default='./pretrained/dinov2_vitl14_reg4_pretrain.pth',
                    help='Path to the .pth weights file for the model above.')
     args = p.parse_args()
 

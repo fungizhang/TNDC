@@ -1,0 +1,28 @@
+{
+  "linear": {
+    "accuracy": 0.7805739335146324,
+    "macro_accuracy": 0.7525498631130706,
+    "wrong_to_correct": 6132,
+    "correct_to_wrong": 2111,
+    "selected_steps": [
+      55,
+      55,
+      55,
+      55,
+      60
+    ]
+  },
+  "mlp": {
+    "accuracy": 0.7948613873442384,
+    "macro_accuracy": 0.7667982942135431,
+    "wrong_to_correct": 6192,
+    "correct_to_wrong": 1819,
+    "selected_steps": [
+      50,
+      45,
+      50,
+      55,
+      50
+    ]
+  }
+}

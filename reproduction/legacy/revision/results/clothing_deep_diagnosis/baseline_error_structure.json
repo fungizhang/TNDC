@@ -1,0 +1,804 @@
+{
+  "original_correct": 15210,
+  "damaged": 3159,
+  "top_confusions": [
+    {
+      "truth": 11,
+      "pred": 3,
+      "n": 312
+    },
+    {
+      "truth": 11,
+      "pred": 12,
+      "n": 204
+    },
+    {
+      "truth": 0,
+      "pred": 3,
+      "n": 162
+    },
+    {
+      "truth": 1,
+      "pred": 3,
+      "n": 159
+    },
+    {
+      "truth": 12,
+      "pred": 3,
+      "n": 128
+    },
+    {
+      "truth": 2,
+      "pred": 4,
+      "n": 102
+    },
+    {
+      "truth": 0,
+      "pred": 12,
+      "n": 99
+    },
+    {
+      "truth": 6,
+      "pred": 9,
+      "n": 95
+    },
+    {
+      "truth": 8,
+      "pred": 6,
+      "n": 88
+    },
+    {
+      "truth": 12,
+      "pred": 13,
+      "n": 87
+    },
+    {
+      "truth": 7,
+      "pred": 8,
+      "n": 83
+    },
+    {
+      "truth": 0,
+      "pred": 4,
+      "n": 79
+    },
+    {
+      "truth": 12,
+      "pred": 0,
+      "n": 77
+    },
+    {
+      "truth": 0,
+      "pred": 13,
+      "n": 66
+    },
+    {
+      "truth": 6,
+      "pred": 8,
+      "n": 66
+    },
+    {
+      "truth": 11,
+      "pred": 0,
+      "n": 57
+    },
+    {
+      "truth": 7,
+      "pred": 5,
+      "n": 45
+    },
+    {
+      "truth": 12,
+      "pred": 11,
+      "n": 45
+    },
+    {
+      "truth": 3,
+      "pred": 1,
+      "n": 44
+    },
+    {
+      "truth": 11,
+      "pred": 4,
+      "n": 43
+    },
+    {
+      "truth": 0,
+      "pred": 11,
+      "n": 37
+    },
+    {
+      "truth": 11,
+      "pred": 1,
+      "n": 35
+    },
+    {
+      "truth": 9,
+      "pred": 6,
+      "n": 34
+    },
+    {
+      "truth": 0,
+      "pred": 2,
+      "n": 33
+    },
+    {
+      "truth": 11,
+      "pred": 13,
+      "n": 32
+    },
+    {
+      "truth": 4,
+      "pred": 2,
+      "n": 32
+    },
+    {
+      "truth": 3,
+      "pred": 11,
+      "n": 32
+    },
+    {
+      "truth": 13,
+      "pred": 12,
+      "n": 31
+    },
+    {
+      "truth": 13,
+      "pred": 4,
+      "n": 30
+    },
+    {
+      "truth": 13,
+      "pred": 0,
+      "n": 27
+    },
+    {
+      "truth": 5,
+      "pred": 0,
+      "n": 26
+    },
+    {
+      "truth": 13,
+      "pred": 5,
+      "n": 23
+    },
+    {
+      "truth": 3,
+      "pred": 12,
+      "n": 23
+    },
+    {
+      "truth": 7,
+      "pred": 6,
+      "n": 23
+    },
+    {
+      "truth": 10,
+      "pred": 11,
+      "n": 22
+    },
+    {
+      "truth": 1,
+      "pred": 11,
+      "n": 21
+    },
+    {
+      "truth": 5,
+      "pred": 8,
+      "n": 21
+    },
+    {
+      "truth": 2,
+      "pred": 0,
+      "n": 20
+    },
+    {
+      "truth": 3,
+      "pred": 0,
+      "n": 19
+    },
+    {
+      "truth": 13,
+      "pred": 3,
+      "n": 18
+    },
+    {
+      "truth": 11,
+      "pred": 2,
+      "n": 17
+    },
+    {
+      "truth": 12,
+      "pred": 4,
+      "n": 16
+    },
+    {
+      "truth": 10,
+      "pred": 3,
+      "n": 16
+    },
+    {
+      "truth": 11,
+      "pred": 6,
+      "n": 15
+    },
+    {
+      "truth": 6,
+      "pred": 11,
+      "n": 15
+    },
+    {
+      "truth": 10,
+      "pred": 2,
+      "n": 14
+    },
+    {
+      "truth": 0,
+      "pred": 1,
+      "n": 13
+    },
+    {
+      "truth": 2,
+      "pred": 3,
+      "n": 13
+    },
+    {
+      "truth": 11,
+      "pred": 9,
+      "n": 12
+    },
+    {
+      "truth": 5,
+      "pred": 4,
+      "n": 12
+    },
+    {
+      "truth": 7,
+      "pred": 9,
+      "n": 12
+    },
+    {
+      "truth": 10,
+      "pred": 9,
+      "n": 12
+    },
+    {
+      "truth": 1,
+      "pred": 0,
+      "n": 12
+    },
+    {
+      "truth": 1,
+      "pred": 7,
+      "n": 12
+    },
+    {
+      "truth": 10,
+      "pred": 6,
+      "n": 12
+    },
+    {
+      "truth": 7,
+      "pred": 1,
+      "n": 11
+    },
+    {
+      "truth": 6,
+      "pred": 5,
+      "n": 10
+    },
+    {
+      "truth": 5,
+      "pred": 9,
+      "n": 10
+    },
+    {
+      "truth": 5,
+      "pred": 2,
+      "n": 10
+    },
+    {
+      "truth": 13,
+      "pred": 11,
+      "n": 10
+    },
+    {
+      "truth": 0,
+      "pred": 5,
+      "n": 10
+    },
+    {
+      "truth": 13,
+      "pred": 2,
+      "n": 10
+    },
+    {
+      "truth": 8,
+      "pred": 5,
+      "n": 9
+    },
+    {
+      "truth": 3,
+      "pred": 13,
+      "n": 9
+    },
+    {
+      "truth": 2,
+      "pred": 13,
+      "n": 8
+    },
+    {
+      "truth": 8,
+      "pred": 7,
+      "n": 8
+    },
+    {
+      "truth": 2,
+      "pred": 5,
+      "n": 8
+    },
+    {
+      "truth": 5,
+      "pred": 6,
+      "n": 8
+    },
+    {
+      "truth": 5,
+      "pred": 11,
+      "n": 8
+    },
+    {
+      "truth": 2,
+      "pred": 11,
+      "n": 8
+    },
+    {
+      "truth": 5,
+      "pred": 7,
+      "n": 7
+    },
+    {
+      "truth": 1,
+      "pred": 13,
+      "n": 7
+    },
+    {
+      "truth": 4,
+      "pred": 0,
+      "n": 7
+    },
+    {
+      "truth": 6,
+      "pred": 2,
+      "n": 6
+    },
+    {
+      "truth": 12,
+      "pred": 2,
+      "n": 6
+    },
+    {
+      "truth": 7,
+      "pred": 0,
+      "n": 6
+    },
+    {
+      "truth": 1,
+      "pred": 8,
+      "n": 6
+    },
+    {
+      "truth": 2,
+      "pred": 10,
+      "n": 6
+    },
+    {
+      "truth": 9,
+      "pred": 11,
+      "n": 6
+    },
+    {
+      "truth": 4,
+      "pred": 13,
+      "n": 6
+    },
+    {
+      "truth": 11,
+      "pred": 5,
+      "n": 6
+    },
+    {
+      "truth": 11,
+      "pred": 7,
+      "n": 5
+    },
+    {
+      "truth": 10,
+      "pred": 1,
+      "n": 5
+    },
+    {
+      "truth": 12,
+      "pred": 1,
+      "n": 5
+    },
+    {
+      "truth": 9,
+      "pred": 1,
+      "n": 5
+    },
+    {
+      "truth": 1,
+      "pred": 10,
+      "n": 5
+    },
+    {
+      "truth": 9,
+      "pred": 2,
+      "n": 5
+    },
+    {
+      "truth": 6,
+      "pred": 3,
+      "n": 5
+    },
+    {
+      "truth": 13,
+      "pred": 1,
+      "n": 5
+    },
+    {
+      "truth": 10,
+      "pred": 8,
+      "n": 4
+    },
+    {
+      "truth": 5,
+      "pred": 3,
+      "n": 4
+    },
+    {
+      "truth": 3,
+      "pred": 4,
+      "n": 4
+    },
+    {
+      "truth": 8,
+      "pred": 9,
+      "n": 4
+    },
+    {
+      "truth": 11,
+      "pred": 10,
+      "n": 4
+    },
+    {
+      "truth": 1,
+      "pred": 4,
+      "n": 4
+    },
+    {
+      "truth": 9,
+      "pred": 13,
+      "n": 4
+    },
+    {
+      "truth": 2,
+      "pred": 9,
+      "n": 4
+    },
+    {
+      "truth": 2,
+      "pred": 12,
+      "n": 4
+    },
+    {
+      "truth": 7,
+      "pred": 11,
+      "n": 4
+    },
+    {
+      "truth": 10,
+      "pred": 12,
+      "n": 4
+    },
+    {
+      "truth": 10,
+      "pred": 13,
+      "n": 3
+    },
+    {
+      "truth": 9,
+      "pred": 8,
+      "n": 3
+    },
+    {
+      "truth": 9,
+      "pred": 3,
+      "n": 3
+    },
+    {
+      "truth": 6,
+      "pred": 1,
+      "n": 3
+    },
+    {
+      "truth": 6,
+      "pred": 10,
+      "n": 3
+    },
+    {
+      "truth": 1,
+      "pred": 12,
+      "n": 3
+    },
+    {
+      "truth": 6,
+      "pred": 7,
+      "n": 3
+    },
+    {
+      "truth": 7,
+      "pred": 3,
+      "n": 3
+    },
+    {
+      "truth": 13,
+      "pred": 6,
+      "n": 3
+    },
+    {
+      "truth": 1,
+      "pred": 6,
+      "n": 3
+    },
+    {
+      "truth": 2,
+      "pred": 6,
+      "n": 3
+    },
+    {
+      "truth": 9,
+      "pred": 5,
+      "n": 2
+    },
+    {
+      "truth": 12,
+      "pred": 8,
+      "n": 2
+    },
+    {
+      "truth": 10,
+      "pred": 5,
+      "n": 2
+    },
+    {
+      "truth": 10,
+      "pred": 7,
+      "n": 2
+    },
+    {
+      "truth": 11,
+      "pred": 8,
+      "n": 2
+    },
+    {
+      "truth": 1,
+      "pred": 5,
+      "n": 2
+    },
+    {
+      "truth": 1,
+      "pred": 9,
+      "n": 2
+    },
+    {
+      "truth": 0,
+      "pred": 9,
+      "n": 2
+    },
+    {
+      "truth": 4,
+      "pred": 10,
+      "n": 2
+    },
+    {
+      "truth": 2,
+      "pred": 1,
+      "n": 2
+    },
+    {
+      "truth": 5,
+      "pred": 13,
+      "n": 2
+    },
+    {
+      "truth": 1,
+      "pred": 2,
+      "n": 2
+    },
+    {
+      "truth": 0,
+      "pred": 10,
+      "n": 2
+    },
+    {
+      "truth": 13,
+      "pred": 8,
+      "n": 2
+    },
+    {
+      "truth": 4,
+      "pred": 3,
+      "n": 2
+    },
+    {
+      "truth": 10,
+      "pred": 0,
+      "n": 1
+    },
+    {
+      "truth": 12,
+      "pred": 5,
+      "n": 1
+    },
+    {
+      "truth": 6,
+      "pred": 13,
+      "n": 1
+    },
+    {
+      "truth": 12,
+      "pred": 9,
+      "n": 1
+    },
+    {
+      "truth": 4,
+      "pred": 11,
+      "n": 1
+    },
+    {
+      "truth": 10,
+      "pred": 4,
+      "n": 1
+    },
+    {
+      "truth": 8,
+      "pred": 1,
+      "n": 1
+    },
+    {
+      "truth": 12,
+      "pred": 6,
+      "n": 1
+    },
+    {
+      "truth": 13,
+      "pred": 10,
+      "n": 1
+    },
+    {
+      "truth": 4,
+      "pred": 12,
+      "n": 1
+    },
+    {
+      "truth": 13,
+      "pred": 9,
+      "n": 1
+    },
+    {
+      "truth": 3,
+      "pred": 2,
+      "n": 1
+    },
+    {
+      "truth": 9,
+      "pred": 0,
+      "n": 1
+    },
+    {
+      "truth": 7,
+      "pred": 10,
+      "n": 1
+    },
+    {
+      "truth": 6,
+      "pred": 4,
+      "n": 1
+    },
+    {
+      "truth": 9,
+      "pred": 10,
+      "n": 1
+    },
+    {
+      "truth": 6,
+      "pred": 12,
+      "n": 1
+    },
+    {
+      "truth": 8,
+      "pred": 11,
+      "n": 1
+    },
+    {
+      "truth": 4,
+      "pred": 5,
+      "n": 1
+    },
+    {
+      "truth": 3,
+      "pred": 9,
+      "n": 1
+    },
+    {
+      "truth": 12,
+      "pred": 10,
+      "n": 1
+    },
+    {
+      "truth": 7,
+      "pred": 12,
+      "n": 1
+    },
+    {
+      "truth": 5,
+      "pred": 12,
+      "n": 1
+    }
+  ],
+  "exact_duplicate_groups": [
+    [
+      9499,
+      13639
+    ],
+    [
+      10446,
+      20652
+    ],
+    [
+      11847,
+      15796
+    ],
+    [
+      15578,
+      20711
+    ],
+    [
+      21228,
+      23872
+    ]
+  ],
+  "exact_duplicate_conflicting_clean_labels": [
+    [
+      21228,
+      23872
+    ]
+  ],
+  "aspect_ratio_clean_groups": {
+    "1-1.25": {
+      "n": 12987,
+      "wrong": 2587,
+      "damage_rate": 0.1991991991991992
+    },
+    "1.25-1.5": {
+      "n": 1716,
+      "wrong": 420,
+      "damage_rate": 0.24475524475524477
+    },
+    "1.5-2": {
+      "n": 500,
+      "wrong": 147,
+      "damage_rate": 0.294
+    },
+    "2-100": {
+      "n": 7,
+      "wrong": 5,
+      "damage_rate": 0.7142857142857143
+    }
+  },
+  "mean_crop_area_fraction_correct": 0.7368086357541681,
+  "mean_crop_area_fraction_damaged": 0.7256362657731599,
+  "case_selection": "Top six true-to-predicted confusion pairs among originally correct labels, two random examples each seed42. Neighbor is closest reference of predicted class. Deliberately selected cases, not representative prevalence estimate."
+}

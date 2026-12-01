@@ -1,0 +1,106 @@
+{
+  "cifar10": {
+    "url": "https://cave.cs.toronto.edu/kriz/cifar-10-python.tar.gz",
+    "target": "downloads/cifar-10-python.tar.gz",
+    "extract_to": "datasets",
+    "bytes": 170498071,
+    "md5": "c58f30108f718f92721af3b95e74349a",
+    "verification": "HTTP HEAD 200 on 2026-12-01; payload not downloaded in release audit"
+  },
+  "cifar100": {
+    "url": "https://cave.cs.toronto.edu/kriz/cifar-100-python.tar.gz",
+    "target": "downloads/cifar-100-python.tar.gz",
+    "extract_to": "datasets",
+    "bytes": 169001437,
+    "md5": "eb9058c3a382ffc7106e4002c42a8d85",
+    "verification": "HTTP HEAD 200 on 2026-12-01; payload not downloaded in release audit"
+  },
+  "dinov2": {
+    "url": "https://dl.fbaipublicfiles.com/dinov2/dinov2_vitl14/dinov2_vitl14_reg4_pretrain.pth",
+    "target": "pretrained/dinov2_vitl14_reg4_pretrain.pth",
+    "extract_to": null,
+    "bytes": 1217607321,
+    "md5": null,
+    "verification": "HTTP HEAD 200 on 2026-12-01; payload not downloaded in release audit"
+  },
+  "webvision_info": {
+    "url": "https://data.vision.ee.ethz.ch/cvl/webvision/info.tar",
+    "target": "downloads/info.tar",
+    "extract_to": "datasets/webvision",
+    "bytes": 190914560,
+    "md5": null,
+    "verification": "HTTP HEAD 200 on 2026-12-01; payload not downloaded in release audit"
+  },
+  "webvision_google": {
+    "url": "https://data.vision.ee.ethz.ch/cvl/webvision/google_resized_256.tar",
+    "target": "downloads/google_resized_256.tar",
+    "extract_to": "datasets/webvision",
+    "bytes": 16980316160,
+    "md5": null,
+    "verification": "HTTP HEAD 200 on 2026-12-01; payload not downloaded in release audit"
+  },
+  "webvision_val": {
+    "url": "https://data.vision.ee.ethz.ch/cvl/webvision/val_images_256.tar",
+    "target": "downloads/val_images_256.tar",
+    "extract_to": "datasets/webvision",
+    "bytes": 873574400,
+    "md5": null,
+    "verification": "HTTP HEAD 200 on 2026-12-01; payload not downloaded in release audit"
+  },
+  "pets_images": {
+    "url": "https://thor.robots.ox.ac.uk/~vgg/data/pets/images.tar.gz",
+    "target": "downloads/pets_images.tar.gz",
+    "extract_to": "datasets/oxford_pets",
+    "bytes": 791918971,
+    "md5": null,
+    "verification": "HTTP HEAD 200 on 2026-12-01; payload not downloaded in release audit"
+  },
+  "pets_annotations": {
+    "url": "https://thor.robots.ox.ac.uk/~vgg/data/pets/annotations.tar.gz",
+    "target": "downloads/pets_annotations.tar.gz",
+    "extract_to": "datasets/oxford_pets",
+    "bytes": 19173078,
+    "md5": null,
+    "verification": "HTTP HEAD 200 on 2026-12-01; payload not downloaded in release audit"
+  },
+  "food101": {
+    "url": "https://data.vision.ee.ethz.ch/cvl/food-101.tar.gz",
+    "target": "downloads/food-101.tar.gz",
+    "extract_to": "datasets",
+    "bytes": 4996278331,
+    "md5": null,
+    "verification": "HTTP HEAD 200 on 2026-12-01; payload not downloaded in release audit"
+  },
+  "resnet18": {
+    "url": "https://download.pytorch.org/models/resnet18-f37072fd.pth",
+    "target": "pretrained/torchvision/resnet18-f37072fd.pth",
+    "extract_to": null,
+    "bytes": 46830571,
+    "md5": null,
+    "verification": "HTTP HEAD 200 on 2026-12-01; payload not downloaded in release audit"
+  },
+  "resnet50": {
+    "url": "https://download.pytorch.org/models/resnet50-19c8e357.pth",
+    "target": "pretrained/torchvision/resnet50-19c8e357.pth",
+    "extract_to": null,
+    "bytes": 102502400,
+    "md5": null,
+    "verification": "HTTP HEAD 200 on 2026-12-01; payload not downloaded in release audit"
+  },
+  "pets_train_parquet": {
+    "url": "https://huggingface.co/datasets/timm/oxford-iiit-pet/resolve/089695c834a7deb60505b7cc506672db1c31a6aa/data/train-00000-of-00001.parquet",
+    "target": "downloads/pets_train.parquet",
+    "extract_to": null,
+    "bytes": 377611203,
+    "sha256": "b9ff432b33c77f4b50014684f25686a1cd523090686571743a6b7a257af27422",
+    "verification": "HF git-lfs metadata at pinned commit; test SHA also matches historical TNDC input receipt"
+  },
+  "pets_test_parquet": {
+    "url": "https://huggingface.co/datasets/timm/oxford-iiit-pet/resolve/089695c834a7deb60505b7cc506672db1c31a6aa/data/test-00000-of-00001.parquet",
+    "target": "downloads/pets_test.parquet",
+    "extract_to": null,
+    "bytes": 412654113,
+    "sha256": "0997d4744ee6740e96f17f56b40b97c70076a4e4dad565bc63d0ffd03906f754",
+    "verification": "HF git-lfs metadata at pinned commit; test SHA also matches historical TNDC input receipt"
+  }
+}

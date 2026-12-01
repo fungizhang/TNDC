@@ -1,0 +1,145 @@
+{
+  "reason": "User explicitly requested stopping full Clothing1M LRA and DLD experiments",
+  "time": "2026-11-10 14:41:09",
+  "targets": [
+    {
+      "pid": 1591433,
+      "cmdline": [
+        "/home/zfj/env/dld/bin/python",
+        "-u",
+        "/home/zfj/projects/paper1/TNDC-main/revision4_20261013/dld_clothing_pair_20261109/controller.py"
+      ]
+    },
+    {
+      "pid": 1667885,
+      "cmdline": [
+        "/home/zfj/env/dld/bin/python",
+        "-u",
+        "/home/zfj/projects/paper1/TNDC-main/revision4_20261013/dld_clothing_pair_20261109/dld_pair.py",
+        "train",
+        "--gpu",
+        "2",
+        "--arm",
+        "original"
+      ]
+    },
+    {
+      "pid": 1667886,
+      "cmdline": [
+        "/home/zfj/env/dld/bin/python",
+        "-u",
+        "/home/zfj/projects/paper1/TNDC-main/revision4_20261013/dld_clothing_pair_20261109/dld_pair.py",
+        "train",
+        "--gpu",
+        "3",
+        "--arm",
+        "tndc10"
+      ]
+    },
+    {
+      "pid": 4011007,
+      "cmdline": [
+        "/home/zfj/env/dld/bin/python",
+        "-u",
+        "/home/zfj/projects/paper1/TNDC-main/revision4_20261013/dld_clothing_pair_20261109/dld_pair.py",
+        "train",
+        "--gpu",
+        "3",
+        "--arm",
+        "tndc10"
+      ]
+    },
+    {
+      "pid": 4011011,
+      "cmdline": [
+        "/home/zfj/env/dld/bin/python",
+        "-u",
+        "/home/zfj/projects/paper1/TNDC-main/revision4_20261013/dld_clothing_pair_20261109/dld_pair.py",
+        "train",
+        "--gpu",
+        "3",
+        "--arm",
+        "tndc10"
+      ]
+    },
+    {
+      "pid": 4011015,
+      "cmdline": [
+        "/home/zfj/env/dld/bin/python",
+        "-u",
+        "/home/zfj/projects/paper1/TNDC-main/revision4_20261013/dld_clothing_pair_20261109/dld_pair.py",
+        "train",
+        "--gpu",
+        "3",
+        "--arm",
+        "tndc10"
+      ]
+    },
+    {
+      "pid": 4011019,
+      "cmdline": [
+        "/home/zfj/env/dld/bin/python",
+        "-u",
+        "/home/zfj/projects/paper1/TNDC-main/revision4_20261013/dld_clothing_pair_20261109/dld_pair.py",
+        "train",
+        "--gpu",
+        "3",
+        "--arm",
+        "tndc10"
+      ]
+    },
+    {
+      "pid": 4015874,
+      "cmdline": [
+        "/home/zfj/env/dld/bin/python",
+        "-u",
+        "/home/zfj/projects/paper1/TNDC-main/revision4_20261013/dld_clothing_pair_20261109/dld_pair.py",
+        "train",
+        "--gpu",
+        "2",
+        "--arm",
+        "original"
+      ]
+    },
+    {
+      "pid": 4015878,
+      "cmdline": [
+        "/home/zfj/env/dld/bin/python",
+        "-u",
+        "/home/zfj/projects/paper1/TNDC-main/revision4_20261013/dld_clothing_pair_20261109/dld_pair.py",
+        "train",
+        "--gpu",
+        "2",
+        "--arm",
+        "original"
+      ]
+    },
+    {
+      "pid": 4015882,
+      "cmdline": [
+        "/home/zfj/env/dld/bin/python",
+        "-u",
+        "/home/zfj/projects/paper1/TNDC-main/revision4_20261013/dld_clothing_pair_20261109/dld_pair.py",
+        "train",
+        "--gpu",
+        "2",
+        "--arm",
+        "original"
+      ]
+    },
+    {
+      "pid": 4015886,
+      "cmdline": [
+        "/home/zfj/env/dld/bin/python",
+        "-u",
+        "/home/zfj/projects/paper1/TNDC-main/revision4_20261013/dld_clothing_pair_20261109/dld_pair.py",
+        "train",
+        "--gpu",
+        "2",
+        "--arm",
+        "original"
+      ]
+    }
+  ],
+  "remaining": []
+}

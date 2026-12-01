@@ -1,0 +1,8 @@
+{
+  "arm": "tndc10",
+  "best_epoch": 11,
+  "val_accuracy": 73.68126877663663,
+  "test_accuracy": 73.47520425612768,
+  "test_n": 10526,
+  "epochs": 80
+}

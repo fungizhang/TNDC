@@ -1,0 +1,9 @@
+{
+  "status": "complete",
+  "outer_folds": 5,
+  "seed": 42,
+  "inner_validation_fraction": 0.2,
+  "selection": "Early stopping by inner validation cross entropy every5steps; max200; patience8; refit outer train for selected steps",
+  "models": "Linear head and128hidden ReLU MLP dropout0.1; AdamW fixedweightdecay0.001; lr0.01/0.003; feature L2normalization then trainingfold mean/std standardization stdfloor0.01",
+  "limits": "Uses ground truth reference training labels; diagnostic only, not deployable TNDC results. No feature backbone fine tuning; fixed hyperparameters not selected on heldout outer queries."
+}

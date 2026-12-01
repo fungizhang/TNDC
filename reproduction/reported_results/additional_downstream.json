@@ -1,0 +1,503 @@
+{
+  "scope": "Final alpha0.9, four label conditions only; no OT or alpha0.5/0.8 substitutions. All48 recorded primary accuracies recomputed from50epoch histories.",
+  "rows": [
+    {
+      "method": "DSS",
+      "dataset": "OxfordPets",
+      "rate": 0.4,
+      "condition": "original",
+      "primary_accuracy": 74.71245571000273,
+      "source": "reproduction/legacy/revision/downstream_20261108/results/DSS_OxfordPets_idn0.4_original_s42/result.json"
+    },
+    {
+      "method": "DSS",
+      "dataset": "OxfordPets",
+      "rate": 0.4,
+      "condition": "lra",
+      "primary_accuracy": 71.9869174161897,
+      "source": "reproduction/legacy/revision/components_downstream_20261109/results/DSS_OxfordPets_idn0.4_lra_s42/result.json"
+    },
+    {
+      "method": "DSS",
+      "dataset": "OxfordPets",
+      "rate": 0.4,
+      "condition": "dld",
+      "primary_accuracy": 84.83783047151812,
+      "source": "reproduction/legacy/revision/components_downstream_20261109/results/DSS_OxfordPets_idn0.4_dld_s42/result.json"
+    },
+    {
+      "method": "DSS",
+      "dataset": "OxfordPets",
+      "rate": 0.4,
+      "condition": "tndc",
+      "primary_accuracy": 83.92477514309074,
+      "source": "reproduction/legacy/revision/downstream_20261108/results/DSS_OxfordPets_idn0.4_tndc_s42/result.json"
+    },
+    {
+      "method": "DSS",
+      "dataset": "OxfordPets",
+      "rate": 0.6,
+      "condition": "original",
+      "primary_accuracy": 55.75088579994549,
+      "source": "reproduction/legacy/revision/downstream_20261108/results/DSS_OxfordPets_idn0.6_original_s42/result.json"
+    },
+    {
+      "method": "DSS",
+      "dataset": "OxfordPets",
+      "rate": 0.6,
+      "condition": "lra",
+      "primary_accuracy": 50.39247751430908,
+      "source": "reproduction/legacy/revision/components_downstream_20261109/results/DSS_OxfordPets_idn0.6_lra_s42/result.json"
+    },
+    {
+      "method": "DSS",
+      "dataset": "OxfordPets",
+      "rate": 0.6,
+      "condition": "dld",
+      "primary_accuracy": 64.3063505042246,
+      "source": "reproduction/legacy/revision/components_downstream_20261109/results/DSS_OxfordPets_idn0.6_dld_s42/result.json"
+    },
+    {
+      "method": "DSS",
+      "dataset": "OxfordPets",
+      "rate": 0.6,
+      "condition": "tndc",
+      "primary_accuracy": 80.84491687108203,
+      "source": "reproduction/legacy/revision/downstream_20261108/results/DSS_OxfordPets_idn0.6_tndc_s42/result.json"
+    },
+    {
+      "method": "DSS",
+      "dataset": "Food101",
+      "rate": 0.4,
+      "condition": "original",
+      "primary_accuracy": 64.0970297029703,
+      "source": "reproduction/legacy/revision/downstream_20261108/results/DSS_Food101_idn0.4_original_s42/result.json"
+    },
+    {
+      "method": "DSS",
+      "dataset": "Food101",
+      "rate": 0.4,
+      "condition": "lra",
+      "primary_accuracy": 62.0851485148515,
+      "source": "reproduction/legacy/revision/components_downstream_20261109/results/DSS_Food101_idn0.4_lra_s42/result.json"
+    },
+    {
+      "method": "DSS",
+      "dataset": "Food101",
+      "rate": 0.4,
+      "condition": "dld",
+      "primary_accuracy": 67.67524752475248,
+      "source": "reproduction/legacy/revision/components_downstream_20261109/results/DSS_Food101_idn0.4_dld_s42/result.json"
+    },
+    {
+      "method": "DSS",
+      "dataset": "Food101",
+      "rate": 0.4,
+      "condition": "tndc",
+      "primary_accuracy": 67.81584158415842,
+      "source": "reproduction/legacy/revision/downstream_20261108/results/DSS_Food101_idn0.4_tndc_s42/result.json"
+    },
+    {
+      "method": "DSS",
+      "dataset": "Food101",
+      "rate": 0.6,
+      "condition": "original",
+      "primary_accuracy": 50.22178217821782,
+      "source": "reproduction/legacy/revision/downstream_20261108/results/DSS_Food101_idn0.6_original_s42/result.json"
+    },
+    {
+      "method": "DSS",
+      "dataset": "Food101",
+      "rate": 0.6,
+      "condition": "lra",
+      "primary_accuracy": 50.66138613861385,
+      "source": "reproduction/legacy/revision/components_downstream_20261109/results/DSS_Food101_idn0.6_lra_s42/result.json"
+    },
+    {
+      "method": "DSS",
+      "dataset": "Food101",
+      "rate": 0.6,
+      "condition": "dld",
+      "primary_accuracy": 50.5920792079208,
+      "source": "reproduction/legacy/revision/components_downstream_20261109/results/DSS_Food101_idn0.6_dld_s42/result.json"
+    },
+    {
+      "method": "DSS",
+      "dataset": "Food101",
+      "rate": 0.6,
+      "condition": "tndc",
+      "primary_accuracy": 67.2079207920792,
+      "source": "reproduction/legacy/revision/downstream_20261108/results/DSS_Food101_idn0.6_tndc_s42/result.json"
+    },
+    {
+      "method": "DSS",
+      "dataset": "UCF101",
+      "rate": 0.4,
+      "condition": "original",
+      "primary_accuracy": 59.85725614591594,
+      "source": "reproduction/legacy/revision/downstream_20261108/results/DSS_UCF101_idn0.4_original_s42/result.json"
+    },
+    {
+      "method": "DSS",
+      "dataset": "UCF101",
+      "rate": 0.4,
+      "condition": "lra",
+      "primary_accuracy": 56.568860692572024,
+      "source": "reproduction/legacy/revision/components_downstream_20261109/results/DSS_UCF101_idn0.4_lra_s42/result.json"
+    },
+    {
+      "method": "DSS",
+      "dataset": "UCF101",
+      "rate": 0.4,
+      "condition": "dld",
+      "primary_accuracy": 65.6701030927835,
+      "source": "reproduction/legacy/revision/components_downstream_20261109/results/DSS_UCF101_idn0.4_dld_s42/result.json"
+    },
+    {
+      "method": "DSS",
+      "dataset": "UCF101",
+      "rate": 0.4,
+      "condition": "tndc",
+      "primary_accuracy": 64.0496960084589,
+      "source": "reproduction/legacy/revision/downstream_20261108/results/DSS_UCF101_idn0.4_tndc_s42/result.json"
+    },
+    {
+      "method": "DSS",
+      "dataset": "UCF101",
+      "rate": 0.6,
+      "condition": "original",
+      "primary_accuracy": 41.723499867829766,
+      "source": "reproduction/legacy/revision/downstream_20261108/results/DSS_UCF101_idn0.6_original_s42/result.json"
+    },
+    {
+      "method": "DSS",
+      "dataset": "UCF101",
+      "rate": 0.6,
+      "condition": "lra",
+      "primary_accuracy": 43.3624107850912,
+      "source": "reproduction/legacy/revision/components_downstream_20261109/results/DSS_UCF101_idn0.6_lra_s42/result.json"
+    },
+    {
+      "method": "DSS",
+      "dataset": "UCF101",
+      "rate": 0.6,
+      "condition": "dld",
+      "primary_accuracy": 51.723499867829766,
+      "source": "reproduction/legacy/revision/components_downstream_20261109/results/DSS_UCF101_idn0.6_dld_s42/result.json"
+    },
+    {
+      "method": "DSS",
+      "dataset": "UCF101",
+      "rate": 0.6,
+      "condition": "tndc",
+      "primary_accuracy": 62.704203013481354,
+      "source": "reproduction/legacy/revision/downstream_20261108/results/DSS_UCF101_idn0.6_tndc_s42/result.json"
+    },
+    {
+      "method": "VBL",
+      "dataset": "OxfordPets",
+      "rate": 0.4,
+      "condition": "original",
+      "primary_accuracy": 69.99182338511856,
+      "source": "reproduction/legacy/revision/downstream_20261108/results/VBL_OxfordPets_idn0.4_original_s42/result.json"
+    },
+    {
+      "method": "VBL",
+      "dataset": "OxfordPets",
+      "rate": 0.4,
+      "condition": "lra",
+      "primary_accuracy": 63.205233033524124,
+      "source": "reproduction/legacy/revision/components_downstream_20261109/results/VBL_OxfordPets_idn0.4_lra_s42/result.json"
+    },
+    {
+      "method": "VBL",
+      "dataset": "OxfordPets",
+      "rate": 0.4,
+      "condition": "dld",
+      "primary_accuracy": 87.27173616789315,
+      "source": "reproduction/legacy/revision/components_downstream_20261109/results/VBL_OxfordPets_idn0.4_dld_s42/result.json"
+    },
+    {
+      "method": "VBL",
+      "dataset": "OxfordPets",
+      "rate": 0.4,
+      "condition": "tndc",
+      "primary_accuracy": 88.36195148541837,
+      "source": "reproduction/legacy/revision/downstream_20261108/results/VBL_OxfordPets_idn0.4_tndc_s42/result.json"
+    },
+    {
+      "method": "VBL",
+      "dataset": "OxfordPets",
+      "rate": 0.6,
+      "condition": "original",
+      "primary_accuracy": 40.99209593894794,
+      "source": "reproduction/legacy/revision/downstream_20261108/results/VBL_OxfordPets_idn0.6_original_s42/result.json"
+    },
+    {
+      "method": "VBL",
+      "dataset": "OxfordPets",
+      "rate": 0.6,
+      "condition": "lra",
+      "primary_accuracy": 43.71763423276097,
+      "source": "reproduction/legacy/revision/components_downstream_20261109/results/VBL_OxfordPets_idn0.6_lra_s42/result.json"
+    },
+    {
+      "method": "VBL",
+      "dataset": "OxfordPets",
+      "rate": 0.6,
+      "condition": "dld",
+      "primary_accuracy": 64.32270373398747,
+      "source": "reproduction/legacy/revision/components_downstream_20261109/results/VBL_OxfordPets_idn0.6_dld_s42/result.json"
+    },
+    {
+      "method": "VBL",
+      "dataset": "OxfordPets",
+      "rate": 0.6,
+      "condition": "tndc",
+      "primary_accuracy": 84.00109021531753,
+      "source": "reproduction/legacy/revision/downstream_20261108/results/VBL_OxfordPets_idn0.6_tndc_s42/result.json"
+    },
+    {
+      "method": "VBL",
+      "dataset": "Food101",
+      "rate": 0.4,
+      "condition": "original",
+      "primary_accuracy": 57.48514851485149,
+      "source": "reproduction/legacy/revision/downstream_20261108/results/VBL_Food101_idn0.4_original_s42/result.json"
+    },
+    {
+      "method": "VBL",
+      "dataset": "Food101",
+      "rate": 0.4,
+      "condition": "lra",
+      "primary_accuracy": 50.693069306930695,
+      "source": "reproduction/legacy/revision/components_downstream_20261109/results/VBL_Food101_idn0.4_lra_s42/result.json"
+    },
+    {
+      "method": "VBL",
+      "dataset": "Food101",
+      "rate": 0.4,
+      "condition": "dld",
+      "primary_accuracy": 68.6930693069307,
+      "source": "reproduction/legacy/revision/components_downstream_20261109/results/VBL_Food101_idn0.4_dld_s42/result.json"
+    },
+    {
+      "method": "VBL",
+      "dataset": "Food101",
+      "rate": 0.4,
+      "condition": "tndc",
+      "primary_accuracy": 69.48514851485149,
+      "source": "reproduction/legacy/revision/downstream_20261108/results/VBL_Food101_idn0.4_tndc_s42/result.json"
+    },
+    {
+      "method": "VBL",
+      "dataset": "Food101",
+      "rate": 0.6,
+      "condition": "original",
+      "primary_accuracy": 22.534653465346533,
+      "source": "reproduction/legacy/revision/downstream_20261108/results/VBL_Food101_idn0.6_original_s42/result.json"
+    },
+    {
+      "method": "VBL",
+      "dataset": "Food101",
+      "rate": 0.6,
+      "condition": "lra",
+      "primary_accuracy": 23.564356435643564,
+      "source": "reproduction/legacy/revision/components_downstream_20261109/results/VBL_Food101_idn0.6_lra_s42/result.json"
+    },
+    {
+      "method": "VBL",
+      "dataset": "Food101",
+      "rate": 0.6,
+      "condition": "dld",
+      "primary_accuracy": 44.45544554455446,
+      "source": "reproduction/legacy/revision/components_downstream_20261109/results/VBL_Food101_idn0.6_dld_s42/result.json"
+    },
+    {
+      "method": "VBL",
+      "dataset": "Food101",
+      "rate": 0.6,
+      "condition": "tndc",
+      "primary_accuracy": 68.79207920792079,
+      "source": "reproduction/legacy/revision/downstream_20261108/results/VBL_Food101_idn0.6_tndc_s42/result.json"
+    },
+    {
+      "method": "VBL",
+      "dataset": "UCF101",
+      "rate": 0.4,
+      "condition": "original",
+      "primary_accuracy": 51.4142215173143,
+      "source": "reproduction/legacy/revision/downstream_20261108/results/VBL_UCF101_idn0.4_original_s42/result.json"
+    },
+    {
+      "method": "VBL",
+      "dataset": "UCF101",
+      "rate": 0.4,
+      "condition": "lra",
+      "primary_accuracy": 49.93391488236849,
+      "source": "reproduction/legacy/revision/components_downstream_20261109/results/VBL_UCF101_idn0.4_lra_s42/result.json"
+    },
+    {
+      "method": "VBL",
+      "dataset": "UCF101",
+      "rate": 0.4,
+      "condition": "dld",
+      "primary_accuracy": 66.24372191382501,
+      "source": "reproduction/legacy/revision/components_downstream_20261109/results/VBL_UCF101_idn0.4_dld_s42/result.json"
+    },
+    {
+      "method": "VBL",
+      "dataset": "UCF101",
+      "rate": 0.4,
+      "condition": "tndc",
+      "primary_accuracy": 68.49061591329632,
+      "source": "reproduction/legacy/revision/downstream_20261108/results/VBL_UCF101_idn0.4_tndc_s42/result.json"
+    },
+    {
+      "method": "VBL",
+      "dataset": "UCF101",
+      "rate": 0.6,
+      "condition": "original",
+      "primary_accuracy": 25.05947660586836,
+      "source": "reproduction/legacy/revision/downstream_20261108/results/VBL_UCF101_idn0.6_original_s42/result.json"
+    },
+    {
+      "method": "VBL",
+      "dataset": "UCF101",
+      "rate": 0.6,
+      "condition": "lra",
+      "primary_accuracy": 25.085910652920962,
+      "source": "reproduction/legacy/revision/components_downstream_20261109/results/VBL_UCF101_idn0.6_lra_s42/result.json"
+    },
+    {
+      "method": "VBL",
+      "dataset": "UCF101",
+      "rate": 0.6,
+      "condition": "dld",
+      "primary_accuracy": 49.14089347079038,
+      "source": "reproduction/legacy/revision/components_downstream_20261109/results/VBL_UCF101_idn0.6_dld_s42/result.json"
+    },
+    {
+      "method": "VBL",
+      "dataset": "UCF101",
+      "rate": 0.6,
+      "condition": "tndc",
+      "primary_accuracy": 65.60930478456251,
+      "source": "reproduction/legacy/revision/downstream_20261108/results/VBL_UCF101_idn0.6_tndc_s42/result.json"
+    }
+  ],
+  "means": [
+    {
+      "method": "DSS",
+      "dataset": "Mean",
+      "rate": 0.4,
+      "condition": "original",
+      "primary_accuracy": 66.22224718629633
+    },
+    {
+      "method": "DSS",
+      "dataset": "Mean",
+      "rate": 0.4,
+      "condition": "lra",
+      "primary_accuracy": 63.54697554120441
+    },
+    {
+      "method": "DSS",
+      "dataset": "Mean",
+      "rate": 0.4,
+      "condition": "dld",
+      "primary_accuracy": 72.7277270296847
+    },
+    {
+      "method": "DSS",
+      "dataset": "Mean",
+      "rate": 0.4,
+      "condition": "tndc",
+      "primary_accuracy": 71.93010424523602
+    },
+    {
+      "method": "DSS",
+      "dataset": "Mean",
+      "rate": 0.6,
+      "condition": "original",
+      "primary_accuracy": 49.23205594866436
+    },
+    {
+      "method": "DSS",
+      "dataset": "Mean",
+      "rate": 0.6,
+      "condition": "lra",
+      "primary_accuracy": 48.138758146004704
+    },
+    {
+      "method": "DSS",
+      "dataset": "Mean",
+      "rate": 0.6,
+      "condition": "dld",
+      "primary_accuracy": 55.54064319332505
+    },
+    {
+      "method": "DSS",
+      "dataset": "Mean",
+      "rate": 0.6,
+      "condition": "tndc",
+      "primary_accuracy": 70.25234689221419
+    },
+    {
+      "method": "VBL",
+      "dataset": "Mean",
+      "rate": 0.4,
+      "condition": "original",
+      "primary_accuracy": 59.63039780576145
+    },
+    {
+      "method": "VBL",
+      "dataset": "Mean",
+      "rate": 0.4,
+      "condition": "lra",
+      "primary_accuracy": 54.61073907427444
+    },
+    {
+      "method": "VBL",
+      "dataset": "Mean",
+      "rate": 0.4,
+      "condition": "dld",
+      "primary_accuracy": 74.06950912954962
+    },
+    {
+      "method": "VBL",
+      "dataset": "Mean",
+      "rate": 0.4,
+      "condition": "tndc",
+      "primary_accuracy": 75.44590530452206
+    },
+    {
+      "method": "VBL",
+      "dataset": "Mean",
+      "rate": 0.6,
+      "condition": "original",
+      "primary_accuracy": 29.52874200338761
+    },
+    {
+      "method": "VBL",
+      "dataset": "Mean",
+      "rate": 0.6,
+      "condition": "lra",
+      "primary_accuracy": 30.78930044044183
+    },
+    {
+      "method": "VBL",
+      "dataset": "Mean",
+      "rate": 0.6,
+      "condition": "dld",
+      "primary_accuracy": 52.6396809164441
+    },
+    {
+      "method": "VBL",
+      "dataset": "Mean",
+      "rate": 0.6,
+      "condition": "tndc",
+      "primary_accuracy": 72.80082473593362
+    }
+  ]
+}

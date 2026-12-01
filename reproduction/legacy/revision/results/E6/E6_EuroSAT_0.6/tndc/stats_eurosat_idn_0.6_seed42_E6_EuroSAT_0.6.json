@@ -1,0 +1,197 @@
+{
+  "args": {
+    "dataset_name": "eurosat",
+    "noise_mode": "idn",
+    "noise_ratio": 0.6,
+    "feature_dir": null,
+    "image_dir": null,
+    "webvision_num_class": 50,
+    "seed": 42,
+    "mllm_path": "/home/zfj/models/Qwen2.5-VL-7B-Instruct",
+    "mllm_max_new_tokens": 16,
+    "prompt_template": "default",
+    "K": 10,
+    "N": 5,
+    "threshold": 0.4,
+    "min_representative_samples": 1000,
+    "top_ratio": 0.9,
+    "min_cluster_size": 5,
+    "cluster_metric": "correlation",
+    "cluster_algo": "hdbscan",
+    "dbscan_eps": 0.5,
+    "dbscan_min_samples": null,
+    "ap_damping": 0.9,
+    "no_clustering": false,
+    "no_mllm": false,
+    "no_balanced_proto": false,
+    "no_confidence_correction": false,
+    "per_class_alpha": "none",
+    "no_open_set_filter": false,
+    "open_set_percentile": 95.0,
+    "fallback_mode": "centrality",
+    "no_cluster_n_samples": null,
+    "save_dir": "/home/zfj/projects/paper1/TNDC-main/revision4_20261013/results/E6/E6_EuroSAT_0.6/tndc",
+    "tag": "E6_EuroSAT_0.6"
+  },
+  "timing": {
+    "mllm_calls": 120,
+    "mllm_seconds": 12.226797819137573,
+    "cluster_seconds": 45.251054763793945,
+    "reassign_seconds": 0.11169695854187012,
+    "total_seconds": 56.69426250457764
+  },
+  "results": {
+    "orig_accuracy": 0.3984567901234568,
+    "overall_accuracy": 0.5932098765432099,
+    "total_samples": 16200,
+    "per_class_accuracy": {
+      "0": 0.8755555555555555,
+      "1": 0.8811111111111111,
+      "2": 0.37,
+      "3": 0.36466666666666664,
+      "4": 0.898,
+      "5": 0.7783333333333333,
+      "6": 0.114,
+      "7": 0.8555555555555555,
+      "8": 0.7773333333333333,
+      "9": 0.042777777777777776
+    },
+    "class_representative_counts": {
+      "4": 510,
+      "0": 547,
+      "6": 2373,
+      "1": 712,
+      "5": 435,
+      "2": 2403,
+      "9": 4403,
+      "3": 5,
+      "7": 716,
+      "8": 609
+    },
+    "open_set_count": 810,
+    "corrected_count": 14575,
+    "n_labels_changed": 10206,
+    "elbow_plot_data": {}
+  },
+  "ndc_stats": {
+    "0": {
+      "total": 784,
+      "correct": 720,
+      "clean_ratio": 0.9183673469387755
+    },
+    "1": {
+      "total": 712,
+      "correct": 712,
+      "clean_ratio": 1.0
+    },
+    "2": {
+      "total": 2403,
+      "correct": 696,
+      "clean_ratio": 0.28963795255930086
+    },
+    "3": {
+      "total": 1497,
+      "correct": 601,
+      "clean_ratio": 0.4014696058784235
+    },
+    "4": {
+      "total": 1687,
+      "correct": 601,
+      "clean_ratio": 0.35625370480142265
+    },
+    "5": {
+      "total": 1016,
+      "correct": 503,
+      "clean_ratio": 0.4950787401574803
+    },
+    "6": {
+      "total": 2373,
+      "correct": 588,
+      "clean_ratio": 0.24778761061946902
+    },
+    "7": {
+      "total": 716,
+      "correct": 703,
+      "clean_ratio": 0.9818435754189944
+    },
+    "8": {
+      "total": 609,
+      "correct": 609,
+      "clean_ratio": 1.0
+    },
+    "9": {
+      "total": 4403,
+      "correct": 722,
+      "clean_ratio": 0.16397910515557573
+    }
+  },
+  "cluster_stats": {
+    "0": {
+      "total_samples_in_class": 784,
+      "found_representative": true,
+      "total_checked_samples": 15,
+      "total_qualified_samples": 547,
+      "num_qualified_clusters": 1
+    },
+    "1": {
+      "total_samples_in_class": 712,
+      "found_representative": true,
+      "total_qualified_samples": 712,
+      "note": "no_valid_clusters_use_all"
+    },
+    "2": {
+      "total_samples_in_class": 2403,
+      "found_representative": true,
+      "total_checked_samples": 30,
+      "total_qualified_samples": 2403,
+      "num_qualified_clusters": 0
+    },
+    "3": {
+      "total_samples_in_class": 1497,
+      "found_representative": true,
+      "total_checked_samples": 10,
+      "total_qualified_samples": 5,
+      "num_qualified_clusters": 1
+    },
+    "4": {
+      "total_samples_in_class": 1687,
+      "found_representative": true,
+      "total_checked_samples": 10,
+      "total_qualified_samples": 510,
+      "num_qualified_clusters": 1
+    },
+    "5": {
+      "total_samples_in_class": 1016,
+      "found_representative": true,
+      "total_checked_samples": 15,
+      "total_qualified_samples": 435,
+      "num_qualified_clusters": 1
+    },
+    "6": {
+      "total_samples_in_class": 2373,
+      "found_representative": true,
+      "total_checked_samples": 15,
+      "total_qualified_samples": 2373,
+      "num_qualified_clusters": 0
+    },
+    "7": {
+      "total_samples_in_class": 716,
+      "found_representative": true,
+      "total_qualified_samples": 716,
+      "note": "no_valid_clusters_use_all"
+    },
+    "8": {
+      "total_samples_in_class": 609,
+      "found_representative": true,
+      "total_qualified_samples": 609,
+      "note": "no_valid_clusters_use_all"
+    },
+    "9": {
+      "total_samples_in_class": 4403,
+      "found_representative": true,
+      "total_checked_samples": 25,
+      "total_qualified_samples": 4403,
+      "num_qualified_clusters": 0
+    }
+  }
+}

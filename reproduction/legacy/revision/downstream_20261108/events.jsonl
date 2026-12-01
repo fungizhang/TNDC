@@ -1,0 +1,110 @@
+{"id": "VBL_cifar10_idn0.4_original_s42_smoke", "event": "start", "pid": 1817389, "gpu": 1, "owner_audit": [{"pid": 1747752, "owner": "wfy", "mib": 3778, "gpu": "GPU-1073184b-63a4-9299-d0bb-e32647894e03"}], "time": 1794068074.9852686}
+{"id": "VBL_cifar10_idn0.4_original_s42_smoke", "event": "complete", "code": 0, "time": 1794068090.1546795}
+{"id": "VBL_cifar10_idn0.4_tndc_s42_smoke", "event": "start", "pid": 1817737, "gpu": 1, "owner_audit": [{"pid": 1747752, "owner": "wfy", "mib": 3778, "gpu": "GPU-1073184b-63a4-9299-d0bb-e32647894e03"}], "time": 1794068090.6130285}
+{"id": "VBL_cifar10_idn0.4_tndc_s42_smoke", "event": "complete", "code": 0, "time": 1794068105.7899327}
+{"id": "VBL_cifar100_idn0.4_original_s42_smoke", "event": "start", "pid": 1818266, "gpu": 1, "owner_audit": [{"pid": 1747752, "owner": "wfy", "mib": 3778, "gpu": "GPU-1073184b-63a4-9299-d0bb-e32647894e03"}], "time": 1794068106.2234852}
+{"id": "VBL_cifar100_idn0.4_original_s42_smoke", "event": "complete", "code": 0, "time": 1794068121.3822336}
+{"id": "VBL_cifar100_idn0.4_tndc_s42_smoke", "event": "start", "pid": 1819115, "gpu": 1, "owner_audit": [{"pid": 1747752, "owner": "wfy", "mib": 3778, "gpu": "GPU-1073184b-63a4-9299-d0bb-e32647894e03"}], "time": 1794068121.8365347}
+{"id": "VBL_cifar100_idn0.4_tndc_s42_smoke", "event": "complete", "code": 0, "time": 1794068137.0312374}
+{"id": "VBL_cifar10_idn0.4_original_s42", "event": "start", "pid": 1819449, "gpu": 1, "owner_audit": [{"pid": 1747752, "owner": "wfy", "mib": 3778, "gpu": "GPU-1073184b-63a4-9299-d0bb-e32647894e03"}], "time": 1794068137.490283}
+{"id": "VBL_cifar10_idn0.4_tndc_s42", "event": "start", "pid": 1822752, "gpu": 3, "owner_audit": [{"pid": 1311432, "owner": "wfy", "mib": 14208, "gpu": "GPU-c252e3d0-d401-4428-bc33-df89f25b6121"}], "time": 1794068259.8378105}
+{"id": "VBL_cifar10_idn0.4_original_s42", "event": "complete", "code": 0, "time": 1794069173.1863358}
+{"id": "VBL_cifar10_idn0.6_original_s42", "event": "start", "pid": 1848334, "gpu": 1, "owner_audit": [{"pid": 1747752, "owner": "wfy", "mib": 3778, "gpu": "GPU-1073184b-63a4-9299-d0bb-e32647894e03"}], "time": 1794069173.5998454}
+{"id": "VBL_cifar10_idn0.4_tndc_s42", "event": "complete", "code": 0, "time": 1794069599.7583704}
+{"id": "VBL_cifar10_idn0.6_tndc_s42", "event": "start", "pid": 1860374, "gpu": 3, "owner_audit": [{"pid": 1311432, "owner": "wfy", "mib": 14208, "gpu": "GPU-c252e3d0-d401-4428-bc33-df89f25b6121"}], "time": 1794069600.0867426}
+{"id": "VBL_cifar10_idn0.6_original_s42", "event": "adopt_existing", "pid": 1848334, "gpu": "GPU-1073184b-63a4-9299-d0bb-e32647894e03", "time": 1794069612.9218895}
+{"id": "VBL_cifar10_idn0.6_tndc_s42", "event": "adopt_existing", "pid": 1860374, "gpu": "GPU-c252e3d0-d401-4428-bc33-df89f25b6121", "time": 1794069612.9223}
+{"id": "VBL_cifar100_idn0.4_original_s42", "event": "start", "pid": 1860649, "gpu": 1, "owner_audit": [{"pid": 1747752, "owner": "wfy", "mib": 3778, "gpu": "GPU-1073184b-63a4-9299-d0bb-e32647894e03"}, {"pid": 1848334, "owner": "zfj", "mib": 852, "gpu": "GPU-1073184b-63a4-9299-d0bb-e32647894e03"}], "time": 1794069613.4508126}
+{"id": "VBL_cifar10_idn0.6_original_s42", "event": "adopt_existing", "pid": 1848334, "gpu": "GPU-1073184b-63a4-9299-d0bb-e32647894e03", "time": 1794069743.134277}
+{"id": "VBL_cifar10_idn0.6_tndc_s42", "event": "adopt_existing", "pid": 1860374, "gpu": "GPU-c252e3d0-d401-4428-bc33-df89f25b6121", "time": 1794069743.1346092}
+{"id": "VBL_cifar100_idn0.4_original_s42", "event": "adopt_existing", "pid": 1860649, "gpu": "GPU-1073184b-63a4-9299-d0bb-e32647894e03", "time": 1794069743.1347756}
+{"id": "VBL_cifar100_idn0.4_tndc_s42", "event": "start", "pid": 1864719, "gpu": 1, "owner_audit": [{"pid": 1747752, "owner": "wfy", "mib": 3778, "gpu": "GPU-1073184b-63a4-9299-d0bb-e32647894e03"}, {"pid": 1848334, "owner": "zfj", "mib": 852, "gpu": "GPU-1073184b-63a4-9299-d0bb-e32647894e03"}, {"pid": 1860649, "owner": "zfj", "mib": 1828, "gpu": "GPU-1073184b-63a4-9299-d0bb-e32647894e03"}], "time": 1794069743.5053492}
+{"id": "VBL_cifar100_idn0.6_original_s42", "event": "start", "pid": 1864729, "gpu": 2, "owner_audit": [{"pid": 1429867, "owner": "qy", "mib": 4450, "gpu": "GPU-b720ec1c-5bc2-9e04-e617-87754ea83064"}, {"pid": 1648248, "owner": "zfj", "mib": 4494, "gpu": "GPU-b720ec1c-5bc2-9e04-e617-87754ea83064"}, {"pid": 1801826, "owner": "wfy", "mib": 3802, "gpu": "GPU-b720ec1c-5bc2-9e04-e617-87754ea83064"}], "time": 1794069743.8298922}
+{"id": "VBL_cifar100_idn0.6_tndc_s42", "event": "start", "pid": 1864772, "gpu": 2, "owner_audit": [{"pid": 1429867, "owner": "qy", "mib": 4450, "gpu": "GPU-b720ec1c-5bc2-9e04-e617-87754ea83064"}, {"pid": 1648248, "owner": "zfj", "mib": 4494, "gpu": "GPU-b720ec1c-5bc2-9e04-e617-87754ea83064"}, {"pid": 1801826, "owner": "wfy", "mib": 3802, "gpu": "GPU-b720ec1c-5bc2-9e04-e617-87754ea83064"}], "time": 1794069744.1894817}
+{"id": "VBL_cifar10_idn0.6_original_s42", "event": "complete", "code": 0, "time": 1794070840.9260924}
+{"id": "DSS_Food101_idn0.4_original_s42_smoke", "event": "start", "pid": 1892776, "gpu": 1, "owner_audit": [{"pid": 1747752, "owner": "wfy", "mib": 3778, "gpu": "GPU-1073184b-63a4-9299-d0bb-e32647894e03"}, {"pid": 1860649, "owner": "zfj", "mib": 1828, "gpu": "GPU-1073184b-63a4-9299-d0bb-e32647894e03"}, {"pid": 1864719, "owner": "zfj", "mib": 1828, "gpu": "GPU-1073184b-63a4-9299-d0bb-e32647894e03"}], "time": 1794070841.3087544}
+{"id": "DSS_Food101_idn0.4_original_s42_smoke", "event": "complete", "code": 0, "time": 1794070871.6837683}
+{"id": "DSS_Food101_idn0.4_tndc_s42_smoke", "event": "start", "pid": 1893501, "gpu": 1, "owner_audit": [{"pid": 1747752, "owner": "wfy", "mib": 3778, "gpu": "GPU-1073184b-63a4-9299-d0bb-e32647894e03"}, {"pid": 1860649, "owner": "zfj", "mib": 1828, "gpu": "GPU-1073184b-63a4-9299-d0bb-e32647894e03"}, {"pid": 1864719, "owner": "zfj", "mib": 1828, "gpu": "GPU-1073184b-63a4-9299-d0bb-e32647894e03"}], "time": 1794070871.9874175}
+{"id": "DSS_Food101_idn0.4_tndc_s42_smoke", "event": "complete", "code": 0, "time": 1794070902.3583715}
+{"id": "DSS_Food101_idn0.4_original_s42", "event": "start", "pid": 1894591, "gpu": 1, "owner_audit": [{"pid": 1747752, "owner": "wfy", "mib": 3778, "gpu": "GPU-1073184b-63a4-9299-d0bb-e32647894e03"}, {"pid": 1860649, "owner": "zfj", "mib": 1828, "gpu": "GPU-1073184b-63a4-9299-d0bb-e32647894e03"}, {"pid": 1864719, "owner": "zfj", "mib": 1828, "gpu": "GPU-1073184b-63a4-9299-d0bb-e32647894e03"}], "time": 1794070902.6572158}
+{"id": "VBL_cifar10_idn0.6_tndc_s42", "event": "complete", "code": 0, "time": 1794070932.9782295}
+{"id": "DSS_Food101_idn0.4_tndc_s42", "event": "start", "pid": 1895028, "gpu": 3, "owner_audit": [{"pid": 1311432, "owner": "wfy", "mib": 14208, "gpu": "GPU-c252e3d0-d401-4428-bc33-df89f25b6121"}], "time": 1794070933.4145892}
+{"id": "DSS_Food101_idn0.4_tndc_s42", "event": "complete", "code": 0, "time": 1794073189.7345078}
+{"id": "DSS_Food101_idn0.6_original_s42", "event": "start", "pid": 1950213, "gpu": 3, "owner_audit": [{"pid": 1311432, "owner": "wfy", "mib": 14208, "gpu": "GPU-c252e3d0-d401-4428-bc33-df89f25b6121"}], "time": 1794073190.1912737}
+{"id": "DSS_Food101_idn0.4_original_s42", "event": "complete", "code": 0, "time": 1794073693.9416347}
+{"id": "DSS_Food101_idn0.6_tndc_s42", "event": "start", "pid": 1961991, "gpu": 1, "owner_audit": [{"pid": 1860649, "owner": "zfj", "mib": 1828, "gpu": "GPU-1073184b-63a4-9299-d0bb-e32647894e03"}, {"pid": 1864719, "owner": "zfj", "mib": 1828, "gpu": "GPU-1073184b-63a4-9299-d0bb-e32647894e03"}], "time": 1794073694.4487104}
+{"id": "DSS_Food101_idn0.6_original_s42", "event": "complete", "code": 0, "time": 1794075374.423144}
+{"id": "DSS_UCF101_idn0.4_original_s42", "event": "start", "pid": 2002682, "gpu": 3, "owner_audit": [{"pid": 1311432, "owner": "wfy", "mib": 14208, "gpu": "GPU-c252e3d0-d401-4428-bc33-df89f25b6121"}], "time": 1794075374.8309913}
+{"id": "DSS_Food101_idn0.6_tndc_s42", "event": "complete", "code": 0, "time": 1794076306.0459614}
+{"id": "DSS_UCF101_idn0.4_tndc_s42", "event": "start", "pid": 2025884, "gpu": 1, "owner_audit": [{"pid": 1860649, "owner": "zfj", "mib": 1828, "gpu": "GPU-1073184b-63a4-9299-d0bb-e32647894e03"}, {"pid": 1864719, "owner": "zfj", "mib": 1828, "gpu": "GPU-1073184b-63a4-9299-d0bb-e32647894e03"}], "time": 1794076306.4989936}
+{"id": "DSS_UCF101_idn0.4_original_s42", "event": "complete", "code": 0, "time": 1794076398.046149}
+{"id": "DSS_UCF101_idn0.6_original_s42", "event": "start", "pid": 2027969, "gpu": 3, "owner_audit": [{"pid": 1311432, "owner": "wfy", "mib": 14208, "gpu": "GPU-c252e3d0-d401-4428-bc33-df89f25b6121"}], "time": 1794076398.4916964}
+{"id": "DSS_UCF101_idn0.6_original_s42", "event": "complete", "code": 0, "time": 1794077406.5113509}
+{"id": "DSS_UCF101_idn0.6_tndc_s42", "event": "start", "pid": 2054066, "gpu": 3, "owner_audit": [{"pid": 1311432, "owner": "wfy", "mib": 14208, "gpu": "GPU-c252e3d0-d401-4428-bc33-df89f25b6121"}], "time": 1794077406.9433124}
+{"id": "DSS_UCF101_idn0.4_tndc_s42", "event": "complete", "code": 0, "time": 1794077651.336462}
+{"id": "DSS_UCF101_idn0.6_tndc_s42", "event": "complete", "code": 0, "time": 1794078414.8126245}
+{"id": "VBL_cifar100_idn0.4_original_s42", "event": "complete", "code": 0, "time": 1794081740.4724991}
+{"id": "VBL_cifar100_idn0.4_tndc_s42", "event": "complete", "code": 0, "time": 1794081831.9259782}
+{"id": "VBL_cifar100_idn0.6_original_s42", "event": "complete", "code": 0, "time": 1794091631.8491018}
+{"id": "VBL_cifar100_idn0.6_tndc_s42", "event": "complete", "code": 0, "time": 1794091647.0942276}
+{"id": "FINE_cifar10_idn0.4_original_s42_smoke", "event": "start", "pid": 3169343, "gpu": 1, "owner_audit": [], "time": 1794119677.1751075}
+{"id": "FINE_cifar10_idn0.4_tndc_s42_smoke", "event": "start", "pid": 3169372, "gpu": 1, "owner_audit": [], "time": 1794119677.515369}
+{"id": "FINE_cifar100_idn0.4_original_s42_smoke", "event": "start", "pid": 3169382, "gpu": 1, "owner_audit": [], "time": 1794119677.8407443}
+{"id": "FINE_cifar100_idn0.4_tndc_s42_smoke", "event": "start", "pid": 3169399, "gpu": 1, "owner_audit": [], "time": 1794119678.1650624}
+{"id": "FINE_cifar10_idn0.4_original_s42_smoke", "event": "complete", "code": 0, "time": 1794119693.356044}
+{"id": "FINE_cifar10_idn0.4_tndc_s42_smoke", "event": "complete", "code": 0, "time": 1794119693.356211}
+{"id": "FINE_cifar100_idn0.4_original_s42_smoke", "event": "complete", "code": 0, "time": 1794119693.3563197}
+{"id": "FINE_cifar100_idn0.4_tndc_s42_smoke", "event": "complete", "code": 0, "time": 1794119693.3564172}
+{"id": "FINE_cifar10_idn0.4_original_s42", "event": "start", "pid": 3170038, "gpu": 1, "owner_audit": [], "time": 1794119693.695779}
+{"id": "FINE_cifar10_idn0.4_tndc_s42", "event": "start", "pid": 3170052, "gpu": 1, "owner_audit": [], "time": 1794119694.0612102}
+{"id": "FINE_cifar10_idn0.6_original_s42", "event": "start", "pid": 3170068, "gpu": 1, "owner_audit": [], "time": 1794119694.3732593}
+{"id": "FINE_cifar10_idn0.6_tndc_s42", "event": "start", "pid": 3170078, "gpu": 1, "owner_audit": [], "time": 1794119694.687558}
+{"id": "FINE_cifar100_idn0.4_original_s42", "event": "start", "pid": 3170092, "gpu": 2, "owner_audit": [{"pid": 1429867, "owner": "qy", "mib": 4450, "gpu": "GPU-b720ec1c-5bc2-9e04-e617-87754ea83064"}, {"pid": 3167371, "owner": "qy", "mib": 1238, "gpu": "GPU-b720ec1c-5bc2-9e04-e617-87754ea83064"}], "time": 1794119695.0136135}
+{"id": "FINE_cifar100_idn0.4_tndc_s42", "event": "start", "pid": 3170108, "gpu": 2, "owner_audit": [{"pid": 1429867, "owner": "qy", "mib": 4450, "gpu": "GPU-b720ec1c-5bc2-9e04-e617-87754ea83064"}, {"pid": 3167371, "owner": "qy", "mib": 1238, "gpu": "GPU-b720ec1c-5bc2-9e04-e617-87754ea83064"}], "time": 1794119695.3751488}
+{"id": "FINE_cifar100_idn0.6_original_s42", "event": "start", "pid": 3170118, "gpu": 2, "owner_audit": [{"pid": 1429867, "owner": "qy", "mib": 4450, "gpu": "GPU-b720ec1c-5bc2-9e04-e617-87754ea83064"}, {"pid": 3167371, "owner": "qy", "mib": 1238, "gpu": "GPU-b720ec1c-5bc2-9e04-e617-87754ea83064"}], "time": 1794119695.6458678}
+{"id": "FINE_cifar100_idn0.6_tndc_s42", "event": "start", "pid": 3170129, "gpu": 3, "owner_audit": [{"pid": 2552375, "owner": "qy", "mib": 4450, "gpu": "GPU-c252e3d0-d401-4428-bc33-df89f25b6121"}], "time": 1794119695.9666896}
+{"id": "VBL_Food101_idn0.4_original_s42_smoke", "event": "start", "pid": 3170507, "gpu": 3, "owner_audit": [{"pid": 2552375, "owner": "qy", "mib": 4450, "gpu": "GPU-c252e3d0-d401-4428-bc33-df89f25b6121"}, {"pid": 3170129, "owner": "zfj", "mib": 828, "gpu": "GPU-c252e3d0-d401-4428-bc33-df89f25b6121"}], "time": 1794119711.750195}
+{"id": "VBL_Food101_idn0.4_original_s42_smoke", "event": "complete", "code": 0, "time": 1794119726.9264348}
+{"id": "VBL_Food101_idn0.4_tndc_s42_smoke", "event": "start", "pid": 3171607, "gpu": 3, "owner_audit": [{"pid": 2552375, "owner": "qy", "mib": 4450, "gpu": "GPU-c252e3d0-d401-4428-bc33-df89f25b6121"}, {"pid": 3170129, "owner": "zfj", "mib": 832, "gpu": "GPU-c252e3d0-d401-4428-bc33-df89f25b6121"}], "time": 1794119727.3988063}
+{"id": "VBL_Food101_idn0.4_tndc_s42_smoke", "event": "complete", "code": 0, "time": 1794119742.638153}
+{"id": "VBL_Food101_idn0.4_original_s42", "event": "start", "pid": 3172113, "gpu": 3, "owner_audit": [{"pid": 2552375, "owner": "qy", "mib": 4450, "gpu": "GPU-c252e3d0-d401-4428-bc33-df89f25b6121"}, {"pid": 3170129, "owner": "zfj", "mib": 832, "gpu": "GPU-c252e3d0-d401-4428-bc33-df89f25b6121"}], "time": 1794119743.1174264}
+{"id": "VBL_Food101_idn0.4_original_s42", "event": "complete", "code": 0, "time": 1794122478.6279497}
+{"id": "DSS_OxfordPets_idn0.4_original_s42", "event": "start", "pid": 3273527, "gpu": 2, "owner_audit": [{"pid": 3170092, "owner": "zfj", "mib": 1006, "gpu": "GPU-b720ec1c-5bc2-9e04-e617-87754ea83064"}, {"pid": 3170108, "owner": "zfj", "mib": 1006, "gpu": "GPU-b720ec1c-5bc2-9e04-e617-87754ea83064"}, {"pid": 3170118, "owner": "zfj", "mib": 1006, "gpu": "GPU-b720ec1c-5bc2-9e04-e617-87754ea83064"}], "time": 1794122479.1192122}
+{"id": "DSS_OxfordPets_idn0.4_original_s42", "event": "complete", "code": 0, "time": 1794123334.063556}
+{"id": "DSS_OxfordPets_idn0.4_tndc_s42", "event": "start", "pid": 3301041, "gpu": 2, "owner_audit": [{"pid": 3170092, "owner": "zfj", "mib": 1006, "gpu": "GPU-b720ec1c-5bc2-9e04-e617-87754ea83064"}, {"pid": 3170108, "owner": "zfj", "mib": 1006, "gpu": "GPU-b720ec1c-5bc2-9e04-e617-87754ea83064"}, {"pid": 3170118, "owner": "zfj", "mib": 1006, "gpu": "GPU-b720ec1c-5bc2-9e04-e617-87754ea83064"}], "time": 1794123334.4509404}
+{"id": "DSS_OxfordPets_idn0.4_tndc_s42", "event": "complete", "code": 0, "time": 1794124189.2660987}
+{"id": "DSS_OxfordPets_idn0.6_original_s42", "event": "start", "pid": 3332544, "gpu": 2, "owner_audit": [{"pid": 3170092, "owner": "zfj", "mib": 1006, "gpu": "GPU-b720ec1c-5bc2-9e04-e617-87754ea83064"}, {"pid": 3170108, "owner": "zfj", "mib": 1006, "gpu": "GPU-b720ec1c-5bc2-9e04-e617-87754ea83064"}, {"pid": 3170118, "owner": "zfj", "mib": 1006, "gpu": "GPU-b720ec1c-5bc2-9e04-e617-87754ea83064"}], "time": 1794124189.681188}
+{"id": "DSS_OxfordPets_idn0.6_original_s42", "event": "complete", "code": 0, "time": 1794125059.6541338}
+{"id": "DSS_OxfordPets_idn0.6_tndc_s42", "event": "start", "pid": 3369385, "gpu": 2, "owner_audit": [{"pid": 3170092, "owner": "zfj", "mib": 1006, "gpu": "GPU-b720ec1c-5bc2-9e04-e617-87754ea83064"}, {"pid": 3170108, "owner": "zfj", "mib": 1006, "gpu": "GPU-b720ec1c-5bc2-9e04-e617-87754ea83064"}, {"pid": 3170118, "owner": "zfj", "mib": 1006, "gpu": "GPU-b720ec1c-5bc2-9e04-e617-87754ea83064"}], "time": 1794125060.1272588}
+{"id": "DSS_OxfordPets_idn0.6_tndc_s42", "event": "complete", "code": 0, "time": 1794125931.0269225}
+{"id": "VBL_OxfordPets_idn0.4_original_s42", "event": "start", "pid": 3403201, "gpu": 2, "owner_audit": [{"pid": 3170092, "owner": "zfj", "mib": 1006, "gpu": "GPU-b720ec1c-5bc2-9e04-e617-87754ea83064"}, {"pid": 3170108, "owner": "zfj", "mib": 1006, "gpu": "GPU-b720ec1c-5bc2-9e04-e617-87754ea83064"}, {"pid": 3170118, "owner": "zfj", "mib": 1006, "gpu": "GPU-b720ec1c-5bc2-9e04-e617-87754ea83064"}], "time": 1794125931.4986186}
+{"id": "VBL_OxfordPets_idn0.4_original_s42", "event": "complete", "code": 0, "time": 1794126833.4457383}
+{"id": "VBL_OxfordPets_idn0.4_tndc_s42", "event": "start", "pid": 3438111, "gpu": 2, "owner_audit": [{"pid": 3170092, "owner": "zfj", "mib": 1006, "gpu": "GPU-b720ec1c-5bc2-9e04-e617-87754ea83064"}, {"pid": 3170108, "owner": "zfj", "mib": 1006, "gpu": "GPU-b720ec1c-5bc2-9e04-e617-87754ea83064"}, {"pid": 3170118, "owner": "zfj", "mib": 1006, "gpu": "GPU-b720ec1c-5bc2-9e04-e617-87754ea83064"}], "time": 1794126833.945306}
+{"id": "VBL_OxfordPets_idn0.4_tndc_s42", "event": "complete", "code": 0, "time": 1794127735.466388}
+{"id": "VBL_OxfordPets_idn0.6_original_s42", "event": "start", "pid": 3472767, "gpu": 2, "owner_audit": [{"pid": 3170092, "owner": "zfj", "mib": 1006, "gpu": "GPU-b720ec1c-5bc2-9e04-e617-87754ea83064"}, {"pid": 3170108, "owner": "zfj", "mib": 1006, "gpu": "GPU-b720ec1c-5bc2-9e04-e617-87754ea83064"}, {"pid": 3170118, "owner": "zfj", "mib": 1006, "gpu": "GPU-b720ec1c-5bc2-9e04-e617-87754ea83064"}], "time": 1794127735.9921443}
+{"id": "FINE_cifar10_idn0.4_original_s42", "event": "complete", "code": 0, "time": 1794127888.945769}
+{"id": "VBL_OxfordPets_idn0.6_tndc_s42", "event": "start", "pid": 3478464, "gpu": 1, "owner_audit": [{"pid": 3170052, "owner": "zfj", "mib": 1006, "gpu": "GPU-1073184b-63a4-9299-d0bb-e32647894e03"}, {"pid": 3170068, "owner": "zfj", "mib": 1006, "gpu": "GPU-1073184b-63a4-9299-d0bb-e32647894e03"}, {"pid": 3170078, "owner": "zfj", "mib": 1006, "gpu": "GPU-1073184b-63a4-9299-d0bb-e32647894e03"}], "time": 1794127889.3862226}
+{"id": "FINE_cifar10_idn0.4_tndc_s42", "event": "complete", "code": 0, "time": 1794127904.6489706}
+{"id": "FINE_cifar10_idn0.6_tndc_s42", "event": "complete", "code": 0, "time": 1794127919.9834697}
+{"id": "VBL_Food101_idn0.4_tndc_s42", "event": "start", "pid": 3479241, "gpu": 1, "owner_audit": [{"pid": 3170068, "owner": "zfj", "mib": 1006, "gpu": "GPU-1073184b-63a4-9299-d0bb-e32647894e03"}, {"pid": 3478464, "owner": "zfj", "mib": 1726, "gpu": "GPU-1073184b-63a4-9299-d0bb-e32647894e03"}], "time": 1794127920.4729903}
+{"id": "FINE_cifar100_idn0.4_tndc_s42", "event": "complete", "code": 0, "time": 1794128012.1356642}
+{"id": "VBL_Food101_idn0.6_original_s42", "event": "start", "pid": 3482562, "gpu": 3, "owner_audit": [{"pid": 2552375, "owner": "qy", "mib": 4450, "gpu": "GPU-c252e3d0-d401-4428-bc33-df89f25b6121"}, {"pid": 3170129, "owner": "zfj", "mib": 1006, "gpu": "GPU-c252e3d0-d401-4428-bc33-df89f25b6121"}], "time": 1794128012.617915}
+{"id": "FINE_cifar100_idn0.4_original_s42", "event": "complete", "code": 0, "time": 1794128027.8353393}
+{"id": "FINE_cifar100_idn0.6_original_s42", "event": "complete", "code": 0, "time": 1794128027.8358047}
+{"id": "VBL_Food101_idn0.6_tndc_s42", "event": "start", "pid": 3484329, "gpu": 2, "owner_audit": [{"pid": 3472767, "owner": "zfj", "mib": 1726, "gpu": "GPU-b720ec1c-5bc2-9e04-e617-87754ea83064"}], "time": 1794128028.3147874}
+{"id": "FINE_cifar10_idn0.6_original_s42", "event": "complete", "code": 0, "time": 1794128043.520262}
+{"id": "VBL_UCF101_idn0.4_original_s42", "event": "start", "pid": 3484671, "gpu": 1, "owner_audit": [{"pid": 3478464, "owner": "zfj", "mib": 1726, "gpu": "GPU-1073184b-63a4-9299-d0bb-e32647894e03"}, {"pid": 3479241, "owner": "zfj", "mib": 1726, "gpu": "GPU-1073184b-63a4-9299-d0bb-e32647894e03"}], "time": 1794128043.9843404}
+{"id": "FINE_cifar100_idn0.6_tndc_s42", "event": "complete", "code": 0, "time": 1794128427.2390397}
+{"id": "VBL_OxfordPets_idn0.6_original_s42", "event": "complete", "code": 0, "time": 1794128625.8646905}
+{"id": "VBL_UCF101_idn0.4_tndc_s42", "event": "start", "pid": 3505796, "gpu": 2, "owner_audit": [{"pid": 3484329, "owner": "zfj", "mib": 1726, "gpu": "GPU-b720ec1c-5bc2-9e04-e617-87754ea83064"}], "time": 1794128626.337874}
+{"id": "VBL_OxfordPets_idn0.6_tndc_s42", "event": "complete", "code": 0, "time": 1794128824.789226}
+{"id": "VBL_UCF101_idn0.6_original_s42", "event": "start", "pid": 3512193, "gpu": 1, "owner_audit": [{"pid": 3479241, "owner": "zfj", "mib": 1726, "gpu": "GPU-1073184b-63a4-9299-d0bb-e32647894e03"}, {"pid": 3484671, "owner": "zfj", "mib": 1728, "gpu": "GPU-1073184b-63a4-9299-d0bb-e32647894e03"}], "time": 1794128825.259497}
+{"id": "VBL_UCF101_idn0.4_original_s42", "event": "complete", "code": 0, "time": 1794129206.6636844}
+{"id": "VBL_UCF101_idn0.6_tndc_s42", "event": "start", "pid": 3525897, "gpu": 2, "owner_audit": [{"pid": 3484329, "owner": "zfj", "mib": 1726, "gpu": "GPU-b720ec1c-5bc2-9e04-e617-87754ea83064"}, {"pid": 3505796, "owner": "zfj", "mib": 1728, "gpu": "GPU-b720ec1c-5bc2-9e04-e617-87754ea83064"}], "time": 1794129207.0982049}
+{"id": "VBL_UCF101_idn0.4_tndc_s42", "event": "complete", "code": 0, "time": 1794129679.9909532}
+{"id": "VBL_UCF101_idn0.6_original_s42", "event": "complete", "code": 0, "time": 1794129878.4063501}
+{"id": "VBL_Food101_idn0.4_tndc_s42", "event": "complete", "code": 0, "time": 1794130122.51266}
+{"id": "VBL_Food101_idn0.6_tndc_s42", "event": "complete", "code": 0, "time": 1794130183.4921615}
+{"id": "VBL_UCF101_idn0.6_tndc_s42", "event": "complete", "code": 0, "time": 1794130274.8744442}
+{"id": "VBL_Food101_idn0.6_original_s42", "event": "complete", "code": 0, "time": 1794130366.3049164}
+{"event": "all_complete", "time": 1794130366.5500858}

@@ -1,0 +1,14 @@
+{
+  "dataset": "mini-WebVision",
+  "n_samples": 65944,
+  "batch_size": 64,
+  "k_knn": 50,
+  "n_class": 50,
+  "feature_loading_s": 0.631926789006684,
+  "one_pass_total_s": 20.4226241389988,
+  "one_pass_total_min": 0.3403770689833133,
+  "avg_per_batch_ms": 19.784224024616094,
+  "samples_per_sec": 3228.9680087719053,
+  "projected_80epoch_total_s": 1633.809931119904,
+  "projected_80epoch_total_min": 27.230165518665064
+}

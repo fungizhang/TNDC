@@ -1,0 +1,12 @@
+{
+  "seed": 42,
+  "ratios": [
+    0.5,
+    0.9
+  ],
+  "baseline_all6_exact_replay": true,
+  "change": "Filter each previously saved prototype support set by clean_label==target_class; no resampling or refill",
+  "fixed": "Features, cluster assignments, accepted clusters, support candidate identities, single mean prototype and correction rule unchanged",
+  "fallback": "For classes with no MLLM-accepted cluster, filter the SAME original fallback pool by truth; explicitly flagged in diagnostics. No external samples added. Oracle acceptance arms do not use this fallback if all classes have accepted support.",
+  "limitation": "Ground truth used to construct prototypes on the evaluated subset; diagnostic only, not independent test or deployable method. Support count decreases, so purity and support size effects cannot be separated."
+}

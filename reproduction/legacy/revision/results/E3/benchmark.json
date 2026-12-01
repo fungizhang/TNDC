@@ -1,0 +1,78 @@
+{
+  "status": "complete",
+  "purpose": "cost measurement only; no accuracy conclusion",
+  "timings": {
+    "warmup_batch64_one_network": {
+      "mean": 0.1278362709718446,
+      "median": 0.1278419157024473,
+      "p90": 0.12816545101813973
+    },
+    "train_batch32_one_network": {
+      "mean": 0.26942699956707655,
+      "median": 0.2679883185774088,
+      "p90": 0.2741669368930161
+    },
+    "eval_batch64_one_network": {
+      "mean": 0.04301402311151226,
+      "median": 0.04227229347452521,
+      "p90": 0.04463715739548207
+    }
+  },
+  "scenarios": [
+    {
+      "labeled_fraction": 0.4,
+      "one_condition_hours": 43.32588050919758,
+      "pair_serial_hours": 86.65176101839516,
+      "pair_parallel_wall_hours": 43.32588050919758,
+      "pair_serial_with_25pct_margin": 108.31470127299396
+    },
+    {
+      "labeled_fraction": 0.6,
+      "one_condition_hours": 58.29404715181295,
+      "pair_serial_hours": 116.5880943036259,
+      "pair_parallel_wall_hours": 58.29404715181295,
+      "pair_serial_with_25pct_margin": 145.73511787953237
+    },
+    {
+      "labeled_fraction": 0.8,
+      "one_condition_hours": 73.2622137944283,
+      "pair_serial_hours": 146.5244275888566,
+      "pair_parallel_wall_hours": 73.2622137944283,
+      "pair_serial_with_25pct_margin": 183.15553448607076
+    },
+    {
+      "labeled_fraction": 1.0,
+      "one_condition_hours": 88.23038043704368,
+      "pair_serial_hours": 176.46076087408736,
+      "pair_parallel_wall_hours": 88.23038043704368,
+      "pair_serial_with_25pct_margin": 220.5759510926092
+    }
+  ],
+  "peak_memory_gib": 7.719802379608154,
+  "guard": {
+    "time": 1791874806.5351365,
+    "task": "E3_benchmark",
+    "selected": [
+      "2",
+      "GPU-b720ec1c-5bc2-9e04-e617-87754ea83064",
+      "NVIDIA GeForce RTX 3090",
+      "24576",
+      "1",
+      "0"
+    ],
+    "processes": [
+      {
+        "uuid": "GPU-de0352ae-7135-088c-2e1e-acd34161496b",
+        "pid": 1112603,
+        "owner": "gxd",
+        "memory": "1932"
+      }
+    ],
+    "own_pid": 1129019,
+    "own_uid": 1010,
+    "all_gpu": "0, GPU-de0352ae-7135-088c-2e1e-acd34161496b, NVIDIA GeForce RTX 3090, 24576, 1942, 42\n1, GPU-1073184b-63a4-9299-d0bb-e32647894e03, NVIDIA GeForce RTX 3090, 24576, 1, 0\n2, GPU-b720ec1c-5bc2-9e04-e617-87754ea83064, NVIDIA GeForce RTX 3090, 24576, 1, 0\n3, GPU-c252e3d0-d401-4428-bc33-df89f25b6121, NVIDIA GeForce RTX 3090, 24576, 1, 0\n4, GPU-4511805d-675b-ea40-1d0a-5266fb1bacf3, NVIDIA GeForce RTX 3090, 24576, 1, 0\n5, GPU-5968c00e-9cb0-1cc2-7cf1-026fa27d00ab, NVIDIA GeForce RTX 3090, 24576, 1, 0\n6, GPU-5d83d08b-5be6-3b5d-80c5-f48b2ad79f19, NVIDIA GeForce RTX 3090, 24576, 1, 0\n7, GPU-9b3736f2-9399-3217-b7a4-5cdecba1dbcc, NVIDIA GeForce RTX 3090, 24576, 1, 0\n"
+  },
+  "protocol": "Original train and warmup functions, ResNet50, FP32, batch 32, warmup batch64; full training pool and two nets; 5 warmup +16 training epochs; evaluation per epoch. Costs exclude some validation, GMM, and checkpoint overhead; 25 percent margin reported.",
+  "weights": "/home/zfj/.cache/torch/hub/checkpoints/resnet50-0676ba61.pth",
+  "torch": "2.11.0+cu130"
+}

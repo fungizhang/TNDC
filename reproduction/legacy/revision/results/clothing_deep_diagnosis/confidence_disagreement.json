@@ -1,0 +1,41 @@
+{
+  "vote_analysis": [
+    {
+      "votes": 1,
+      "disagreements": 136,
+      "new_label_correct": 14,
+      "original_label_correct": 76,
+      "both_wrong": 46
+    },
+    {
+      "votes": 2,
+      "disagreements": 2051,
+      "new_label_correct": 491,
+      "original_label_correct": 983,
+      "both_wrong": 577
+    },
+    {
+      "votes": 3,
+      "disagreements": 3390,
+      "new_label_correct": 1486,
+      "original_label_correct": 1269,
+      "both_wrong": 635
+    },
+    {
+      "votes": 4,
+      "disagreements": 2474,
+      "new_label_correct": 1608,
+      "original_label_correct": 570,
+      "both_wrong": 296
+    },
+    {
+      "votes": 5,
+      "disagreements": 2347,
+      "new_label_correct": 1990,
+      "original_label_correct": 261,
+      "both_wrong": 96
+    }
+  ],
+  "all15_agree_wrong_on_original_clean": 29,
+  "fraction_damaged_with_at_most_3votes": 0.7369420702754036
+}

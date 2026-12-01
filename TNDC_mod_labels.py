@@ -1,3 +1,9 @@
+"""Legacy ORACLE diagnostic: cluster decisions use ground-truth labels.
+
+This is not the MLLM-assisted TNDC reproduction entry point. Use
+TNDC_mod_labels_mllm.py for the paper method; retain this script only for
+historical oracle analyses. Historical paths below are not portable.
+"""
 import os
 import torch
 import numpy as np

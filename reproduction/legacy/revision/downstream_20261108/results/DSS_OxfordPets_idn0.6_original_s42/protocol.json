@@ -1,0 +1,38 @@
+{
+  "method": "DSS",
+  "dataset": "OxfordPets",
+  "rate": 0.6,
+  "condition": "original",
+  "seed": 42,
+  "n_train": 3680,
+  "n_test": 3669,
+  "classes": 37,
+  "epochs": 50,
+  "warmup": 10,
+  "batch_size": 32,
+  "lr": 0.01,
+  "l1": 0.0,
+  "l2": 0.001,
+  "precision": "float32",
+  "source": {
+    "author": "https://github.com/Aliinton/DSS",
+    "selector_sha256": "a35336b14c4f3c5c2fdb947bc018a3bd6a315e9be7e6964d2d6ee49f50d7cb2d",
+    "variant": "BASE + MDA + CCS, unchanged author selector",
+    "pretrained_weight_sha256": "f37072fd47e89c5e827621c5baffa7500819f7896bbacec160b1a16c560e07ec",
+    "config": "New-domain extension: ResNet18 pretrained, 224 input, 50 epochs, 10 warmup, lr .01, milestone30; selector defaults preserved."
+  },
+  "inputs": {
+    "train_manifest": "/home/zfj/projects/paper1/TNDC-main/revision4_20261013/results/E6/E6_OxfordPets_0.6/manifest.json",
+    "train_manifest_sha256": "741838c655564d79872ffca39c474240adc8cb1105a782f5a4a7a03e248fc1fb",
+    "noisy_sha256": "45a1105e270a058fcbeb64ca8c394d13a1ba9974b38283daba082765ad91a9ba",
+    "corrected_sha256": "2b1cbf2de2446378acffad718849c0aa3af392c3b4eda134c889d8ea483927ab",
+    "test_manifest_sha256": "d8662d090410deb6ad0135fdf979005222f6f17f9ea87326119cd7bc4987f4e5",
+    "split": "timm/oxford-iiit-pet official test, 3669 images; existing official train 3680 preserved; encoded train/test hashes disjoint."
+  },
+  "initial_weights_sha256": "96e6b5a01b1be4efacc483ab9e07ca9d89d87966da719e1926e5a3024f118843",
+  "runner_sha256": "47f151cd91ce7fdcda3cc50fa34913a292f4fc5c22048ebf2b886777f8894636",
+  "primary_metric": "Final test top1 for VBL, last10 test top1 mean for DSS/FINE; report both final and last10 for all",
+  "test_policy": "Fixed independent test set; never used to select epoch, tune settings, construct prototypes or correct labels.",
+  "scope": "Downstream classification, retain all training images; labels only replaced; no additional open-set deletion",
+  "smoke": false
+}

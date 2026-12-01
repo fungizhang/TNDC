@@ -1,0 +1,208 @@
+{
+  "status": "complete",
+  "elapsed_seconds": 64.74388790130615,
+  "groups": [
+    {
+      "method": "Original",
+      "group": "all",
+      "n": 16200,
+      "before_accuracy": 0.5995061728395061,
+      "after_accuracy": 0.5995061728395061,
+      "changed": 0,
+      "correct_to_wrong": 0,
+      "wrong_to_correct": 0,
+      "wrong_to_wrong": 0
+    },
+    {
+      "method": "Original",
+      "group": "NDC",
+      "n": 0,
+      "before_accuracy": null,
+      "after_accuracy": null,
+      "changed": 0,
+      "correct_to_wrong": 0,
+      "wrong_to_correct": 0,
+      "wrong_to_wrong": 0
+    },
+    {
+      "method": "Original",
+      "group": "non_NDC",
+      "n": 16200,
+      "before_accuracy": 0.5995061728395061,
+      "after_accuracy": 0.5995061728395061,
+      "changed": 0,
+      "correct_to_wrong": 0,
+      "wrong_to_correct": 0,
+      "wrong_to_wrong": 0
+    },
+    {
+      "method": "TNDC",
+      "group": "all",
+      "n": 16200,
+      "before_accuracy": 0.5995061728395061,
+      "after_accuracy": 0.7179012345679012,
+      "changed": 7770,
+      "correct_to_wrong": 2333,
+      "wrong_to_correct": 4251,
+      "wrong_to_wrong": 1186,
+      "retained_n": 15390,
+      "retained_accuracy": 0.7303443794671864
+    },
+    {
+      "method": "TNDC",
+      "group": "NDC",
+      "n": 0,
+      "before_accuracy": null,
+      "after_accuracy": null,
+      "changed": 0,
+      "correct_to_wrong": 0,
+      "wrong_to_correct": 0,
+      "wrong_to_wrong": 0,
+      "retained_n": 0,
+      "retained_accuracy": null
+    },
+    {
+      "method": "TNDC",
+      "group": "non_NDC",
+      "n": 16200,
+      "before_accuracy": 0.5995061728395061,
+      "after_accuracy": 0.7179012345679012,
+      "changed": 7770,
+      "correct_to_wrong": 2333,
+      "wrong_to_correct": 4251,
+      "wrong_to_wrong": 1186,
+      "retained_n": 15390,
+      "retained_accuracy": 0.7303443794671864
+    }
+  ],
+  "audit": {
+    "samples": 16200,
+    "noise_rate": 0.4004938271604938,
+    "ndc_ids": [],
+    "ndc_samples": 0,
+    "transition_counts_observed_by_true": [
+      [
+        1085,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        42
+      ],
+      [
+        0,
+        1091,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1072,
+        586,
+        0,
+        0,
+        0,
+        24,
+        20,
+        511
+      ],
+      [
+        0,
+        0,
+        0,
+        914,
+        0,
+        0,
+        590,
+        0,
+        0,
+        0
+      ],
+      [
+        715,
+        0,
+        0,
+        0,
+        904,
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      [
+        0,
+        0,
+        158,
+        0,
+        0,
+        729,
+        0,
+        0,
+        0,
+        165
+      ],
+      [
+        0,
+        709,
+        0,
+        0,
+        0,
+        471,
+        898,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        11,
+        1053,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        885,
+        0
+      ],
+      [
+        0,
+        0,
+        570,
+        0,
+        596,
+        0,
+        0,
+        723,
+        592,
+        1081
+      ]
+    ]
+  },
+  "mllm_errors": [],
+  "smoke": false
+}

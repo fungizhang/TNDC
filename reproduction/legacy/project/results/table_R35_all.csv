@@ -1,0 +1,8 @@
+variant,description,json_file,full_acc,ndc_acc,non_ndc_acc,n_changed_total,n_changed_ndc,gain_over_C_ndc
+baseline,baseline,tndc_outputs/dino_mod_labels_cifar100_idn_0.6_seed42_R11_D.json,84.4380,82.4763,85.4677,28818,11525,
+metric_cosine,metric_cosine,tndc_outputs/dino_mod_labels_cifar100_idn_0.6_seed42_R35a_metric_cosine.json,85.1920,83.6209,86.0167,28690,11473,
+metric_euclidean,metric_euclidean,tndc_outputs/dino_mod_labels_cifar100_idn_0.6_seed42_R35a_metric_euclidean.json,82.6060,80.5125,83.7049,29113,11699,
+mcs3,mcs3,tndc_outputs/dino_mod_labels_cifar100_idn_0.6_seed42_R35b_mcs_3.json,83.7320,81.9185,84.6839,28930,11598,
+mcs10,mcs10,tndc_outputs/dino_mod_labels_cifar100_idn_0.6_seed42_R35b_mcs_10.json,84.2900,82.4066,85.2786,28846,11573,
+mcs20,mcs20,tndc_outputs/dino_mod_labels_cifar100_idn_0.6_seed42_R35b_mcs_20.json,84.2480,82.4182,85.2085,28896,11534,
+algo_ap,algo_ap,tndc_outputs/dino_mod_labels_cifar100_idn_0.6_seed42_R35c_algo_ap.json,81.8660,78.3975,83.6866,29262,11654,

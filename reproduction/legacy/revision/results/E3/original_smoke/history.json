@@ -1,0 +1,38 @@
+[
+  {
+    "epoch": 0,
+    "validation": [
+      5.46875,
+      12.5
+    ],
+    "best_validation": [
+      5.46875,
+      12.5
+    ],
+    "optimizer_steps": [
+      4,
+      4
+    ],
+    "elapsed_seconds": 7.9821014404296875,
+    "epoch_seconds": 7.982058048248291,
+    "sampled_unique": 1535
+  },
+  {
+    "epoch": 1,
+    "validation": [
+      18.75,
+      15.625
+    ],
+    "best_validation": [
+      18.75,
+      15.625
+    ],
+    "optimizer_steps": [
+      10,
+      10
+    ],
+    "elapsed_seconds": 30.236259698867798,
+    "epoch_seconds": 21.896811485290527,
+    "sampled_unique": 1535
+  }
+]

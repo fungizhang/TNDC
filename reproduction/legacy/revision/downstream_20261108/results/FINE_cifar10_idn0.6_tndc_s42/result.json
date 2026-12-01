@@ -1,0 +1,15 @@
+{
+  "status": "complete",
+  "method": "FINE",
+  "dataset": "cifar10",
+  "rate": 0.6,
+  "condition": "tndc",
+  "seed": 42,
+  "smoke": false,
+  "final_accuracy": 91.19,
+  "last10_accuracy": 91.22199999999998,
+  "primary_accuracy": 91.22199999999998,
+  "elapsed_seconds": 8213.212614536285,
+  "epochs": 300,
+  "peak_reserved_mib": 682.0
+}

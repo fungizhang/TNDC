@@ -1,0 +1,4 @@
+variant,description,json_file,full_acc,ndc_acc,non_ndc_acc,n_changed_total,n_changed_ndc,gain_over_C_ndc
+A,"Prototype-only       (no clustering, no MLLM)",tndc_outputs/dino_mod_labels_cifar100_idn_0.6_seed42_R11_C.json,70.3300,59.9152,75.7968,29367,11530,0.0000
+D,Full TNDC            (clustering + MLLM arbitration + balanced prototype),tndc_outputs/dino_mod_labels_cifar100_idn_0.6_seed42_R11_D.json,84.4380,82.4763,85.4677,28818,11525,22.5612
+D_clip,D_clip,tndc_outputs/dino_mod_labels_cifar100_idn_0.6_seed42_R13_clip_c100_idn06.json,84.3520,82.1626,85.5012,28836,11588,22.2474

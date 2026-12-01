@@ -1,0 +1,8 @@
+{
+  "samples": 1000000,
+  "same_image_order": true,
+  "same_original_labels": true,
+  "reference": "/home/zfj/projects/paper1/TNDC-main/revision4_20261013/results/E3_ratio50_warm5/original",
+  "runtime_checks": "Initial model hash and each full training sample selection must match completed baseline",
+  "status": "passed"
+}

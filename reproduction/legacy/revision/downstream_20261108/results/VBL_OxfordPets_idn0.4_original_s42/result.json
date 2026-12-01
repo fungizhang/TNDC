@@ -1,0 +1,15 @@
+{
+  "status": "complete",
+  "method": "VBL",
+  "dataset": "OxfordPets",
+  "rate": 0.4,
+  "condition": "original",
+  "seed": 42,
+  "smoke": false,
+  "final_accuracy": 69.99182338511856,
+  "last10_accuracy": 69.4794221858817,
+  "primary_accuracy": 69.99182338511856,
+  "elapsed_seconds": 890.4818992614746,
+  "epochs": 50,
+  "peak_reserved_mib": 1402.0
+}

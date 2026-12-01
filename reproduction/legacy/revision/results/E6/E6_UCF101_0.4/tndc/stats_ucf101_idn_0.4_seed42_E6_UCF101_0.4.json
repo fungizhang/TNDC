@@ -1,0 +1,1460 @@
+{
+  "args": {
+    "dataset_name": "ucf101",
+    "noise_mode": "idn",
+    "noise_ratio": 0.4,
+    "feature_dir": null,
+    "image_dir": null,
+    "webvision_num_class": 50,
+    "seed": 42,
+    "mllm_path": "/home/zfj/models/Qwen2.5-VL-7B-Instruct",
+    "mllm_max_new_tokens": 16,
+    "prompt_template": "default",
+    "K": 10,
+    "N": 5,
+    "threshold": 0.4,
+    "min_representative_samples": 1000,
+    "top_ratio": 0.9,
+    "min_cluster_size": 5,
+    "cluster_metric": "correlation",
+    "cluster_algo": "hdbscan",
+    "dbscan_eps": 0.5,
+    "dbscan_min_samples": null,
+    "ap_damping": 0.9,
+    "no_clustering": false,
+    "no_mllm": false,
+    "no_balanced_proto": false,
+    "no_confidence_correction": false,
+    "per_class_alpha": "none",
+    "no_open_set_filter": false,
+    "open_set_percentile": 95.0,
+    "fallback_mode": "centrality",
+    "no_cluster_n_samples": null,
+    "save_dir": "/home/zfj/projects/paper1/TNDC-main/revision4_20261013/results/E6/E6_UCF101_0.4/tndc",
+    "tag": "E6_UCF101_0.4"
+  },
+  "timing": {
+    "mllm_calls": 1310,
+    "mllm_seconds": 2066.781420469284,
+    "cluster_seconds": 2301.3595962524414,
+    "reassign_seconds": 0.07733321189880371,
+    "total_seconds": 2312.339652299881
+  },
+  "results": {
+    "orig_accuracy": 0.6033512239821966,
+    "overall_accuracy": 0.8571802591962299,
+    "total_samples": 7639,
+    "per_class_accuracy": {
+      "0": 0.8888888888888888,
+      "1": 0.7727272727272727,
+      "2": 0.8554216867469879,
+      "3": 0.9615384615384616,
+      "4": 0.7741935483870968,
+      "5": 0.9555555555555556,
+      "6": 0.9186046511627907,
+      "7": 0.5569620253164557,
+      "8": 0.9866666666666667,
+      "9": 0.9888888888888889,
+      "10": 0.7272727272727273,
+      "11": 0.9204545454545454,
+      "12": 0.8513513513513513,
+      "13": 0.9180327868852459,
+      "14": 0.7575757575757576,
+      "15": 0.9666666666666667,
+      "16": 0.989010989010989,
+      "17": 0.7692307692307693,
+      "18": 0.5689655172413793,
+      "19": 0.9210526315789473,
+      "20": 0.9682539682539683,
+      "21": 0.8987341772151899,
+      "22": 0.7804878048780488,
+      "23": 0.6170212765957447,
+      "24": 1.0,
+      "25": 0.9166666666666666,
+      "26": 0.989247311827957,
+      "27": 0.9193548387096774,
+      "28": 0.927536231884058,
+      "29": 0.8450704225352113,
+      "30": 0.9295774647887324,
+      "31": 0.8,
+      "32": 0.925,
+      "33": 0.7948717948717948,
+      "34": 0.9418604651162791,
+      "35": 0.75,
+      "36": 0.7375,
+      "37": 0.6290322580645161,
+      "38": 0.9529411764705882,
+      "39": 0.30434782608695654,
+      "40": 1.0,
+      "41": 0.967391304347826,
+      "42": 0.8767123287671232,
+      "43": 0.9888888888888889,
+      "44": 0.8260869565217391,
+      "45": 0.9384615384615385,
+      "46": 0.782608695652174,
+      "47": 0.2235294117647059,
+      "48": 0.9166666666666666,
+      "49": 0.971830985915493,
+      "50": 0.9459459459459459,
+      "51": 0.2916666666666667,
+      "52": 0.9594594594594594,
+      "53": 0.958904109589041,
+      "54": 0.9344262295081968,
+      "55": 0.7692307692307693,
+      "56": 0.9193548387096774,
+      "57": 0.625,
+      "58": 0.9375,
+      "59": 0.9659090909090909,
+      "60": 0.9782608695652174,
+      "61": 0.9651162790697675,
+      "62": 0.9468085106382979,
+      "63": 0.9354838709677419,
+      "64": 0.9666666666666667,
+      "65": 0.9375,
+      "66": 0.9655172413793104,
+      "67": 0.7586206896551724,
+      "68": 0.8857142857142857,
+      "69": 0.7586206896551724,
+      "70": 0.9072164948453608,
+      "71": 0.6551724137931034,
+      "72": 0.8787878787878788,
+      "73": 0.975609756097561,
+      "74": 0.7941176470588235,
+      "75": 0.9629629629629629,
+      "76": 0.9166666666666666,
+      "77": 0.851063829787234,
+      "78": 0.19230769230769232,
+      "79": 0.9857142857142858,
+      "80": 0.9473684210526315,
+      "81": 0.9655172413793104,
+      "82": 0.9047619047619048,
+      "83": 0.7558139534883721,
+      "84": 0.8311688311688312,
+      "85": 0.890625,
+      "86": 0.9242424242424242,
+      "87": 0.9459459459459459,
+      "88": 0.9859154929577465,
+      "89": 0.9629629629629629,
+      "90": 0.8793103448275862,
+      "91": 0.9787234042553191,
+      "92": 0.5540540540540541,
+      "93": 0.9428571428571428,
+      "94": 0.9459459459459459,
+      "95": 0.8032786885245902,
+      "96": 0.9538461538461539,
+      "97": 0.9857142857142858,
+      "98": 0.8026315789473685,
+      "99": 0.9302325581395349,
+      "100": 0.7297297297297297
+    },
+    "class_representative_counts": {
+      "84": 58,
+      "0": 45,
+      "41": 73,
+      "49": 49,
+      "98": 90,
+      "50": 48,
+      "26": 59,
+      "32": 40,
+      "20": 37,
+      "47": 6,
+      "63": 31,
+      "53": 47,
+      "23": 59,
+      "1": 37,
+      "99": 53,
+      "16": 73,
+      "52": 49,
+      "74": 52,
+      "29": 13,
+      "2": 54,
+      "42": 38,
+      "8": 55,
+      "96": 56,
+      "43": 63,
+      "54": 62,
+      "3": 49,
+      "58": 56,
+      "79": 36,
+      "22": 48,
+      "33": 63,
+      "4": 49,
+      "93": 54,
+      "48": 54,
+      "19": 51,
+      "9": 52,
+      "70": 52,
+      "5": 61,
+      "55": 46,
+      "89": 47,
+      "39": 42,
+      "38": 56,
+      "67": 50,
+      "21": 41,
+      "13": 34,
+      "66": 42,
+      "65": 39,
+      "6": 41,
+      "60": 66,
+      "72": 34,
+      "68": 38,
+      "46": 38,
+      "77": 57,
+      "45": 42,
+      "7": 15,
+      "59": 49,
+      "30": 42,
+      "86": 37,
+      "92": 41,
+      "73": 54,
+      "51": 67,
+      "82": 33,
+      "100": 74,
+      "10": 22,
+      "90": 30,
+      "40": 43,
+      "71": 57,
+      "11": 53,
+      "57": 18,
+      "81": 49,
+      "12": 44,
+      "36": 41,
+      "95": 49,
+      "85": 47,
+      "87": 52,
+      "15": 56,
+      "83": 41,
+      "14": 42,
+      "62": 61,
+      "80": 48,
+      "94": 17,
+      "75": 46,
+      "17": 35,
+      "69": 29,
+      "97": 39,
+      "88": 46,
+      "78": 110,
+      "28": 41,
+      "18": 44,
+      "27": 31,
+      "31": 63,
+      "24": 49,
+      "25": 50,
+      "76": 48,
+      "56": 37,
+      "34": 53,
+      "44": 48,
+      "61": 45,
+      "35": 58,
+      "91": 60,
+      "37": 32,
+      "64": 19
+    },
+    "open_set_count": 382,
+    "corrected_count": 6827,
+    "n_labels_changed": 3091,
+    "elbow_plot_data": {}
+  },
+  "ndc_stats": {
+    "0": {
+      "total": 78,
+      "correct": 45,
+      "clean_ratio": 0.5769230769230769
+    },
+    "1": {
+      "total": 63,
+      "correct": 37,
+      "clean_ratio": 0.5873015873015873
+    },
+    "2": {
+      "total": 102,
+      "correct": 50,
+      "clean_ratio": 0.49019607843137253
+    },
+    "3": {
+      "total": 61,
+      "correct": 47,
+      "clean_ratio": 0.7704918032786885
+    },
+    "4": {
+      "total": 49,
+      "correct": 40,
+      "clean_ratio": 0.8163265306122449
+    },
+    "5": {
+      "total": 74,
+      "correct": 57,
+      "clean_ratio": 0.7702702702702703
+    },
+    "6": {
+      "total": 78,
+      "correct": 48,
+      "clean_ratio": 0.6153846153846154
+    },
+    "7": {
+      "total": 74,
+      "correct": 45,
+      "clean_ratio": 0.6081081081081081
+    },
+    "8": {
+      "total": 55,
+      "correct": 45,
+      "clean_ratio": 0.8181818181818182
+    },
+    "9": {
+      "total": 76,
+      "correct": 52,
+      "clean_ratio": 0.6842105263157895
+    },
+    "10": {
+      "total": 100,
+      "correct": 47,
+      "clean_ratio": 0.47
+    },
+    "11": {
+      "total": 77,
+      "correct": 53,
+      "clean_ratio": 0.6883116883116883
+    },
+    "12": {
+      "total": 111,
+      "correct": 44,
+      "clean_ratio": 0.3963963963963964
+    },
+    "13": {
+      "total": 81,
+      "correct": 34,
+      "clean_ratio": 0.41975308641975306
+    },
+    "14": {
+      "total": 42,
+      "correct": 39,
+      "clean_ratio": 0.9285714285714286
+    },
+    "15": {
+      "total": 95,
+      "correct": 56,
+      "clean_ratio": 0.5894736842105263
+    },
+    "16": {
+      "total": 73,
+      "correct": 59,
+      "clean_ratio": 0.8082191780821918
+    },
+    "17": {
+      "total": 77,
+      "correct": 37,
+      "clean_ratio": 0.4805194805194805
+    },
+    "18": {
+      "total": 44,
+      "correct": 27,
+      "clean_ratio": 0.6136363636363636
+    },
+    "19": {
+      "total": 80,
+      "correct": 49,
+      "clean_ratio": 0.6125
+    },
+    "20": {
+      "total": 57,
+      "correct": 37,
+      "clean_ratio": 0.6491228070175439
+    },
+    "21": {
+      "total": 86,
+      "correct": 44,
+      "clean_ratio": 0.5116279069767442
+    },
+    "22": {
+      "total": 99,
+      "correct": 48,
+      "clean_ratio": 0.48484848484848486
+    },
+    "23": {
+      "total": 92,
+      "correct": 59,
+      "clean_ratio": 0.6413043478260869
+    },
+    "24": {
+      "total": 79,
+      "correct": 49,
+      "clean_ratio": 0.620253164556962
+    },
+    "25": {
+      "total": 72,
+      "correct": 49,
+      "clean_ratio": 0.6805555555555556
+    },
+    "26": {
+      "total": 93,
+      "correct": 60,
+      "clean_ratio": 0.6451612903225806
+    },
+    "27": {
+      "total": 74,
+      "correct": 31,
+      "clean_ratio": 0.4189189189189189
+    },
+    "28": {
+      "total": 62,
+      "correct": 47,
+      "clean_ratio": 0.7580645161290323
+    },
+    "29": {
+      "total": 54,
+      "correct": 42,
+      "clean_ratio": 0.7777777777777778
+    },
+    "30": {
+      "total": 70,
+      "correct": 42,
+      "clean_ratio": 0.6
+    },
+    "31": {
+      "total": 63,
+      "correct": 52,
+      "clean_ratio": 0.8253968253968254
+    },
+    "32": {
+      "total": 84,
+      "correct": 38,
+      "clean_ratio": 0.4523809523809524
+    },
+    "33": {
+      "total": 63,
+      "correct": 42,
+      "clean_ratio": 0.6666666666666666
+    },
+    "34": {
+      "total": 84,
+      "correct": 52,
+      "clean_ratio": 0.6190476190476191
+    },
+    "35": {
+      "total": 81,
+      "correct": 57,
+      "clean_ratio": 0.7037037037037037
+    },
+    "36": {
+      "total": 55,
+      "correct": 51,
+      "clean_ratio": 0.9272727272727272
+    },
+    "37": {
+      "total": 53,
+      "correct": 36,
+      "clean_ratio": 0.6792452830188679
+    },
+    "38": {
+      "total": 82,
+      "correct": 56,
+      "clean_ratio": 0.6829268292682927
+    },
+    "39": {
+      "total": 54,
+      "correct": 41,
+      "clean_ratio": 0.7592592592592593
+    },
+    "40": {
+      "total": 119,
+      "correct": 43,
+      "clean_ratio": 0.36134453781512604
+    },
+    "41": {
+      "total": 93,
+      "correct": 72,
+      "clean_ratio": 0.7741935483870968
+    },
+    "42": {
+      "total": 73,
+      "correct": 44,
+      "clean_ratio": 0.6027397260273972
+    },
+    "43": {
+      "total": 84,
+      "correct": 63,
+      "clean_ratio": 0.75
+    },
+    "44": {
+      "total": 73,
+      "correct": 47,
+      "clean_ratio": 0.6438356164383562
+    },
+    "45": {
+      "total": 71,
+      "correct": 42,
+      "clean_ratio": 0.5915492957746479
+    },
+    "46": {
+      "total": 80,
+      "correct": 45,
+      "clean_ratio": 0.5625
+    },
+    "47": {
+      "total": 113,
+      "correct": 56,
+      "clean_ratio": 0.49557522123893805
+    },
+    "48": {
+      "total": 74,
+      "correct": 52,
+      "clean_ratio": 0.7027027027027027
+    },
+    "49": {
+      "total": 140,
+      "correct": 49,
+      "clean_ratio": 0.35
+    },
+    "50": {
+      "total": 73,
+      "correct": 47,
+      "clean_ratio": 0.6438356164383562
+    },
+    "51": {
+      "total": 67,
+      "correct": 43,
+      "clean_ratio": 0.6417910447761194
+    },
+    "52": {
+      "total": 78,
+      "correct": 47,
+      "clean_ratio": 0.6025641025641025
+    },
+    "53": {
+      "total": 97,
+      "correct": 45,
+      "clean_ratio": 0.4639175257731959
+    },
+    "54": {
+      "total": 62,
+      "correct": 38,
+      "clean_ratio": 0.6129032258064516
+    },
+    "55": {
+      "total": 67,
+      "correct": 43,
+      "clean_ratio": 0.6417910447761194
+    },
+    "56": {
+      "total": 82,
+      "correct": 37,
+      "clean_ratio": 0.45121951219512196
+    },
+    "57": {
+      "total": 65,
+      "correct": 42,
+      "clean_ratio": 0.6461538461538462
+    },
+    "58": {
+      "total": 96,
+      "correct": 56,
+      "clean_ratio": 0.5833333333333334
+    },
+    "59": {
+      "total": 97,
+      "correct": 50,
+      "clean_ratio": 0.5154639175257731
+    },
+    "60": {
+      "total": 97,
+      "correct": 62,
+      "clean_ratio": 0.6391752577319587
+    },
+    "61": {
+      "total": 78,
+      "correct": 51,
+      "clean_ratio": 0.6538461538461539
+    },
+    "62": {
+      "total": 75,
+      "correct": 54,
+      "clean_ratio": 0.72
+    },
+    "63": {
+      "total": 51,
+      "correct": 31,
+      "clean_ratio": 0.6078431372549019
+    },
+    "64": {
+      "total": 64,
+      "correct": 53,
+      "clean_ratio": 0.828125
+    },
+    "65": {
+      "total": 72,
+      "correct": 39,
+      "clean_ratio": 0.5416666666666666
+    },
+    "66": {
+      "total": 61,
+      "correct": 40,
+      "clean_ratio": 0.6557377049180327
+    },
+    "67": {
+      "total": 89,
+      "correct": 49,
+      "clean_ratio": 0.550561797752809
+    },
+    "68": {
+      "total": 75,
+      "correct": 39,
+      "clean_ratio": 0.52
+    },
+    "69": {
+      "total": 106,
+      "correct": 34,
+      "clean_ratio": 0.32075471698113206
+    },
+    "70": {
+      "total": 66,
+      "correct": 52,
+      "clean_ratio": 0.7878787878787878
+    },
+    "71": {
+      "total": 57,
+      "correct": 41,
+      "clean_ratio": 0.7192982456140351
+    },
+    "72": {
+      "total": 73,
+      "correct": 34,
+      "clean_ratio": 0.4657534246575342
+    },
+    "73": {
+      "total": 99,
+      "correct": 54,
+      "clean_ratio": 0.5454545454545454
+    },
+    "74": {
+      "total": 52,
+      "correct": 40,
+      "clean_ratio": 0.7692307692307693
+    },
+    "75": {
+      "total": 91,
+      "correct": 46,
+      "clean_ratio": 0.5054945054945055
+    },
+    "76": {
+      "total": 69,
+      "correct": 45,
+      "clean_ratio": 0.6521739130434783
+    },
+    "77": {
+      "total": 99,
+      "correct": 57,
+      "clean_ratio": 0.5757575757575758
+    },
+    "78": {
+      "total": 110,
+      "correct": 49,
+      "clean_ratio": 0.44545454545454544
+    },
+    "79": {
+      "total": 66,
+      "correct": 36,
+      "clean_ratio": 0.5454545454545454
+    },
+    "80": {
+      "total": 79,
+      "correct": 48,
+      "clean_ratio": 0.6075949367088608
+    },
+    "81": {
+      "total": 49,
+      "correct": 31,
+      "clean_ratio": 0.6326530612244898
+    },
+    "82": {
+      "total": 91,
+      "correct": 31,
+      "clean_ratio": 0.34065934065934067
+    },
+    "83": {
+      "total": 73,
+      "correct": 52,
+      "clean_ratio": 0.7123287671232876
+    },
+    "84": {
+      "total": 58,
+      "correct": 41,
+      "clean_ratio": 0.7068965517241379
+    },
+    "85": {
+      "total": 68,
+      "correct": 47,
+      "clean_ratio": 0.6911764705882353
+    },
+    "86": {
+      "total": 56,
+      "correct": 37,
+      "clean_ratio": 0.6607142857142857
+    },
+    "87": {
+      "total": 52,
+      "correct": 39,
+      "clean_ratio": 0.75
+    },
+    "88": {
+      "total": 71,
+      "correct": 45,
+      "clean_ratio": 0.6338028169014085
+    },
+    "89": {
+      "total": 84,
+      "correct": 46,
+      "clean_ratio": 0.5476190476190477
+    },
+    "90": {
+      "total": 83,
+      "correct": 32,
+      "clean_ratio": 0.3855421686746988
+    },
+    "91": {
+      "total": 99,
+      "correct": 61,
+      "clean_ratio": 0.6161616161616161
+    },
+    "92": {
+      "total": 58,
+      "correct": 41,
+      "clean_ratio": 0.7068965517241379
+    },
+    "93": {
+      "total": 54,
+      "correct": 44,
+      "clean_ratio": 0.8148148148148148
+    },
+    "94": {
+      "total": 56,
+      "correct": 43,
+      "clean_ratio": 0.7678571428571429
+    },
+    "95": {
+      "total": 49,
+      "correct": 38,
+      "clean_ratio": 0.7755102040816326
+    },
+    "96": {
+      "total": 56,
+      "correct": 35,
+      "clean_ratio": 0.625
+    },
+    "97": {
+      "total": 57,
+      "correct": 39,
+      "clean_ratio": 0.6842105263157895
+    },
+    "98": {
+      "total": 90,
+      "correct": 50,
+      "clean_ratio": 0.5555555555555556
+    },
+    "99": {
+      "total": 81,
+      "correct": 52,
+      "clean_ratio": 0.6419753086419753
+    },
+    "100": {
+      "total": 74,
+      "correct": 46,
+      "clean_ratio": 0.6216216216216216
+    }
+  },
+  "cluster_stats": {
+    "0": {
+      "total_samples_in_class": 78,
+      "found_representative": true,
+      "total_checked_samples": 10,
+      "total_qualified_samples": 45,
+      "num_qualified_clusters": 1
+    },
+    "1": {
+      "total_samples_in_class": 63,
+      "found_representative": true,
+      "total_checked_samples": 15,
+      "total_qualified_samples": 37,
+      "num_qualified_clusters": 1
+    },
+    "2": {
+      "total_samples_in_class": 102,
+      "found_representative": true,
+      "total_checked_samples": 25,
+      "total_qualified_samples": 54,
+      "num_qualified_clusters": 1
+    },
+    "3": {
+      "total_samples_in_class": 61,
+      "found_representative": true,
+      "total_checked_samples": 10,
+      "total_qualified_samples": 49,
+      "num_qualified_clusters": 1
+    },
+    "4": {
+      "total_samples_in_class": 49,
+      "found_representative": true,
+      "total_qualified_samples": 49,
+      "note": "too_few_samples_use_all"
+    },
+    "5": {
+      "total_samples_in_class": 74,
+      "found_representative": true,
+      "total_checked_samples": 15,
+      "total_qualified_samples": 61,
+      "num_qualified_clusters": 1
+    },
+    "6": {
+      "total_samples_in_class": 78,
+      "found_representative": true,
+      "total_checked_samples": 20,
+      "total_qualified_samples": 41,
+      "num_qualified_clusters": 2
+    },
+    "7": {
+      "total_samples_in_class": 74,
+      "found_representative": true,
+      "total_checked_samples": 20,
+      "total_qualified_samples": 15,
+      "num_qualified_clusters": 1
+    },
+    "8": {
+      "total_samples_in_class": 55,
+      "found_representative": true,
+      "total_qualified_samples": 55,
+      "note": "no_valid_clusters_use_all"
+    },
+    "9": {
+      "total_samples_in_class": 76,
+      "found_representative": true,
+      "total_checked_samples": 10,
+      "total_qualified_samples": 52,
+      "num_qualified_clusters": 1
+    },
+    "10": {
+      "total_samples_in_class": 100,
+      "found_representative": true,
+      "total_checked_samples": 25,
+      "total_qualified_samples": 22,
+      "num_qualified_clusters": 2
+    },
+    "11": {
+      "total_samples_in_class": 77,
+      "found_representative": true,
+      "total_checked_samples": 10,
+      "total_qualified_samples": 53,
+      "num_qualified_clusters": 1
+    },
+    "12": {
+      "total_samples_in_class": 111,
+      "found_representative": true,
+      "total_checked_samples": 20,
+      "total_qualified_samples": 44,
+      "num_qualified_clusters": 1
+    },
+    "13": {
+      "total_samples_in_class": 81,
+      "found_representative": true,
+      "total_checked_samples": 20,
+      "total_qualified_samples": 34,
+      "num_qualified_clusters": 1
+    },
+    "14": {
+      "total_samples_in_class": 42,
+      "found_representative": true,
+      "total_qualified_samples": 42,
+      "note": "too_few_samples_use_all"
+    },
+    "15": {
+      "total_samples_in_class": 95,
+      "found_representative": true,
+      "total_checked_samples": 15,
+      "total_qualified_samples": 56,
+      "num_qualified_clusters": 1
+    },
+    "16": {
+      "total_samples_in_class": 73,
+      "found_representative": true,
+      "total_qualified_samples": 73,
+      "note": "no_valid_clusters_use_all"
+    },
+    "17": {
+      "total_samples_in_class": 77,
+      "found_representative": true,
+      "total_checked_samples": 15,
+      "total_qualified_samples": 35,
+      "num_qualified_clusters": 1
+    },
+    "18": {
+      "total_samples_in_class": 44,
+      "found_representative": true,
+      "total_qualified_samples": 44,
+      "note": "too_few_samples_use_all"
+    },
+    "19": {
+      "total_samples_in_class": 80,
+      "found_representative": true,
+      "total_checked_samples": 10,
+      "total_qualified_samples": 51,
+      "num_qualified_clusters": 1
+    },
+    "20": {
+      "total_samples_in_class": 57,
+      "found_representative": true,
+      "total_checked_samples": 15,
+      "total_qualified_samples": 37,
+      "num_qualified_clusters": 1
+    },
+    "21": {
+      "total_samples_in_class": 86,
+      "found_representative": true,
+      "total_checked_samples": 20,
+      "total_qualified_samples": 41,
+      "num_qualified_clusters": 1
+    },
+    "22": {
+      "total_samples_in_class": 99,
+      "found_representative": true,
+      "total_checked_samples": 20,
+      "total_qualified_samples": 48,
+      "num_qualified_clusters": 1
+    },
+    "23": {
+      "total_samples_in_class": 92,
+      "found_representative": true,
+      "total_checked_samples": 15,
+      "total_qualified_samples": 59,
+      "num_qualified_clusters": 1
+    },
+    "24": {
+      "total_samples_in_class": 79,
+      "found_representative": true,
+      "total_checked_samples": 10,
+      "total_qualified_samples": 49,
+      "num_qualified_clusters": 1
+    },
+    "25": {
+      "total_samples_in_class": 72,
+      "found_representative": true,
+      "total_checked_samples": 10,
+      "total_qualified_samples": 50,
+      "num_qualified_clusters": 1
+    },
+    "26": {
+      "total_samples_in_class": 93,
+      "found_representative": true,
+      "total_checked_samples": 25,
+      "total_qualified_samples": 59,
+      "num_qualified_clusters": 2
+    },
+    "27": {
+      "total_samples_in_class": 74,
+      "found_representative": true,
+      "total_checked_samples": 20,
+      "total_qualified_samples": 31,
+      "num_qualified_clusters": 1
+    },
+    "28": {
+      "total_samples_in_class": 62,
+      "found_representative": true,
+      "total_checked_samples": 15,
+      "total_qualified_samples": 41,
+      "num_qualified_clusters": 2
+    },
+    "29": {
+      "total_samples_in_class": 54,
+      "found_representative": true,
+      "total_checked_samples": 10,
+      "total_qualified_samples": 13,
+      "num_qualified_clusters": 2
+    },
+    "30": {
+      "total_samples_in_class": 70,
+      "found_representative": true,
+      "total_checked_samples": 10,
+      "total_qualified_samples": 42,
+      "num_qualified_clusters": 1
+    },
+    "31": {
+      "total_samples_in_class": 63,
+      "found_representative": true,
+      "total_qualified_samples": 63,
+      "note": "no_valid_clusters_use_all"
+    },
+    "32": {
+      "total_samples_in_class": 84,
+      "found_representative": true,
+      "total_checked_samples": 20,
+      "total_qualified_samples": 40,
+      "num_qualified_clusters": 1
+    },
+    "33": {
+      "total_samples_in_class": 63,
+      "found_representative": true,
+      "total_qualified_samples": 63,
+      "note": "no_valid_clusters_use_all"
+    },
+    "34": {
+      "total_samples_in_class": 84,
+      "found_representative": true,
+      "total_checked_samples": 15,
+      "total_qualified_samples": 53,
+      "num_qualified_clusters": 1
+    },
+    "35": {
+      "total_samples_in_class": 81,
+      "found_representative": true,
+      "total_checked_samples": 10,
+      "total_qualified_samples": 58,
+      "num_qualified_clusters": 1
+    },
+    "36": {
+      "total_samples_in_class": 55,
+      "found_representative": true,
+      "total_checked_samples": 10,
+      "total_qualified_samples": 41,
+      "num_qualified_clusters": 2
+    },
+    "37": {
+      "total_samples_in_class": 53,
+      "found_representative": true,
+      "total_checked_samples": 15,
+      "total_qualified_samples": 32,
+      "num_qualified_clusters": 1
+    },
+    "38": {
+      "total_samples_in_class": 82,
+      "found_representative": true,
+      "total_checked_samples": 15,
+      "total_qualified_samples": 56,
+      "num_qualified_clusters": 1
+    },
+    "39": {
+      "total_samples_in_class": 54,
+      "found_representative": true,
+      "total_checked_samples": 10,
+      "total_qualified_samples": 42,
+      "num_qualified_clusters": 1
+    },
+    "40": {
+      "total_samples_in_class": 119,
+      "found_representative": true,
+      "total_checked_samples": 20,
+      "total_qualified_samples": 43,
+      "num_qualified_clusters": 1
+    },
+    "41": {
+      "total_samples_in_class": 93,
+      "found_representative": true,
+      "total_checked_samples": 10,
+      "total_qualified_samples": 73,
+      "num_qualified_clusters": 1
+    },
+    "42": {
+      "total_samples_in_class": 73,
+      "found_representative": true,
+      "total_checked_samples": 15,
+      "total_qualified_samples": 38,
+      "num_qualified_clusters": 1
+    },
+    "43": {
+      "total_samples_in_class": 84,
+      "found_representative": true,
+      "total_checked_samples": 15,
+      "total_qualified_samples": 63,
+      "num_qualified_clusters": 1
+    },
+    "44": {
+      "total_samples_in_class": 73,
+      "found_representative": true,
+      "total_checked_samples": 15,
+      "total_qualified_samples": 48,
+      "num_qualified_clusters": 1
+    },
+    "45": {
+      "total_samples_in_class": 71,
+      "found_representative": true,
+      "total_checked_samples": 15,
+      "total_qualified_samples": 42,
+      "num_qualified_clusters": 1
+    },
+    "46": {
+      "total_samples_in_class": 80,
+      "found_representative": true,
+      "total_checked_samples": 10,
+      "total_qualified_samples": 38,
+      "num_qualified_clusters": 1
+    },
+    "47": {
+      "total_samples_in_class": 113,
+      "found_representative": true,
+      "total_checked_samples": 35,
+      "total_qualified_samples": 6,
+      "num_qualified_clusters": 1
+    },
+    "48": {
+      "total_samples_in_class": 74,
+      "found_representative": true,
+      "total_checked_samples": 15,
+      "total_qualified_samples": 54,
+      "num_qualified_clusters": 1
+    },
+    "49": {
+      "total_samples_in_class": 140,
+      "found_representative": true,
+      "total_checked_samples": 20,
+      "total_qualified_samples": 49,
+      "num_qualified_clusters": 1
+    },
+    "50": {
+      "total_samples_in_class": 73,
+      "found_representative": true,
+      "total_checked_samples": 15,
+      "total_qualified_samples": 48,
+      "num_qualified_clusters": 1
+    },
+    "51": {
+      "total_samples_in_class": 67,
+      "found_representative": true,
+      "total_checked_samples": 10,
+      "total_qualified_samples": 67,
+      "num_qualified_clusters": 0
+    },
+    "52": {
+      "total_samples_in_class": 78,
+      "found_representative": true,
+      "total_checked_samples": 15,
+      "total_qualified_samples": 49,
+      "num_qualified_clusters": 1
+    },
+    "53": {
+      "total_samples_in_class": 97,
+      "found_representative": true,
+      "total_checked_samples": 15,
+      "total_qualified_samples": 47,
+      "num_qualified_clusters": 1
+    },
+    "54": {
+      "total_samples_in_class": 62,
+      "found_representative": true,
+      "total_qualified_samples": 62,
+      "note": "no_valid_clusters_use_all"
+    },
+    "55": {
+      "total_samples_in_class": 67,
+      "found_representative": true,
+      "total_checked_samples": 10,
+      "total_qualified_samples": 46,
+      "num_qualified_clusters": 1
+    },
+    "56": {
+      "total_samples_in_class": 82,
+      "found_representative": true,
+      "total_checked_samples": 20,
+      "total_qualified_samples": 37,
+      "num_qualified_clusters": 1
+    },
+    "57": {
+      "total_samples_in_class": 65,
+      "found_representative": true,
+      "total_checked_samples": 15,
+      "total_qualified_samples": 18,
+      "num_qualified_clusters": 1
+    },
+    "58": {
+      "total_samples_in_class": 96,
+      "found_representative": true,
+      "total_checked_samples": 20,
+      "total_qualified_samples": 56,
+      "num_qualified_clusters": 1
+    },
+    "59": {
+      "total_samples_in_class": 97,
+      "found_representative": true,
+      "total_checked_samples": 20,
+      "total_qualified_samples": 49,
+      "num_qualified_clusters": 1
+    },
+    "60": {
+      "total_samples_in_class": 97,
+      "found_representative": true,
+      "total_checked_samples": 15,
+      "total_qualified_samples": 66,
+      "num_qualified_clusters": 1
+    },
+    "61": {
+      "total_samples_in_class": 78,
+      "found_representative": true,
+      "total_checked_samples": 20,
+      "total_qualified_samples": 45,
+      "num_qualified_clusters": 2
+    },
+    "62": {
+      "total_samples_in_class": 75,
+      "found_representative": true,
+      "total_checked_samples": 10,
+      "total_qualified_samples": 61,
+      "num_qualified_clusters": 1
+    },
+    "63": {
+      "total_samples_in_class": 51,
+      "found_representative": true,
+      "total_checked_samples": 10,
+      "total_qualified_samples": 31,
+      "num_qualified_clusters": 1
+    },
+    "64": {
+      "total_samples_in_class": 64,
+      "found_representative": true,
+      "total_checked_samples": 15,
+      "total_qualified_samples": 19,
+      "num_qualified_clusters": 3
+    },
+    "65": {
+      "total_samples_in_class": 72,
+      "found_representative": true,
+      "total_checked_samples": 10,
+      "total_qualified_samples": 39,
+      "num_qualified_clusters": 1
+    },
+    "66": {
+      "total_samples_in_class": 61,
+      "found_representative": true,
+      "total_checked_samples": 10,
+      "total_qualified_samples": 42,
+      "num_qualified_clusters": 1
+    },
+    "67": {
+      "total_samples_in_class": 89,
+      "found_representative": true,
+      "total_checked_samples": 15,
+      "total_qualified_samples": 50,
+      "num_qualified_clusters": 1
+    },
+    "68": {
+      "total_samples_in_class": 75,
+      "found_representative": true,
+      "total_checked_samples": 15,
+      "total_qualified_samples": 38,
+      "num_qualified_clusters": 1
+    },
+    "69": {
+      "total_samples_in_class": 106,
+      "found_representative": true,
+      "total_checked_samples": 25,
+      "total_qualified_samples": 29,
+      "num_qualified_clusters": 2
+    },
+    "70": {
+      "total_samples_in_class": 66,
+      "found_representative": true,
+      "total_checked_samples": 10,
+      "total_qualified_samples": 52,
+      "num_qualified_clusters": 1
+    },
+    "71": {
+      "total_samples_in_class": 57,
+      "found_representative": true,
+      "total_checked_samples": 10,
+      "total_qualified_samples": 57,
+      "num_qualified_clusters": 0
+    },
+    "72": {
+      "total_samples_in_class": 73,
+      "found_representative": true,
+      "total_checked_samples": 15,
+      "total_qualified_samples": 34,
+      "num_qualified_clusters": 1
+    },
+    "73": {
+      "total_samples_in_class": 99,
+      "found_representative": true,
+      "total_checked_samples": 20,
+      "total_qualified_samples": 54,
+      "num_qualified_clusters": 1
+    },
+    "74": {
+      "total_samples_in_class": 52,
+      "found_representative": true,
+      "total_qualified_samples": 52,
+      "note": "no_valid_clusters_use_all"
+    },
+    "75": {
+      "total_samples_in_class": 91,
+      "found_representative": true,
+      "total_checked_samples": 15,
+      "total_qualified_samples": 46,
+      "num_qualified_clusters": 1
+    },
+    "76": {
+      "total_samples_in_class": 69,
+      "found_representative": true,
+      "total_checked_samples": 10,
+      "total_qualified_samples": 48,
+      "num_qualified_clusters": 1
+    },
+    "77": {
+      "total_samples_in_class": 99,
+      "found_representative": true,
+      "total_checked_samples": 15,
+      "total_qualified_samples": 57,
+      "num_qualified_clusters": 1
+    },
+    "78": {
+      "total_samples_in_class": 110,
+      "found_representative": true,
+      "total_checked_samples": 20,
+      "total_qualified_samples": 110,
+      "num_qualified_clusters": 0
+    },
+    "79": {
+      "total_samples_in_class": 66,
+      "found_representative": true,
+      "total_checked_samples": 15,
+      "total_qualified_samples": 36,
+      "num_qualified_clusters": 1
+    },
+    "80": {
+      "total_samples_in_class": 79,
+      "found_representative": true,
+      "total_checked_samples": 20,
+      "total_qualified_samples": 48,
+      "num_qualified_clusters": 1
+    },
+    "81": {
+      "total_samples_in_class": 49,
+      "found_representative": true,
+      "total_qualified_samples": 49,
+      "note": "too_few_samples_use_all"
+    },
+    "82": {
+      "total_samples_in_class": 91,
+      "found_representative": true,
+      "total_checked_samples": 15,
+      "total_qualified_samples": 33,
+      "num_qualified_clusters": 1
+    },
+    "83": {
+      "total_samples_in_class": 73,
+      "found_representative": true,
+      "total_checked_samples": 10,
+      "total_qualified_samples": 41,
+      "num_qualified_clusters": 1
+    },
+    "84": {
+      "total_samples_in_class": 58,
+      "found_representative": true,
+      "total_qualified_samples": 58,
+      "note": "no_valid_clusters_use_all"
+    },
+    "85": {
+      "total_samples_in_class": 68,
+      "found_representative": true,
+      "total_checked_samples": 15,
+      "total_qualified_samples": 47,
+      "num_qualified_clusters": 1
+    },
+    "86": {
+      "total_samples_in_class": 56,
+      "found_representative": true,
+      "total_checked_samples": 10,
+      "total_qualified_samples": 37,
+      "num_qualified_clusters": 1
+    },
+    "87": {
+      "total_samples_in_class": 52,
+      "found_representative": true,
+      "total_qualified_samples": 52,
+      "note": "no_valid_clusters_use_all"
+    },
+    "88": {
+      "total_samples_in_class": 71,
+      "found_representative": true,
+      "total_checked_samples": 10,
+      "total_qualified_samples": 46,
+      "num_qualified_clusters": 1
+    },
+    "89": {
+      "total_samples_in_class": 84,
+      "found_representative": true,
+      "total_checked_samples": 20,
+      "total_qualified_samples": 47,
+      "num_qualified_clusters": 1
+    },
+    "90": {
+      "total_samples_in_class": 83,
+      "found_representative": true,
+      "total_checked_samples": 20,
+      "total_qualified_samples": 30,
+      "num_qualified_clusters": 1
+    },
+    "91": {
+      "total_samples_in_class": 99,
+      "found_representative": true,
+      "total_checked_samples": 20,
+      "total_qualified_samples": 60,
+      "num_qualified_clusters": 1
+    },
+    "92": {
+      "total_samples_in_class": 58,
+      "found_representative": true,
+      "total_checked_samples": 10,
+      "total_qualified_samples": 41,
+      "num_qualified_clusters": 1
+    },
+    "93": {
+      "total_samples_in_class": 54,
+      "found_representative": true,
+      "total_qualified_samples": 54,
+      "note": "no_valid_clusters_use_all"
+    },
+    "94": {
+      "total_samples_in_class": 56,
+      "found_representative": true,
+      "total_checked_samples": 10,
+      "total_qualified_samples": 17,
+      "num_qualified_clusters": 2
+    },
+    "95": {
+      "total_samples_in_class": 49,
+      "found_representative": true,
+      "total_qualified_samples": 49,
+      "note": "too_few_samples_use_all"
+    },
+    "96": {
+      "total_samples_in_class": 56,
+      "found_representative": true,
+      "total_checked_samples": 10,
+      "total_qualified_samples": 56,
+      "num_qualified_clusters": 0
+    },
+    "97": {
+      "total_samples_in_class": 57,
+      "found_representative": true,
+      "total_checked_samples": 15,
+      "total_qualified_samples": 39,
+      "num_qualified_clusters": 1
+    },
+    "98": {
+      "total_samples_in_class": 90,
+      "found_representative": true,
+      "total_checked_samples": 10,
+      "total_qualified_samples": 90,
+      "num_qualified_clusters": 0
+    },
+    "99": {
+      "total_samples_in_class": 81,
+      "found_representative": true,
+      "total_checked_samples": 10,
+      "total_qualified_samples": 53,
+      "num_qualified_clusters": 1
+    },
+    "100": {
+      "total_samples_in_class": 74,
+      "found_representative": true,
+      "total_checked_samples": 15,
+      "total_qualified_samples": 74,
+      "num_qualified_clusters": 0
+    }
+  }
+}

@@ -1,0 +1,159 @@
+{
+  "time": 1793566113.3639326,
+  "gpu": {
+    "index": 1,
+    "uuid": "GPU-1073184b-63a4-9299-d0bb-e32647894e03",
+    "free_mib": 24372,
+    "utilization": 0
+  },
+  "processes": [
+    {
+      "uuid": "GPU-de0352ae-7135-088c-2e1e-acd34161496b",
+      "pid": 1741768,
+      "owner": "zfj",
+      "memory": "7334",
+      "cmd": "/home/zfj/env/dld/bin/python -u /home/zfj/projects/paper1/TNDC-main/revision4_20261013/scripts/mechanism_20261102/train_cifarn100_v3.py --dataset cifar100n --condition human --seed 44 --gpu 0 "
+    },
+    {
+      "uuid": "GPU-b720ec1c-5bc2-9e04-e617-87754ea83064",
+      "pid": 1681142,
+      "owner": "zfj",
+      "memory": "1814",
+      "cmd": "/home/zfj/env/dld/bin/python -u /home/zfj/projects/paper1/TNDC-main/revision4_20261013/scripts/ce_mech_clothing_strength_20261102.py --bundle strength --seed 44 --gpu 2 "
+    },
+    {
+      "uuid": "GPU-b720ec1c-5bc2-9e04-e617-87754ea83064",
+      "pid": 1686771,
+      "owner": "zfj",
+      "memory": "1814",
+      "cmd": "/home/zfj/env/dld/bin/python -u /home/zfj/projects/paper1/TNDC-main/revision4_20261013/scripts/ce_mech_clothing_timing_20261102.py --bundle timing --seed 45 --gpu 2 "
+    },
+    {
+      "uuid": "GPU-b720ec1c-5bc2-9e04-e617-87754ea83064",
+      "pid": 1690377,
+      "owner": "zfj",
+      "memory": "1534",
+      "cmd": "/home/zfj/env/dld/bin/python -u /home/zfj/projects/paper1/TNDC-main/revision4_20261013/scripts/mechanism_20261102/train_cifarn.py --dataset cifar10n --condition human --seed 44 --gpu 2 "
+    },
+    {
+      "uuid": "GPU-b720ec1c-5bc2-9e04-e617-87754ea83064",
+      "pid": 1700966,
+      "owner": "zfj",
+      "memory": "12752",
+      "cmd": "/home/zfj/env/dld/bin/python /home/zfj/projects/paper1/TNDC-main/revision4_20261013/scripts/baseline_run_author.py dssplus --seed 45 --condition noisy --worker --work /home/zfj/projects/paper1/TNDC-main/revision4_20261013/baseline_author_20261102/dssplus_cifar100n_noisy_s45 --phase 1 "
+    },
+    {
+      "uuid": "GPU-c252e3d0-d401-4428-bc33-df89f25b6121",
+      "pid": 1681599,
+      "owner": "zfj",
+      "memory": "1814",
+      "cmd": "/home/zfj/env/dld/bin/python -u /home/zfj/projects/paper1/TNDC-main/revision4_20261013/scripts/ce_mech_clothing_timing_20261102.py --bundle timing --seed 44 --gpu 3 "
+    },
+    {
+      "uuid": "GPU-c252e3d0-d401-4428-bc33-df89f25b6121",
+      "pid": 1686727,
+      "owner": "zfj",
+      "memory": "1814",
+      "cmd": "/home/zfj/env/dld/bin/python -u /home/zfj/projects/paper1/TNDC-main/revision4_20261013/scripts/ce_mech_clothing_strength_20261102.py --bundle strength --seed 45 --gpu 3 "
+    },
+    {
+      "uuid": "GPU-c252e3d0-d401-4428-bc33-df89f25b6121",
+      "pid": 1690385,
+      "owner": "zfj",
+      "memory": "1534",
+      "cmd": "/home/zfj/env/dld/bin/python -u /home/zfj/projects/paper1/TNDC-main/revision4_20261013/scripts/mechanism_20261102/train_cifarn.py --dataset cifar10n --condition human --seed 45 --gpu 3 "
+    },
+    {
+      "uuid": "GPU-c252e3d0-d401-4428-bc33-df89f25b6121",
+      "pid": 1721788,
+      "owner": "zfj",
+      "memory": "1590",
+      "cmd": "/home/zfj/env/dld/bin/python -u /home/zfj/projects/paper1/TNDC-main/revision4_20261013/scripts/dss_prompt_20261102/ce_dss_prompt_clothing_20261102.py --dataset clothing --seed 45 --gpu 3 "
+    },
+    {
+      "uuid": "GPU-c252e3d0-d401-4428-bc33-df89f25b6121",
+      "pid": 1899513,
+      "owner": "zfj",
+      "memory": "6940",
+      "cmd": "/home/zfj/env/dld/bin/python /home/zfj/projects/paper1/TNDC-main/revision4_20261013/scripts/baseline_run_author.py deft --seed 45 --condition noisy --worker --work /home/zfj/projects/paper1/TNDC-main/revision4_20261013/baseline_author_20261102/deft_cifar100n_noisy_s45 --phase 2 "
+    },
+    {
+      "uuid": "GPU-4511805d-675b-ea40-1d0a-5266fb1bacf3",
+      "pid": 1743005,
+      "owner": "zfj",
+      "memory": "7334",
+      "cmd": "/home/zfj/env/dld/bin/python -u /home/zfj/projects/paper1/TNDC-main/revision4_20261013/scripts/mechanism_20261102/train_cifarn100_v3.py --dataset cifar100n --condition clean --seed 44 --gpu 4 "
+    },
+    {
+      "uuid": "GPU-5968c00e-9cb0-1cc2-7cf1-026fa27d00ab",
+      "pid": 1937263,
+      "owner": "zfj",
+      "memory": "7334",
+      "cmd": "/home/zfj/env/dld/bin/python -u /home/zfj/projects/paper1/TNDC-main/revision4_20261013/scripts/mechanism_20261102/train_cifarn100_v3.py --dataset cifar100n --condition human --seed 45 --gpu 5 "
+    },
+    {
+      "uuid": "GPU-5d83d08b-5be6-3b5d-80c5-f48b2ad79f19",
+      "pid": 1686774,
+      "owner": "zfj",
+      "memory": "1814",
+      "cmd": "/home/zfj/env/dld/bin/python -u /home/zfj/projects/paper1/TNDC-main/revision4_20261013/scripts/ce_calib_clothing_reference_20261102.py --bundle reference --seed 44 --gpu 6 "
+    },
+    {
+      "uuid": "GPU-5d83d08b-5be6-3b5d-80c5-f48b2ad79f19",
+      "pid": 1690370,
+      "owner": "zfj",
+      "memory": "1814",
+      "cmd": "/home/zfj/env/dld/bin/python -u /home/zfj/projects/paper1/TNDC-main/revision4_20261013/scripts/ce_calib_clothing_frequency_20261102.py --bundle frequency --seed 45 --gpu 6 "
+    },
+    {
+      "uuid": "GPU-5d83d08b-5be6-3b5d-80c5-f48b2ad79f19",
+      "pid": 1691986,
+      "owner": "zfj",
+      "memory": "1534",
+      "cmd": "/home/zfj/env/dld/bin/python -u /home/zfj/projects/paper1/TNDC-main/revision4_20261013/scripts/mechanism_20261102/train_cifarn.py --dataset cifar10n --condition clean --seed 44 --gpu 6 "
+    },
+    {
+      "uuid": "GPU-5d83d08b-5be6-3b5d-80c5-f48b2ad79f19",
+      "pid": 1715347,
+      "owner": "zfj",
+      "memory": "1590",
+      "cmd": "/home/zfj/env/dld/bin/python -u /home/zfj/projects/paper1/TNDC-main/revision4_20261013/scripts/dss_prompt_20261102/ce_dss_prompt_clothing_20261102.py --dataset clothing --seed 44 --gpu 6 "
+    },
+    {
+      "uuid": "GPU-5d83d08b-5be6-3b5d-80c5-f48b2ad79f19",
+      "pid": 1721155,
+      "owner": "zfj",
+      "memory": "7030",
+      "cmd": "/home/zfj/env/dld/bin/python -u /home/zfj/projects/paper1/TNDC-main/revision4_20261013/scripts/dss_prompt_20261102/ce_dss_prompt_cifar100n_20261102.py --dataset cifar100n --seed 44 --gpu 6 "
+    },
+    {
+      "uuid": "GPU-9b3736f2-9399-3217-b7a4-5cdecba1dbcc",
+      "pid": 1686742,
+      "owner": "zfj",
+      "memory": "1814",
+      "cmd": "/home/zfj/env/dld/bin/python -u /home/zfj/projects/paper1/TNDC-main/revision4_20261013/scripts/ce_calib_clothing_frequency_20261102.py --bundle frequency --seed 44 --gpu 7 "
+    },
+    {
+      "uuid": "GPU-9b3736f2-9399-3217-b7a4-5cdecba1dbcc",
+      "pid": 1690372,
+      "owner": "zfj",
+      "memory": "1814",
+      "cmd": "/home/zfj/env/dld/bin/python -u /home/zfj/projects/paper1/TNDC-main/revision4_20261013/scripts/ce_calib_clothing_reference_20261102.py --bundle reference --seed 45 --gpu 7 "
+    },
+    {
+      "uuid": "GPU-9b3736f2-9399-3217-b7a4-5cdecba1dbcc",
+      "pid": 1691988,
+      "owner": "zfj",
+      "memory": "1534",
+      "cmd": "/home/zfj/env/dld/bin/python -u /home/zfj/projects/paper1/TNDC-main/revision4_20261013/scripts/mechanism_20261102/train_cifarn.py --dataset cifar10n --condition clean --seed 45 --gpu 7 "
+    },
+    {
+      "uuid": "GPU-9b3736f2-9399-3217-b7a4-5cdecba1dbcc",
+      "pid": 1721479,
+      "owner": "zfj",
+      "memory": "7030",
+      "cmd": "/home/zfj/env/dld/bin/python -u /home/zfj/projects/paper1/TNDC-main/revision4_20261013/scripts/dss_prompt_20261102/ce_dss_prompt_cifar100n_20261102.py --dataset cifar100n --seed 45 --gpu 7 "
+    }
+  ],
+  "pid": 2005880
+}

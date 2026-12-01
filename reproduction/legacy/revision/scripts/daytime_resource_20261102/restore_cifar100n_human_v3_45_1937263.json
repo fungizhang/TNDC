@@ -1,0 +1,55 @@
+{
+  "key": "cifar100n_human_v3",
+  "seed": 45,
+  "pid": 1937263,
+  "process_start_ticks": "99549924",
+  "status_before": {
+    "stage": "training",
+    "pid": 1937263,
+    "dataset": "cifar100n",
+    "condition": "human",
+    "seed": 45,
+    "gpu": 5,
+    "elapsed": 24862.661448955536,
+    "epoch": 12,
+    "batch": 251,
+    "total_batches": 1356,
+    "total_epochs": 50,
+    "counts": {
+      "ce": 15167,
+      "influence_half": 15167,
+      "glmask_e4": 15167,
+      "glmask_e41": 15167,
+      "joint": 15167
+    },
+    "peak_reserved_mib": 7008.0
+  },
+  "at_before": 1793658623.9888926,
+  "suspend_at": 1793587694.0417953,
+  "aggregate_future_mib": 22068.0,
+  "per_card_free_mib": 24372.0,
+  "per_card_growth_mib": 10010.0,
+  "per_card_reserve_mib": 2048,
+  "actions": [
+    {
+      "action": "restore",
+      "at": 1793658627.040059,
+      "returncode": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "action": "unlock",
+      "at": 1793658627.1245348,
+      "returncode": 0,
+      "stdout": "",
+      "stderr": ""
+    }
+  ],
+  "at_after": 1793658627.2745123,
+  "passed": true,
+  "cuda_state": "running",
+  "gpu_processes_after": "1741768, 7334\n3953538, 4786\n3978283, 3404\n3978322, 13166\n3955212, 4786\n3806454, 4786\n1937263, 7334\n3969772, 4790\n",
+  "pause_wall_seconds": 70933.0827395916,
+  "remote_log": "/home/zfj/projects/paper1/TNDC-main/revision4_20261013/scripts/daytime_resource_20261102/restore_cifar100n_human_v3_45_1937263.json"
+}

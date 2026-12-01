@@ -1,0 +1,17 @@
+observed_class,class_name,cluster_id,size,dominant_ids,dominant_names,purity,target_fraction,credibility,accepted,agreement_with_dominant,representatives,judgments
+2,knitwear,3,334,4,sweater,0.5898203592814372,0.1407185628742515,1.0,True,False,24565;16387;4077;23251;11550,True;True;True;True;True
+2,knitwear,4,196,2,knitwear,0.5459183673469388,0.5459183673469388,1.0,True,True,13840;13042;15245;6624;7799,True;True;True;True;True
+2,knitwear,6,146,4,sweater,0.8356164383561644,0.03424657534246575,1.0,True,False,7690;11805;7182;23268;22181,True;True;True;True;True
+2,knitwear,8,132,4,sweater,0.9318181818181818,0.045454545454545456,1.0,True,False,18234;23863;19621;6354;6520,True;True;True;True;True
+2,knitwear,5,85,2,knitwear,0.5294117647058824,0.5294117647058824,1.0,True,True,21716;2598;2141;3701;12002,True;True;True;True;True
+2,knitwear,1,28,5,hoodie,0.6785714285714286,0.07142857142857142,1.0,True,False,6464;14893;7717;9945;10070,True;True;True;True;True
+2,knitwear,9,16,5,hoodie,1.0,0.0,1.0,True,False,12773;5431;7992;5531;6015,True;True;True;True;True
+2,knitwear,7,13,4,sweater,1.0,0.0,1.0,True,False,17821;1369;23750;16743;20731,True;True;True;True;True
+2,knitwear,0,7,4,sweater,1.0,0.0,1.0,True,False,14681;5378;514;14610;425,True;True;True;True;True
+2,knitwear,2,7,11,dress,0.8571428571428571,0.0,0.0,False,True,7926;23781;22495;12188;20063,False;False;False;False;False
+4,sweater,5,109,4,sweater,0.4036697247706422,0.4036697247706422,0.8,True,True,18365;7738;9410;9625;22835,False;True;True;True;True
+4,sweater,2,71,2,knitwear,0.5633802816901409,0.352112676056338,1.0,True,False,5475;10040;22815;4484;3911,True;True;True;True;True
+4,sweater,0,64,2,knitwear,0.75,0.15625,1.0,True,False,6035;24223;17522;3326;9236,True;True;True;True;True
+4,sweater,3,37,2,knitwear,0.43243243243243246,0.2972972972972973,1.0,True,False,2451;3858;20187;6705;10921,True;True;True;True;True
+4,sweater,4,27,2,knitwear,0.5925925925925926,0.37037037037037035,1.0,True,False,16390;15660;6617;1607;14620,True;True;True;True;True
+4,sweater,1,7,2,knitwear,0.5714285714285714,0.2857142857142857,1.0,True,False,17750;16819;21228;1624;23872,True;True;True;True;True

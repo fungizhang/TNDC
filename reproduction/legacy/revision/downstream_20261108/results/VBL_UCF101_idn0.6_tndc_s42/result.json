@@ -1,0 +1,15 @@
+{
+  "status": "complete",
+  "method": "VBL",
+  "dataset": "UCF101",
+  "rate": 0.6,
+  "condition": "tndc",
+  "seed": 42,
+  "smoke": false,
+  "final_accuracy": 65.60930478456251,
+  "last10_accuracy": 65.94501718213057,
+  "primary_accuracy": 65.60930478456251,
+  "elapsed_seconds": 1051.175424337387,
+  "epochs": 50,
+  "peak_reserved_mib": 1404.0
+}

@@ -1,0 +1,13 @@
+# Observed TNDC server environment on 2026-12-01.
+# This records the inspected environment, not a guarantee of every historical run.
+# Select the matching PyTorch CUDA wheel index for your machine before installation.
+# Optional model adapters and baselines may require additional upstream packages.
+torch==2.11.0
+torchvision==0.26.0
+numpy==2.2.6
+transformers==5.5.4
+hdbscan==0.8.40
+scikit-learn==1.7.2
+scipy==1.15.3
+Pillow==11.3.0
+accelerate==1.13.0

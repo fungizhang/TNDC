@@ -1,0 +1,66 @@
+{
+  "method": "DSS, standard BASE+MDA+CCS, not DSS+",
+  "implementation": "Official PreResNet and DSS selector classes unchanged; training update follows official _train_epoch",
+  "epochs": 150,
+  "warmup": 30,
+  "batch_size": 128,
+  "lr": 0.02,
+  "momentum": 0.9,
+  "weight_decay": 0.001,
+  "alpha": 0.1,
+  "prior_decay": 0.99,
+  "adaptations": "All50000 matched images, no clean validation split or early stopping; primary last10 test accuracy as official reporting. Skip unused strong augmentation. Reuse manuscript corruption rather than generating new official noise.",
+  "source_hashes": {
+    "model/PreResNet.py": "1900d038cc27306a0c1e6987e46c7bd9760febb1c6377f21f415ef78c4e2171d",
+    "model/SampleSelector.py": "a35336b14c4f3c5c2fdb947bc018a3bd6a315e9be7e6964d2d6ee49f50d7cb2d",
+    "algorithm/dynamic_sample_selection.py": "7fd73536258bd057319ebe1e3a062a7a4260ee2e9d66f80439f2bd544d8340d7"
+  },
+  "dataset": "cifar100",
+  "noise_rate": 0.4,
+  "seed": 42,
+  "condition": "original",
+  "smoke": false,
+  "inputs": {
+    "noisy_file": "/home/zfj/dataset/cifar-100-python/noise_file/cifar100_idn_0.4",
+    "noisy_sha256": "f06b1443718ae9cc2924daca8e00c997e384792915969fc0131cbc4eacc6213d",
+    "corrected_file": "/home/zfj/dataset/dino_mod/cifar100/dino_mod_labels_idn_0.4.json",
+    "corrected_sha256": "6d21df567c2174adc405752e014b51291fe55950de0b0796bfafb6c6405acb6e",
+    "original_label_accuracy": 0.59972,
+    "corrected_label_accuracy": 0.8712,
+    "changed_labels": 20533,
+    "policy": "Use all 50000 original train images. Replace labels only; preserve all other controls. Fixed existing corruption across training seeds."
+  },
+  "guard": {
+    "time": 1791956071.4857736,
+    "task": "DSS_cifar100_idn0.4_original_s42",
+    "gpu": [
+      "2",
+      "GPU-b720ec1c-5bc2-9e04-e617-87754ea83064",
+      "24576",
+      "1",
+      "24124",
+      "0"
+    ],
+    "processes": [
+      {
+        "uuid": "GPU-1073184b-63a4-9299-d0bb-e32647894e03",
+        "pid": 2664041,
+        "owner": "zfj",
+        "memory": "1664",
+        "cmd": "/home/zfj/env/dld/bin/python /home/zfj/projects/paper1/TNDC-main/revision4_20261013/scripts/train_extension_pair.py --method DSPT --dataset cifar10 --rate 0.6 --condition original --seed 42 --gpu 1 "
+      },
+      {
+        "uuid": "GPU-c252e3d0-d401-4428-bc33-df89f25b6121",
+        "pid": 2763873,
+        "owner": "zfj",
+        "memory": "1664",
+        "cmd": "/home/zfj/env/dld/bin/python /home/zfj/projects/paper1/TNDC-main/revision4_20261013/scripts/train_extension_pair.py --method DSPT --dataset cifar10 --rate 0.4 --condition tndc --seed 42 --gpu 3 "
+      }
+    ],
+    "pid": 2791991,
+    "memory_fraction": 0.55
+  },
+  "initial_weights_sha256": "7381f643575dcffaaade517f894351080011eb4b23568c7ce0a26e99a2018008",
+  "test_policy": "Test set used only for reporting. No test-based early stopping, hyperparameter tuning, or checkpoint selection.",
+  "source_runner_sha256": "28e718da5bed37e9ef5fbf5186e45d7fe6dce8c5fbd5f33a27d9517c1fcceb0f"
+}

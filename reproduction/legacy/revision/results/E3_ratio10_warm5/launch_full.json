@@ -1,0 +1,17 @@
+{
+  "pid": 1719331,
+  "gpu": 1,
+  "cmd": [
+    "/home/zfj/env/dld/bin/python",
+    "-u",
+    "/home/zfj/projects/paper1/TNDC-main/revision4_20261013/scripts/train_dividemix_ratio10_warm5.py",
+    "--condition",
+    "tndc",
+    "--gpu",
+    "1"
+  ],
+  "created_unix": 1792132499.4249396,
+  "baseline": "/home/zfj/projects/paper1/TNDC-main/revision4_20261013/results/E3_ratio50_warm5/original",
+  "smoke_passed": true,
+  "train_source_sha256": "f924151aa058c0bf772081dd9abb54a86b8030a7403c872a17937eb478591c37"
+}

@@ -1,0 +1,25 @@
+{
+  "seed": 42,
+  "alpha": 0.1,
+  "training_pool": 1000000,
+  "sampled_per_epoch": 140000,
+  "epochs": 80,
+  "batch": 32,
+  "warmup_epochs": 5,
+  "lr": 0.001,
+  "k": 50,
+  "changed_labels": 41726,
+  "arm": "tndc10",
+  "selection": "best validation; test only after training",
+  "replacement": "TNDC hard target replaces DLD native weak target; same native image mixing and loss weights in both arms",
+  "adaptations": [
+    "full million pool instead of CC selected subset",
+    "140000 shared balanced samples per epoch",
+    "batch32 instead of256",
+    "validation-only checkpoint selection",
+    "cached exact neighbor distributions",
+    "cached evaluation encoders"
+  ],
+  "offline": true,
+  "manifest_sha256": "888d23d009db11b83394fb274c6b4a90525cf6dc261ad816ff33126b371ffa0c"
+}

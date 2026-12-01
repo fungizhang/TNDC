@@ -1,0 +1,41 @@
+{
+  "method": "VBL",
+  "dataset": "Food101",
+  "rate": 0.4,
+  "condition": "ot",
+  "seed": 42,
+  "n_train": 15150,
+  "n_test": 5050,
+  "classes": 101,
+  "epochs": 50,
+  "warmup": 0,
+  "batch_size": 32,
+  "lr": 0.01,
+  "l1": 5e-06,
+  "l2": 0.0,
+  "precision": "float32",
+  "source": {
+    "pretrained_weight_sha256": "f37072fd47e89c5e827621c5baffa7500819f7896bbacec160b1a16c560e07ec",
+    "author": "https://github.com/cswjl/variation-bounded-loss",
+    "loss_sha256": "be09f3aeb74fe2b07e27da2ec74b5834947737992fc3da9240c5f36a9e8b900b",
+    "model_sha256": "b67629f0d17dd31c17f4952fa5f8d4f41f74d74453aa9e649a160645ee0f7dd8",
+    "variant": "NCEandVCE",
+    "config": "Author CIFAR defaults. New image datasets: preregistered ResNet18 ImageNet pretrained, 224 input, 50 epochs, CIFAR100 loss/L1 settings transferred without tuning."
+  },
+  "inputs": {
+    "train_manifest": "/home/zfj/projects/paper1/TNDC-main/revision4_20261013/results/E6/E6_Food101_0.4/manifest.json",
+    "train_manifest_sha256": "a1ae77b226ef1f45d54ee26ae742988fac83244b75046ef68472095b3a56585a",
+    "noisy_sha256": "83c6ee22329bd0d695bd75a2b02149d6b9007fba1ca7b5126a4f4cee30272a58",
+    "corrected_sha256": "9b3dd6a289fec769edec6c7a64740fee83593bbcde3c07ff9d11988175f6fe2c",
+    "test_manifest_sha256": "f8bddcbe35022cee9a7dd1941517cb9b082986808bef80ff336813c04d17da79",
+    "split": "Fixed seed42 class-stratified 60/20/20 of reviewed official test pool. Existing 15150 training images preserved; 5050 held-out test images. NOT standard Food101 full benchmark.",
+    "selected_condition": "ot",
+    "selected_label_sha256": "68f3bd0030638f39c3b1cb60b9b7426bffba772d5ff6dfb604e09e30696a276b"
+  },
+  "initial_weights_sha256": "3e81ecaf2134ae1852ebf6a7917d6b2a9afed95f79095ed187cb2109e9bec496",
+  "runner_sha256": "d2658cb02bf02098e0bd925a75326640833a7fbe83a096cb17293d51202a1981",
+  "primary_metric": "Final test top1 for VBL, last10 test top1 mean for DSS/FINE; report both final and last10 for all",
+  "test_policy": "Fixed independent test set; never used to select epoch, tune settings, construct prototypes or correct labels.",
+  "scope": "Downstream classification, retain all training images; labels only replaced; no additional open-set deletion",
+  "smoke": false
+}

@@ -14,7 +14,7 @@
 :wink: If TNDC is helpful to you, please star this repo. Thanks! :hugs: 
 - [:grimacing: Dependencies and installation](#grimacing-dependencies-and-installation)
 - [:partying\_face: How to run](#partying_face-how-to-run)
-- [:evergreen\_tree: Detail of our method](#evergreen_tree-detail-of-twin-sight)
+- [:evergreen\_tree: Detail of our method](#-detail-of-our-method)
 - [:smiley: Citation](#smiley-citation)
 - [:phone: Contact](#phone-contact)
 
@@ -33,16 +33,28 @@ Before running or modifying the code, you need to:
   conda activate TNDC
   ```
 
-- required packages in `requirements.txt`
+- Core packages are listed in `requirements.txt`. `requirements-observed.txt` records the inspected server environment; it is not a lockfile for every historical experiment.
   ```
   # install python dependencies
-  Install whatever is missing.
+  pip install -r requirements.txt
   ```
 
 
 ## 🥳 How to Run:
 
-We provide a complete pipeline for **TNDC (Label Pre-correction)**. Follow the steps below:
+The steps below introduce **TNDC (Label Pre-correction)**. Start with the
+[data and model download guide](docs/DOWNLOADS.md), which specifies filenames and
+directory layouts. The parameterized paper implementation is
+`TNDC_mod_labels_mllm_r3.py`; the main entry point delegates to it.
+Use `python TNDC_mod_labels_mllm.py --help` for paths and ablation options.
+
+Paper experiment sources and their artifact manifest are collected under
+`reproduction/`. Generated features and arbitration caches are kept outside Git;
+the manifest records the source of each artifact. Repository checks do not
+constitute a new training run. Downstream implementations retain their own dependencies.
+
+The loss-analysis steps below are diagnostic experiments; they are not prerequisites
+for label pre-correction.
 
 ### 1. Train and Save Loss Data
 
@@ -64,49 +76,24 @@ python plot_loss_distribution.py --data_path ./exp_results/loss_analysis1/losses
 
 ### 3. Label Pre-correction
 
-First, extract images for MLLM (Multimodal Large Language Model) inference:
-
-> **Note**: Update `dataset_name` (cifar10/cifar100) and `root_dir` in `extract_cifar_images.py` before running.
+Prepare CIFAR images and DINOv2 features (skip feature extraction when restoring the matching archived cache):
 
 ```bash
-python ./extract_cifar_images.py
-
+python extract_cifar_images.py --dataset_name cifar10 --root_dir ./datasets/cifar-10-batches-py --output_dir ./datasets/cifar10_images/train
+python extract_features.py --dataset_name cifar10 --root ./datasets/cifar-10-batches-py --split train --device cuda:0
 ```
 
-Then, perform MLLM-assisted label pre-correction:
+Then run MLLM-assisted label pre-correction:
 
 ```bash
-python ./TNDC_mod_labels_mllm.py --dataset_name cifar10 --noise_mode idn --noise_ratio 0.2
-
+python TNDC_mod_labels_mllm.py --dataset_name cifar10 --noise_mode idn --noise_ratio 0.2 --data_root ./datasets/cifar-10-batches-py --feature_dir ./saved_features/cifar10_features_no_aug.pth --image_dir ./datasets/cifar10_images/train --mllm_path ./pretrained/Qwen2.5-VL-7B-Instruct --save_dir ./tndc_outputs --seed 42
 ```
+
+For a reported run, pass `--noise_file <archived-noisy-labels.json>` as well, so the corruption realization matches the archived features and results. Outputs include corrected labels, open-set masks and statistics. `TNDC_mod_labels.py` is a historical **ground-truth oracle diagnostic**, not the MLLM-assisted method.
 
 ### 4. Downstream Tasks with TNDC Plugin
 
-Compare standard training with TNDC-enhanced training across different frameworks:
-
-**CIFAR-10 (CE):**
-
-```bash
-python ./1_CE/train_cifar.py --data_name cifar10 --epoch 50 --noise_mode sym --noise_ratio 0.2 --gpu 5
-python ./1_CE/train_cifar_tndc.py --data_name cifar10 --epoch 50 --noise_mode sym --noise_ratio 0.2 --gpu 5
-
-```
-
-**CIFAR-100 (CE):**
-
-```bash
-python ./1_CE/train_cifar.py --data_name cifar100 --epoch 200 --noise_mode sym --noise_ratio 0.2 --gpu 5
-python ./1_CE/train_cifar_tndc.py --data_name cifar100 --epoch 200 --noise_mode sym --noise_ratio 0.2 --gpu 5
-
-```
-
-**DLD Framework:**
-
-```bash
-python ./5_DLD/train_on_CIFAR_runable.py --noise_type cifar10-sym-0.2 --nepoch 50 --device cuda:5
-python ./5_DLD/train_on_CIFAR_tndc.py --noise_type cifar10-sym-0.2 --nepoch 50 --device cuda:5
-
-```
+The folders `1_CE/` to `6_OT-Filter/` retain the original downstream implementations. Set their dataset and corrected-label paths to the outputs of the matching TNDC run before training; they have method-specific dependencies and are optional for the core pipeline. Paper-specific scripts and artifact mappings are in `reproduction/`.
 
 ---
 

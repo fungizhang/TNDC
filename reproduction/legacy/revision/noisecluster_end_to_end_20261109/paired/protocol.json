@@ -1,0 +1,41 @@
+{
+  "seed": 42,
+  "dataset": "CIFAR100",
+  "noise": "same saved IDN60 as table R8",
+  "training_pool": 50000,
+  "shared_retained_samples": 27622,
+  "total_schedule_epochs": 300,
+  "shared_first_epochs": 80,
+  "correction_epoch": 81,
+  "continuation_training_epochs": 219,
+  "primary": "fixed final epoch300 test accuracy",
+  "secondary": "mean test accuracy of epochs291 to300",
+  "test_used_for": "reporting only, no checkpoint selection or tuning",
+  "arms": [
+    "NoiseCluster native labels",
+    "TNDC targets replacing native correction"
+  ],
+  "matched": [
+    "same epoch80 model and SGD momentum",
+    "same NoiseCluster retained image mask",
+    "same sample order and augmentation",
+    "same class-balanced CE rule, weights recomputed for each label set"
+  ],
+  "backbone": "official CIFAR ResNet34,100 classes",
+  "batch": 128,
+  "lr": 0.02,
+  "eta_min": 0.0002,
+  "momentum": 0.9,
+  "weight_decay": 0.0005,
+  "schedule": "original cosine300; epoch81 correction only, no optimizer step",
+  "checkpoint_sha256": "fa5190f4cd3d2ad25660013c58b327894cd1d5aa27a7105ba9feafcab6e73c3e",
+  "noise_sha256": "302626038c7d41a08cfdb1587a948a802ed4f8f150e09bb9cf64f7394670358e",
+  "tndc_sha256": "6fa87a3f2ddb1c2ac22fca7266d7851e5ed4ea5e2961d1514ab7f3fb2593281f",
+  "adaptations": [
+    "100 fine classes and IDN instead of20 superclass SDN",
+    "reuse existing full50k E4 stage, not original90/10 split",
+    "fixed final evaluation instead of selection with held-out noisy validation"
+  ],
+  "model_storage": "no new model files; existing epoch80 checkpoint read only",
+  "smoke": false
+}

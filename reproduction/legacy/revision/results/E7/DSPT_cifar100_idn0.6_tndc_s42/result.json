@@ -1,0 +1,15 @@
+{
+  "status": "complete",
+  "method": "DSPT",
+  "dataset": "cifar100",
+  "rate": 0.6,
+  "condition": "tndc",
+  "seed": 42,
+  "smoke": false,
+  "primary_accuracy": 75.61600000000001,
+  "averaging_last_epochs": 5,
+  "final_accuracy": 75.59,
+  "elapsed_seconds": 7867.916184186935,
+  "peak_allocated_mib": 2257.8466796875,
+  "peak_reserved_mib": 2814.0
+}

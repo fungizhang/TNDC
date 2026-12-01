@@ -1,0 +1,40 @@
+{
+  "method": "VBL",
+  "dataset": "cifar10",
+  "rate": 0.4,
+  "condition": "tndc",
+  "seed": 42,
+  "n_train": 50000,
+  "n_test": 10000,
+  "classes": 10,
+  "epochs": 120,
+  "warmup": 0,
+  "batch_size": 128,
+  "lr": 0.01,
+  "l1": 5e-05,
+  "l2": 0.0,
+  "precision": "float32",
+  "source": {
+    "author": "https://github.com/cswjl/variation-bounded-loss",
+    "loss_sha256": "be09f3aeb74fe2b07e27da2ec74b5834947737992fc3da9240c5f36a9e8b900b",
+    "model_sha256": "b67629f0d17dd31c17f4952fa5f8d4f41f74d74453aa9e649a160645ee0f7dd8",
+    "variant": "NCEandVCE",
+    "config": "Author CIFAR defaults. New image datasets: preregistered ResNet18 ImageNet pretrained, 224 input, 50 epochs, CIFAR100 loss/L1 settings transferred without tuning."
+  },
+  "inputs": {
+    "noisy_file": "/home/zfj/dataset/cifar-10-batches-py/noise_file/cifar10_idn_0.4",
+    "noisy_sha256": "a2b19d43830740c2c43064e90cfddc1822b7a14b2843360bc8ce4ff4224aa232",
+    "corrected_file": "/home/zfj/dataset/dino_mod/cifar10/dino_mod_labels_idn_0.4.json",
+    "corrected_sha256": "c033e5fd64acc3aa085904735f7f06ca568676a179d8c355baeff084313a761a",
+    "original_label_accuracy": 0.60202,
+    "corrected_label_accuracy": 0.94582,
+    "changed_labels": 18291,
+    "policy": "Use all 50000 original train images. Replace labels only; preserve all other controls. Fixed existing corruption across training seeds."
+  },
+  "initial_weights_sha256": "45325c5c357857b93e8329e4db1f5d8e4e0473f56c0e565d5350d086f838348e",
+  "runner_sha256": "47f151cd91ce7fdcda3cc50fa34913a292f4fc5c22048ebf2b886777f8894636",
+  "primary_metric": "Final test top1 for VBL, last10 test top1 mean for DSS/FINE; report both final and last10 for all",
+  "test_policy": "Fixed independent test set; never used to select epoch, tune settings, construct prototypes or correct labels.",
+  "scope": "Downstream classification, retain all training images; labels only replaced; no additional open-set deletion",
+  "smoke": false
+}

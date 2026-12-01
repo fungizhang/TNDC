@@ -1,0 +1,6 @@
+variant,description,json_file,full_acc,ndc_acc,non_ndc_acc,n_changed_total,n_changed_ndc,gain_over_C_ndc
+A,"Prototype-only       (no clustering, no MLLM)",./tndc_outputs/dino_mod_labels_cifar10_idn_0.8_seed42_R11_c10_A.json,47.7200,41.7345,72.1145,28031,23049,0.0000
+B,"Cluster-only        (HDBSCAN + centrality, no MLLM)",./tndc_outputs/dino_mod_labels_cifar10_idn_0.8_seed42_R11_c10_B.json,50.5440,44.6636,74.5102,30381,25447,2.9291
+B_prime,"Cluster-only        (HDBSCAN + largest sub-cluster, no MLLM; SDCN-style)",./tndc_outputs/dino_mod_labels_cifar10_idn_0.8_seed42_R11_c10_B_prime.json,54.2400,48.6488,77.0277,30610,25923,6.9142
+C,"MLLM-only            (whole class → per-sample MLLM filtering, K*N=50 calls)",./tndc_outputs/dino_mod_labels_cifar10_idn_0.8_seed42_R11_c10_C.json,89.3700,88.2737,93.8382,35895,31584,46.5391
+D,Full TNDC            (clustering + MLLM arbitration + balanced prototype),./tndc_outputs/dino_mod_labels_cifar10_idn_0.8_seed42_R11_c10_D.json,86.8060,85.6460,91.5339,35962,31569,43.9114

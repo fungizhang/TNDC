@@ -1,0 +1,386 @@
+{
+  "MLLM": [
+    {
+      "class_id": 0,
+      "name": "T-shirt",
+      "original_support": 615,
+      "pure_support": 281,
+      "removed": 334,
+      "purity": 1.0,
+      "original_pool_is_fallback": false
+    },
+    {
+      "class_id": 1,
+      "name": "shirt",
+      "original_support": 553,
+      "pure_support": 449,
+      "removed": 104,
+      "purity": 1.0,
+      "original_pool_is_fallback": false
+    },
+    {
+      "class_id": 2,
+      "name": "knitwear",
+      "original_support": 957,
+      "pure_support": 212,
+      "removed": 745,
+      "purity": 1.0,
+      "original_pool_is_fallback": false
+    },
+    {
+      "class_id": 3,
+      "name": "chiffon",
+      "original_support": 1000,
+      "pure_support": 861,
+      "removed": 139,
+      "purity": 1.0,
+      "original_pool_is_fallback": false
+    },
+    {
+      "class_id": 4,
+      "name": "sweater",
+      "original_support": 315,
+      "pure_support": 102,
+      "removed": 213,
+      "purity": 1.0,
+      "original_pool_is_fallback": false
+    },
+    {
+      "class_id": 5,
+      "name": "hoodie",
+      "original_support": 571,
+      "pure_support": 517,
+      "removed": 54,
+      "purity": 1.0,
+      "original_pool_is_fallback": false
+    },
+    {
+      "class_id": 6,
+      "name": "windbreaker",
+      "original_support": 1842,
+      "pure_support": 807,
+      "removed": 1035,
+      "purity": 1.0,
+      "original_pool_is_fallback": true
+    },
+    {
+      "class_id": 7,
+      "name": "jacket",
+      "original_support": 376,
+      "pure_support": 55,
+      "removed": 321,
+      "purity": 1.0,
+      "original_pool_is_fallback": false
+    },
+    {
+      "class_id": 8,
+      "name": "down coat",
+      "original_support": 709,
+      "pure_support": 527,
+      "removed": 182,
+      "purity": 1.0,
+      "original_pool_is_fallback": false
+    },
+    {
+      "class_id": 9,
+      "name": "suit",
+      "original_support": 436,
+      "pure_support": 408,
+      "removed": 28,
+      "purity": 1.0,
+      "original_pool_is_fallback": false
+    },
+    {
+      "class_id": 10,
+      "name": "shawl",
+      "original_support": 140,
+      "pure_support": 139,
+      "removed": 1,
+      "purity": 1.0,
+      "original_pool_is_fallback": false
+    },
+    {
+      "class_id": 11,
+      "name": "dress",
+      "original_support": 1000,
+      "pure_support": 393,
+      "removed": 607,
+      "purity": 1.0,
+      "original_pool_is_fallback": false
+    },
+    {
+      "class_id": 12,
+      "name": "vest",
+      "original_support": 1000,
+      "pure_support": 555,
+      "removed": 445,
+      "purity": 1.0,
+      "original_pool_is_fallback": false
+    },
+    {
+      "class_id": 13,
+      "name": "underwear",
+      "original_support": 453,
+      "pure_support": 397,
+      "removed": 56,
+      "purity": 1.0,
+      "original_pool_is_fallback": false
+    }
+  ],
+  "Oracle_same5": [
+    {
+      "class_id": 0,
+      "name": "T-shirt",
+      "original_support": 544,
+      "pure_support": 269,
+      "removed": 275,
+      "purity": 1.0,
+      "original_pool_is_fallback": false
+    },
+    {
+      "class_id": 1,
+      "name": "shirt",
+      "original_support": 525,
+      "pure_support": 449,
+      "removed": 76,
+      "purity": 1.0,
+      "original_pool_is_fallback": false
+    },
+    {
+      "class_id": 2,
+      "name": "knitwear",
+      "original_support": 281,
+      "pure_support": 152,
+      "removed": 129,
+      "purity": 1.0,
+      "original_pool_is_fallback": false
+    },
+    {
+      "class_id": 3,
+      "name": "chiffon",
+      "original_support": 1000,
+      "pure_support": 861,
+      "removed": 139,
+      "purity": 1.0,
+      "original_pool_is_fallback": false
+    },
+    {
+      "class_id": 4,
+      "name": "sweater",
+      "original_support": 143,
+      "pure_support": 56,
+      "removed": 87,
+      "purity": 1.0,
+      "original_pool_is_fallback": false
+    },
+    {
+      "class_id": 5,
+      "name": "hoodie",
+      "original_support": 596,
+      "pure_support": 554,
+      "removed": 42,
+      "purity": 1.0,
+      "original_pool_is_fallback": false
+    },
+    {
+      "class_id": 6,
+      "name": "windbreaker",
+      "original_support": 451,
+      "pure_support": 257,
+      "removed": 194,
+      "purity": 1.0,
+      "original_pool_is_fallback": false
+    },
+    {
+      "class_id": 7,
+      "name": "jacket",
+      "original_support": 101,
+      "pure_support": 40,
+      "removed": 61,
+      "purity": 1.0,
+      "original_pool_is_fallback": false
+    },
+    {
+      "class_id": 8,
+      "name": "down coat",
+      "original_support": 673,
+      "pure_support": 511,
+      "removed": 162,
+      "purity": 1.0,
+      "original_pool_is_fallback": false
+    },
+    {
+      "class_id": 9,
+      "name": "suit",
+      "original_support": 436,
+      "pure_support": 408,
+      "removed": 28,
+      "purity": 1.0,
+      "original_pool_is_fallback": false
+    },
+    {
+      "class_id": 10,
+      "name": "shawl",
+      "original_support": 713,
+      "pure_support": 711,
+      "removed": 2,
+      "purity": 1.0,
+      "original_pool_is_fallback": false
+    },
+    {
+      "class_id": 11,
+      "name": "dress",
+      "original_support": 1000,
+      "pure_support": 423,
+      "removed": 577,
+      "purity": 1.0,
+      "original_pool_is_fallback": false
+    },
+    {
+      "class_id": 12,
+      "name": "vest",
+      "original_support": 1000,
+      "pure_support": 673,
+      "removed": 327,
+      "purity": 1.0,
+      "original_pool_is_fallback": false
+    },
+    {
+      "class_id": 13,
+      "name": "underwear",
+      "original_support": 951,
+      "pure_support": 868,
+      "removed": 83,
+      "purity": 1.0,
+      "original_pool_is_fallback": false
+    }
+  ],
+  "Oracle_fullcluster": [
+    {
+      "class_id": 0,
+      "name": "T-shirt",
+      "original_support": 231,
+      "pure_support": 145,
+      "removed": 86,
+      "purity": 1.0,
+      "original_pool_is_fallback": false
+    },
+    {
+      "class_id": 1,
+      "name": "shirt",
+      "original_support": 505,
+      "pure_support": 444,
+      "removed": 61,
+      "purity": 1.0,
+      "original_pool_is_fallback": false
+    },
+    {
+      "class_id": 2,
+      "name": "knitwear",
+      "original_support": 281,
+      "pure_support": 152,
+      "removed": 129,
+      "purity": 1.0,
+      "original_pool_is_fallback": false
+    },
+    {
+      "class_id": 3,
+      "name": "chiffon",
+      "original_support": 1000,
+      "pure_support": 861,
+      "removed": 139,
+      "purity": 1.0,
+      "original_pool_is_fallback": false
+    },
+    {
+      "class_id": 4,
+      "name": "sweater",
+      "original_support": 109,
+      "pure_support": 44,
+      "removed": 65,
+      "purity": 1.0,
+      "original_pool_is_fallback": false
+    },
+    {
+      "class_id": 5,
+      "name": "hoodie",
+      "original_support": 596,
+      "pure_support": 554,
+      "removed": 42,
+      "purity": 1.0,
+      "original_pool_is_fallback": false
+    },
+    {
+      "class_id": 6,
+      "name": "windbreaker",
+      "original_support": 400,
+      "pure_support": 246,
+      "removed": 154,
+      "purity": 1.0,
+      "original_pool_is_fallback": false
+    },
+    {
+      "class_id": 7,
+      "name": "jacket",
+      "original_support": 49,
+      "pure_support": 20,
+      "removed": 29,
+      "purity": 1.0,
+      "original_pool_is_fallback": false
+    },
+    {
+      "class_id": 8,
+      "name": "down coat",
+      "original_support": 704,
+      "pure_support": 526,
+      "removed": 178,
+      "purity": 1.0,
+      "original_pool_is_fallback": false
+    },
+    {
+      "class_id": 9,
+      "name": "suit",
+      "original_support": 436,
+      "pure_support": 408,
+      "removed": 28,
+      "purity": 1.0,
+      "original_pool_is_fallback": false
+    },
+    {
+      "class_id": 10,
+      "name": "shawl",
+      "original_support": 713,
+      "pure_support": 711,
+      "removed": 2,
+      "purity": 1.0,
+      "original_pool_is_fallback": false
+    },
+    {
+      "class_id": 11,
+      "name": "dress",
+      "original_support": 1000,
+      "pure_support": 429,
+      "removed": 571,
+      "purity": 1.0,
+      "original_pool_is_fallback": false
+    },
+    {
+      "class_id": 12,
+      "name": "vest",
+      "original_support": 1000,
+      "pure_support": 673,
+      "removed": 327,
+      "purity": 1.0,
+      "original_pool_is_fallback": false
+    },
+    {
+      "class_id": 13,
+      "name": "underwear",
+      "original_support": 951,
+      "pure_support": 868,
+      "removed": 83,
+      "purity": 1.0,
+      "original_pool_is_fallback": false
+    }
+  ]
+}

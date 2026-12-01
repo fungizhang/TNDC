@@ -1,0 +1,79 @@
+{
+  "at_before": 1793587691.346569,
+  "key": "cifar100n_human_v3",
+  "seed": 45,
+  "pid": 1937263,
+  "job": "/home/zfj/projects/paper1/TNDC-main/revision4_20261013/results/ce_mechanism_cifar100n_human_s45_20261102_v3",
+  "status_before": {
+    "stage": "training",
+    "pid": 1937263,
+    "dataset": "cifar100n",
+    "condition": "human",
+    "seed": 45,
+    "gpu": 5,
+    "elapsed": 24862.661448955536,
+    "epoch": 12,
+    "batch": 251,
+    "total_batches": 1356,
+    "total_epochs": 50,
+    "counts": {
+      "ce": 15167,
+      "influence_half": 15167,
+      "glmask_e4": 15167,
+      "glmask_e41": 15167,
+      "joint": 15167
+    },
+    "peak_reserved_mib": 7008.0
+  },
+  "process_start_ticks": "99549924",
+  "actions": [
+    {
+      "args": [
+        "--get-state"
+      ],
+      "returncode": 0,
+      "stdout": "running\n",
+      "stderr": "",
+      "at": 1793587691.3949652
+    },
+    {
+      "args": [
+        "--action",
+        "lock",
+        "--timeout",
+        "15000"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": "",
+      "at": 1793587691.5767019
+    },
+    {
+      "args": [
+        "--action",
+        "checkpoint"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": "",
+      "at": 1793587693.891461
+    },
+    {
+      "args": [
+        "--get-state"
+      ],
+      "returncode": 0,
+      "stdout": "checkpointed\n",
+      "stderr": "",
+      "at": 1793587693.9386065
+    }
+  ],
+  "at_after": 1793587694.0417953,
+  "passed": true,
+  "cuda_state": "checkpointed",
+  "process_alive": true,
+  "gpu_allocation_released": true,
+  "model_or_features_written_to_disk": false,
+  "process_status": "Name:\tpython\nUmask:\t0002\nState:\tS (sleeping)\nTgid:\t1937263\nNgid:\t1937263\nPid:\t1937263\nPPid:\t1\nTracerPid:\t0\nUid:\t1010\t1010\t1010\t1010\nGid:\t1010\t1010\t1010\t1010\nFDSize:\t128\nGroups:\t1010 \nNStgid:\t1937263\nNSpid:\t1937263\nNSpgid:\t1937263\nNSsid:\t1937263\nVmPeak:\t28630028 kB\nVmSize:\t28621664 kB\nVmLck:\t       0 kB\nVmPin:\t       0 kB\nVmHWM:\t10350560 kB\nVmRSS:\t10281572 kB\nRssAnon:\t 9631500 kB\nRssFile:\t  453596 kB\nRssShmem:\t  196476 kB\nVmData:\t10797680 kB\nVmStk:\t     164 kB\nVmExe:\t    2040 kB\nVmLib:\t 3140496 kB\nVmPTE:\t   22224 kB\nVmSwap:\t       0 kB\nHugetlbPages:\t       0 kB\nCoreDumping:\t0\nTHP_enabled:\t1\nThreads:\t13\nSigQ:\t0/1286347\nSigPnd:\t0000000000000000\nShdPnd:\t0000000000000000\nSigBlk:\t0000000000000000\nSigIgn:\t0000000001001000\nSigCgt:\t0000000100010002\nCapInh:\t0000000000000000\nCapPrm:\t0000000000000000\nCapEff:\t0000000000000000\nCapBnd:\t000001ffffffffff\nCapAmb:\t0000000000000000\nNoNewPrivs:\t0\nSeccomp:\t0\nSeccomp_filters:\t0\nSpeculation_Store_Bypass:\tthread vulnerable\nSpeculationIndirectBranch:\tconditional enabled\nCpus_allowed:\tffffffff,ffffffff,ffffffff,ffffffff\nCpus_allowed_list:\t0-127\nMems_allowed:\t00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000003\nMems_allowed_list:\t0-1\nvoluntary_ctxt_switches:\t188756\nnonvoluntary_ctxt_switches:\t60607\n",
+  "gpu_processes_after": "1741768, 7334\n2308895, 8634\n1690377, 1534\n2713358, 1812\n1690385, 1534\n2714345, 1812\n1743005, 7334\n2098393, 8634\n1691986, 1534\n1721155, 7030\n1691988, 1534\n1721479, 7030\n"
+}

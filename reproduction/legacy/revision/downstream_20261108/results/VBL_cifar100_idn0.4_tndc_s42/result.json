@@ -1,0 +1,15 @@
+{
+  "status": "complete",
+  "method": "VBL",
+  "dataset": "cifar100",
+  "rate": 0.4,
+  "condition": "tndc",
+  "seed": 42,
+  "smoke": false,
+  "final_accuracy": 69.85,
+  "last10_accuracy": 69.79799999999999,
+  "primary_accuracy": 69.85,
+  "elapsed_seconds": 12082.220335245132,
+  "epochs": 200,
+  "peak_reserved_mib": 1504.0
+}

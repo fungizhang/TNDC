@@ -1,0 +1,111 @@
+{
+  "schema_version": 1,
+  "study": "CIFAR-N paired human-noise and clean-label mechanism generalization",
+  "runner_sha256": "17a5e9f348b48b3949c6a93c0aa62863b6a6d82dc57a0b52279c5647e58e97df",
+  "data_helper_sha256": "af854ede3212a3e2d4b8d5eb416f8211542a8536ba8a2a89ad3d47dd69560cf6",
+  "seeds": [
+    44,
+    45
+  ],
+  "conditions": [
+    "human",
+    "clean"
+  ],
+  "epochs": 50,
+  "warmup_epochs": 3,
+  "batch_size": 32,
+  "lr": 0.002,
+  "momentum": 0.9,
+  "weight_decay": 0.0005,
+  "cosine_T_max": 50,
+  "arms": [
+    "ce",
+    "influence_half",
+    "glmask_e4",
+    "glmask_e41",
+    "joint"
+  ],
+  "datasets": {
+    "cifar100n": {
+      "dataset": "cifar100n",
+      "source_sha256": {
+        "train": "735e79b04f092ca3d2e6d07f368c0a7d70d48c48d28865950cc24454cf45129b",
+        "test": "4b67687d9933c4db8f0831104447f15b93774f4f464bd0516f0f0f2ac83b7864",
+        "meta": "a5d4786345c961390f865e93b434dbd5c6904ce880667e0cb888c97d449f28b9",
+        "CIFAR-100_human.pt": "3ca5e261fcff3a50f5c19044daa342e6b5392eb0ef70c5b9761766f5f9c68192"
+      },
+      "prompt_source_sha256": "28e718da5bed37e9ef5fbf5186e45d7fe6dce8c5fbd5f33a27d9517c1fcceb0f",
+      "excluded_matching_test_n": 10,
+      "train_noise_rate_for_posthoc_report_only": 0.4019499377679436,
+      "split_sha256": "c78bf6b963428055f72ab353cfe5d498b4ea21cb56bed68b0b709abdd71792dc",
+      "counts": {
+        "train_ids": 43386,
+        "reference_ids": 1600,
+        "evaluation_ids": 5000,
+        "test_ids": 10000,
+        "excluded_train_ids": 14
+      },
+      "per_class": {
+        "R": 16,
+        "E": 50
+      },
+      "gpu_used": false,
+      "human_label_key": "noisy_label",
+      "expected_updates_per_arm": 67800
+    },
+    "cifar10n": {
+      "dataset": "cifar10n",
+      "source_sha256": {
+        "data_batch_1": "54636561a3ce25bd3e19253c6b0d8538147b0ae398331ac4a2d86c6d987368cd",
+        "data_batch_2": "766b2cef9fbc745cf056b3152224f7cf77163b330ea9a15f9392beb8b89bc5a8",
+        "data_batch_3": "0f00d98ebfb30b3ec0ad19f9756dc2630b89003e10525f5e148445e82aa6a1f9",
+        "data_batch_4": "3f7bb240661948b8f4d53e36ec720d8306f5668bd0071dcb4e6c947f78e9682b",
+        "data_batch_5": "d91802434d8376bbaeeadf58a737e3a1b12ac839077e931237e0dcd43adcb154",
+        "test_batch": "f53d8d457504f7cff4ea9e021afcf0e0ad8e24a91f3fc42091b8adef61157831",
+        "batches.meta": "f962466ef690d46b226450fb9aadc74ba4bc64a76aa526b5827fe4bc5c7125cb",
+        "CIFAR-10_human.pt": "873e69c39cb9b5e97fb6bae2d60bb59b38a5cbc31d2b868f7903dcb2b9dd2310"
+      },
+      "prompt_source_sha256": "28e718da5bed37e9ef5fbf5186e45d7fe6dce8c5fbd5f33a27d9517c1fcceb0f",
+      "excluded_matching_test_n": 0,
+      "train_noise_rate_for_posthoc_report_only": 0.40196595054722334,
+      "split_sha256": "d4b58b2d1436abee4ed57f369c56d0a69908fea8c576fd61a25228e4a7046f8f",
+      "counts": {
+        "train_ids": 49340,
+        "reference_ids": 160,
+        "evaluation_ids": 500,
+        "test_ids": 10000,
+        "excluded_train_ids": 0
+      },
+      "per_class": {
+        "R": 16,
+        "E": 50
+      },
+      "gpu_used": false,
+      "human_label_key": "worse_label",
+      "expected_updates_per_arm": 77100
+    }
+  },
+  "rules": {
+    "ce": "ordinary CE",
+    "influence_half": "epoch4 onward: own current gradient dot macro-R gradient <0 -> .5 else1; original batch denominator",
+    "glmask_e4": "epoch4 onward dot>0 ->1 else0; original batch denominator",
+    "glmask_e41": "same hard mask enabled epoch41 onward",
+    "joint": "epoch4 onward .5 noisy(or explicit clean-condition) CE+.5 R macroCE",
+    "all_zero_mask": "zero data gradient but retain SGD momentum and weight-decay step",
+    "reference": "official clean labels allowed; fixed 16/class; all five arms share R list",
+    "warmup": "epochs1-3 CE shared then clone ctx, momentum, scheduler, counters; all arms 50 passes",
+    "condition_pairing": "identical image IDs, initial context seed, epoch data-order/augmentation seeds; only train target source changes",
+    "selection": "group-disjoint R/E selected by fixed pixel-hash order and official class; noisy train is never filtered/reweighted by clean truth"
+  },
+  "endpoint": "fixed mean epochs46-50; E overall/macro primary; original test fixed report only; no best epoch/seed choice",
+  "splits": "R/E/train/test disjoint by SHA256 exact RGB group; no near-duplicate claim",
+  "model": "frozen CLIP ViT-B/16, 16 shared prompt tokens, FP32 prompt/text mathSDPA, default frozen visual FP16 autocast",
+  "storage": "no model or large feature disk saves; CPU RAM eval features only",
+  "preflight": "32 real augmented source images; legacy/math logits+grad, exact per-source vs JVP dot, weighted gradient and true SGD; rtol2e-4 atol2e-5, SGD <=2e-6, sign mismatch0",
+  "limitations": [
+    "prompt-learning mechanism track; not an original CNN/full-backbone benchmark",
+    "1600 clean R on CIFAR100N, 160 on CIFAR10N; clean resources explicitly accounted",
+    "two seeds; images/last5 epochs are not independent training repeats",
+    "CIFAR10N official file spells worst branch as worse_label"
+  ]
+}

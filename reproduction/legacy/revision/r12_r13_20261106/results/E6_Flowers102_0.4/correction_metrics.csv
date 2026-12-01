@@ -1,0 +1,421 @@
+method,group,n,before_accuracy,after_accuracy,changed,correct_to_wrong,wrong_to_correct,wrong_to_wrong
+Original,all,1020,0.592156862745098,0.592156862745098,0,0,0,0
+Original,NDC,28,0.2857142857142857,0.2857142857142857,0,0,0,0
+Original,non_NDC,992,0.6008064516129032,0.6008064516129032,0,0,0,0
+Original,class_0:pink primrose,8,0.625,0.625,0,0,0,0
+Original,class_1:hard-leaved pocket orchid,6,0.8333333333333334,0.8333333333333334,0,0,0,0
+Original,class_2:canterbury bells,12,0.5,0.5,0,0,0,0
+Original,class_3:sweet pea,7,0.7142857142857143,0.7142857142857143,0,0,0,0
+Original,class_4:english marigold,15,0.4666666666666667,0.4666666666666667,0,0,0,0
+Original,class_5:tiger lily,7,0.5714285714285714,0.5714285714285714,0,0,0,0
+Original,class_6:moon orchid,6,0.8333333333333334,0.8333333333333334,0,0,0,0
+Original,class_7:bird of paradise,15,0.4,0.4,0,0,0,0
+Original,class_8:monkshood,6,0.6666666666666666,0.6666666666666666,0,0,0,0
+Original,class_9:globe thistle,13,0.46153846153846156,0.46153846153846156,0,0,0,0
+Original,class_10:snapdragon,13,0.46153846153846156,0.46153846153846156,0,0,0,0
+Original,class_11:colt's foot,15,0.4666666666666667,0.4666666666666667,0,0,0,0
+Original,class_12:king protea,8,0.75,0.75,0,0,0,0
+Original,class_13:spear thistle,11,0.45454545454545453,0.45454545454545453,0,0,0,0
+Original,class_14:yellow iris,12,0.4166666666666667,0.4166666666666667,0,0,0,0
+Original,class_15:globe-flower,11,0.2727272727272727,0.2727272727272727,0,0,0,0
+Original,class_16:purple coneflower,12,0.5,0.5,0,0,0,0
+Original,class_17:peruvian lily,8,1.0,1.0,0,0,0,0
+Original,class_18:balloon flower,7,0.8571428571428571,0.8571428571428571,0,0,0,0
+Original,class_19:giant white arum lily,9,0.4444444444444444,0.4444444444444444,0,0,0,0
+Original,class_20:fire lily,8,0.75,0.75,0,0,0,0
+Original,class_21:pincushion flower,9,0.6666666666666666,0.6666666666666666,0,0,0,0
+Original,class_22:fritillary,6,1.0,1.0,0,0,0,0
+Original,class_23:red ginger,7,1.0,1.0,0,0,0,0
+Original,class_24:grape hyacinth,11,0.6363636363636364,0.6363636363636364,0,0,0,0
+Original,class_25:corn poppy,10,0.6,0.6,0,0,0,0
+Original,class_26:prince of wales feathers,9,0.7777777777777778,0.7777777777777778,0,0,0,0
+Original,class_27:stemless gentian,13,0.6153846153846154,0.6153846153846154,0,0,0,0
+Original,class_28:artichoke,13,0.46153846153846156,0.46153846153846156,0,0,0,0
+Original,class_29:sweet william,20,0.4,0.4,0,0,0,0
+Original,class_30:carnation,8,0.75,0.75,0,0,0,0
+Original,class_31:garden phlox,6,0.8333333333333334,0.8333333333333334,0,0,0,0
+Original,class_32:love in the mist,15,0.26666666666666666,0.26666666666666666,0,0,0,0
+Original,class_33:mexican aster,12,0.5,0.5,0,0,0,0
+Original,class_34:alpine sea holly,6,0.6666666666666666,0.6666666666666666,0,0,0,0
+Original,class_35:ruby-lipped cattleya,6,1.0,1.0,0,0,0,0
+Original,class_36:cape flower,6,0.6666666666666666,0.6666666666666666,0,0,0,0
+Original,class_37:great masterwort,13,0.5384615384615384,0.5384615384615384,0,0,0,0
+Original,class_38:siam tulip,16,0.4375,0.4375,0,0,0,0
+Original,class_39:lenten rose,7,0.8571428571428571,0.8571428571428571,0,0,0,0
+Original,class_40:barbeton daisy,7,1.0,1.0,0,0,0,0
+Original,class_41:daffodil,12,0.5,0.5,0,0,0,0
+Original,class_42:sword lily,8,0.875,0.875,0,0,0,0
+Original,class_43:poinsettia,9,0.5555555555555556,0.5555555555555556,0,0,0,0
+Original,class_44:bolero deep blue,7,0.8571428571428571,0.8571428571428571,0,0,0,0
+Original,class_45:wallflower,6,0.8333333333333334,0.8333333333333334,0,0,0,0
+Original,class_46:marigold,8,1.0,1.0,0,0,0,0
+Original,class_47:buttercup,9,1.0,1.0,0,0,0,0
+Original,class_48:oxeye daisy,12,0.5833333333333334,0.5833333333333334,0,0,0,0
+Original,class_49:common dandelion,12,0.5833333333333334,0.5833333333333334,0,0,0,0
+Original,class_50:petunia,10,0.7,0.7,0,0,0,0
+Original,class_51:wild pansy,15,0.4666666666666667,0.4666666666666667,0,0,0,0
+Original,class_52:primula,13,0.5384615384615384,0.5384615384615384,0,0,0,0
+Original,class_53:sunflower,6,1.0,1.0,0,0,0,0
+Original,class_54:pelargonium,9,0.6666666666666666,0.6666666666666666,0,0,0,0
+Original,class_55:bishop of llandaff,9,0.7777777777777778,0.7777777777777778,0,0,0,0
+Original,class_56:gaura,7,0.8571428571428571,0.8571428571428571,0,0,0,0
+Original,class_57:geranium,10,0.7,0.7,0,0,0,0
+Original,class_58:orange dahlia,12,0.5833333333333334,0.5833333333333334,0,0,0,0
+Original,class_59:pink-yellow dahlia?,6,0.8333333333333334,0.8333333333333334,0,0,0,0
+Original,class_60:cautleya spicata,6,0.8333333333333334,0.8333333333333334,0,0,0,0
+Original,class_61:japanese anemone,13,0.5384615384615384,0.5384615384615384,0,0,0,0
+Original,class_62:black-eyed susan,10,0.5,0.5,0,0,0,0
+Original,class_63:silverbush,12,0.4166666666666667,0.4166666666666667,0,0,0,0
+Original,class_64:californian poppy,11,0.45454545454545453,0.45454545454545453,0,0,0,0
+Original,class_65:osteospermum,9,0.5555555555555556,0.5555555555555556,0,0,0,0
+Original,class_66:spring crocus,6,1.0,1.0,0,0,0,0
+Original,class_67:bearded iris,19,0.42105263157894735,0.42105263157894735,0,0,0,0
+Original,class_68:windflower,18,0.5,0.5,0,0,0,0
+Original,class_69:tree poppy,11,0.45454545454545453,0.45454545454545453,0,0,0,0
+Original,class_70:gazania,16,0.4375,0.4375,0,0,0,0
+Original,class_71:azalea,10,0.5,0.5,0,0,0,0
+Original,class_72:water lily,8,0.75,0.75,0,0,0,0
+Original,class_73:rose,7,0.8571428571428571,0.8571428571428571,0,0,0,0
+Original,class_74:thorn apple,13,0.5384615384615384,0.5384615384615384,0,0,0,0
+Original,class_75:morning glory,10,0.5,0.5,0,0,0,0
+Original,class_76:passion flower,12,0.5,0.5,0,0,0,0
+Original,class_77:lotus,10,0.6,0.6,0,0,0,0
+Original,class_78:toad lily,8,0.625,0.625,0,0,0,0
+Original,class_79:anthurium,12,0.6666666666666666,0.6666666666666666,0,0,0,0
+Original,class_80:frangipani,5,0.6,0.6,0,0,0,0
+Original,class_81:clematis,7,0.7142857142857143,0.7142857142857143,0,0,0,0
+Original,class_82:hibiscus,7,1.0,1.0,0,0,0,0
+Original,class_83:columbine,7,0.5714285714285714,0.5714285714285714,0,0,0,0
+Original,class_84:desert-rose,15,0.6,0.6,0,0,0,0
+Original,class_85:tree mallow,10,0.7,0.7,0,0,0,0
+Original,class_86:magnolia,11,0.45454545454545453,0.45454545454545453,0,0,0,0
+Original,class_87:cyclamen,12,0.5833333333333334,0.5833333333333334,0,0,0,0
+Original,class_88:watercress,16,0.375,0.375,0,0,0,0
+Original,class_89:canna lily,9,0.7777777777777778,0.7777777777777778,0,0,0,0
+Original,class_90:hippeastrum,4,0.5,0.5,0,0,0,0
+Original,class_91:bee balm,12,0.5,0.5,0,0,0,0
+Original,class_92:ball moss,13,0.3076923076923077,0.3076923076923077,0,0,0,0
+Original,class_93:foxglove,7,0.7142857142857143,0.7142857142857143,0,0,0,0
+Original,class_94:bougainvillea,10,0.6,0.6,0,0,0,0
+Original,class_95:camellia,10,0.3,0.3,0,0,0,0
+Original,class_96:mallow,5,1.0,1.0,0,0,0,0
+Original,class_97:mexican petunia,17,0.35294117647058826,0.35294117647058826,0,0,0,0
+Original,class_98:bromelia,7,1.0,1.0,0,0,0,0
+Original,class_99:blanket flower,8,0.5,0.5,0,0,0,0
+Original,class_100:trumpet creeper,11,0.6363636363636364,0.6363636363636364,0,0,0,0
+Original,class_101:blackberry lily,7,0.7142857142857143,0.7142857142857143,0,0,0,0
+TNDC,all,1020,0.592156862745098,0.9088235294117647,352,10,333,9
+TNDC,NDC,28,0.2857142857142857,0.5714285714285714,12,2,10,0
+TNDC,non_NDC,992,0.6008064516129032,0.9183467741935484,340,8,323,9
+TNDC,class_0:pink primrose,8,0.625,0.875,2,0,2,0
+TNDC,class_1:hard-leaved pocket orchid,6,0.8333333333333334,1.0,1,0,1,0
+TNDC,class_2:canterbury bells,12,0.5,1.0,6,0,6,0
+TNDC,class_3:sweet pea,7,0.7142857142857143,1.0,2,0,2,0
+TNDC,class_4:english marigold,15,0.4666666666666667,1.0,8,0,8,0
+TNDC,class_5:tiger lily,7,0.5714285714285714,1.0,3,0,3,0
+TNDC,class_6:moon orchid,6,0.8333333333333334,1.0,1,0,1,0
+TNDC,class_7:bird of paradise,15,0.4,0.9333333333333333,8,0,8,0
+TNDC,class_8:monkshood,6,0.6666666666666666,0.8333333333333334,1,0,1,0
+TNDC,class_9:globe thistle,13,0.46153846153846156,0.9230769230769231,7,0,6,1
+TNDC,class_10:snapdragon,13,0.46153846153846156,1.0,7,0,7,0
+TNDC,class_11:colt's foot,15,0.4666666666666667,0.8666666666666667,6,0,6,0
+TNDC,class_12:king protea,8,0.75,0.875,1,0,1,0
+TNDC,class_13:spear thistle,11,0.45454545454545453,0.8181818181818182,4,0,4,0
+TNDC,class_14:yellow iris,12,0.4166666666666667,0.75,5,0,4,1
+TNDC,class_15:globe-flower,11,0.2727272727272727,0.7272727272727273,9,2,7,0
+TNDC,class_16:purple coneflower,12,0.5,1.0,6,0,6,0
+TNDC,class_17:peruvian lily,8,1.0,1.0,0,0,0,0
+TNDC,class_18:balloon flower,7,0.8571428571428571,1.0,1,0,1,0
+TNDC,class_19:giant white arum lily,9,0.4444444444444444,1.0,5,0,5,0
+TNDC,class_20:fire lily,8,0.75,1.0,2,0,2,0
+TNDC,class_21:pincushion flower,9,0.6666666666666666,1.0,3,0,3,0
+TNDC,class_22:fritillary,6,1.0,1.0,0,0,0,0
+TNDC,class_23:red ginger,7,1.0,1.0,0,0,0,0
+TNDC,class_24:grape hyacinth,11,0.6363636363636364,1.0,4,0,4,0
+TNDC,class_25:corn poppy,10,0.6,0.9,4,0,3,1
+TNDC,class_26:prince of wales feathers,9,0.7777777777777778,1.0,2,0,2,0
+TNDC,class_27:stemless gentian,13,0.6153846153846154,0.8461538461538461,3,0,3,0
+TNDC,class_28:artichoke,13,0.46153846153846156,0.9230769230769231,6,0,6,0
+TNDC,class_29:sweet william,20,0.4,0.85,9,0,9,0
+TNDC,class_30:carnation,8,0.75,0.75,0,0,0,0
+TNDC,class_31:garden phlox,6,0.8333333333333334,1.0,1,0,1,0
+TNDC,class_32:love in the mist,15,0.26666666666666666,0.8,8,0,8,0
+TNDC,class_33:mexican aster,12,0.5,0.9166666666666666,5,0,5,0
+TNDC,class_34:alpine sea holly,6,0.6666666666666666,1.0,2,0,2,0
+TNDC,class_35:ruby-lipped cattleya,6,1.0,1.0,0,0,0,0
+TNDC,class_36:cape flower,6,0.6666666666666666,1.0,2,0,2,0
+TNDC,class_37:great masterwort,13,0.5384615384615384,0.9230769230769231,5,0,5,0
+TNDC,class_38:siam tulip,16,0.4375,0.5625,14,6,8,0
+TNDC,class_39:lenten rose,7,0.8571428571428571,1.0,1,0,1,0
+TNDC,class_40:barbeton daisy,7,1.0,1.0,0,0,0,0
+TNDC,class_41:daffodil,12,0.5,1.0,6,0,6,0
+TNDC,class_42:sword lily,8,0.875,1.0,1,0,1,0
+TNDC,class_43:poinsettia,9,0.5555555555555556,1.0,4,0,4,0
+TNDC,class_44:bolero deep blue,7,0.8571428571428571,1.0,1,0,1,0
+TNDC,class_45:wallflower,6,0.8333333333333334,1.0,1,0,1,0
+TNDC,class_46:marigold,8,1.0,1.0,0,0,0,0
+TNDC,class_47:buttercup,9,1.0,1.0,0,0,0,0
+TNDC,class_48:oxeye daisy,12,0.5833333333333334,1.0,5,0,5,0
+TNDC,class_49:common dandelion,12,0.5833333333333334,0.8333333333333334,4,0,3,1
+TNDC,class_50:petunia,10,0.7,0.9,2,0,2,0
+TNDC,class_51:wild pansy,15,0.4666666666666667,0.9333333333333333,7,0,7,0
+TNDC,class_52:primula,13,0.5384615384615384,0.6153846153846154,4,0,1,3
+TNDC,class_53:sunflower,6,1.0,1.0,0,0,0,0
+TNDC,class_54:pelargonium,9,0.6666666666666666,0.8888888888888888,2,0,2,0
+TNDC,class_55:bishop of llandaff,9,0.7777777777777778,0.8888888888888888,1,0,1,0
+TNDC,class_56:gaura,7,0.8571428571428571,1.0,1,0,1,0
+TNDC,class_57:geranium,10,0.7,1.0,3,0,3,0
+TNDC,class_58:orange dahlia,12,0.5833333333333334,1.0,5,0,5,0
+TNDC,class_59:pink-yellow dahlia?,6,0.8333333333333334,0.8333333333333334,0,0,0,0
+TNDC,class_60:cautleya spicata,6,0.8333333333333334,1.0,1,0,1,0
+TNDC,class_61:japanese anemone,13,0.5384615384615384,0.9230769230769231,5,0,5,0
+TNDC,class_62:black-eyed susan,10,0.5,1.0,5,0,5,0
+TNDC,class_63:silverbush,12,0.4166666666666667,0.9166666666666666,6,0,6,0
+TNDC,class_64:californian poppy,11,0.45454545454545453,0.8181818181818182,4,0,4,0
+TNDC,class_65:osteospermum,9,0.5555555555555556,0.7777777777777778,2,0,2,0
+TNDC,class_66:spring crocus,6,1.0,1.0,0,0,0,0
+TNDC,class_67:bearded iris,19,0.42105263157894735,0.8421052631578947,8,0,8,0
+TNDC,class_68:windflower,18,0.5,1.0,9,0,9,0
+TNDC,class_69:tree poppy,11,0.45454545454545453,0.9090909090909091,5,0,5,0
+TNDC,class_70:gazania,16,0.4375,0.9375,9,0,8,1
+TNDC,class_71:azalea,10,0.5,0.9,4,0,4,0
+TNDC,class_72:water lily,8,0.75,1.0,2,0,2,0
+TNDC,class_73:rose,7,0.8571428571428571,1.0,1,0,1,0
+TNDC,class_74:thorn apple,13,0.5384615384615384,0.9230769230769231,5,0,5,0
+TNDC,class_75:morning glory,10,0.5,0.9,4,0,4,0
+TNDC,class_76:passion flower,12,0.5,0.9166666666666666,5,0,5,0
+TNDC,class_77:lotus,10,0.6,0.8,2,0,2,0
+TNDC,class_78:toad lily,8,0.625,0.75,1,0,1,0
+TNDC,class_79:anthurium,12,0.6666666666666666,0.9166666666666666,3,0,3,0
+TNDC,class_80:frangipani,5,0.6,1.0,2,0,2,0
+TNDC,class_81:clematis,7,0.7142857142857143,1.0,2,0,2,0
+TNDC,class_82:hibiscus,7,1.0,1.0,0,0,0,0
+TNDC,class_83:columbine,7,0.5714285714285714,1.0,3,0,3,0
+TNDC,class_84:desert-rose,15,0.6,0.9333333333333333,5,0,5,0
+TNDC,class_85:tree mallow,10,0.7,1.0,3,0,3,0
+TNDC,class_86:magnolia,11,0.45454545454545453,0.8181818181818182,4,0,4,0
+TNDC,class_87:cyclamen,12,0.5833333333333334,0.9166666666666666,5,0,4,1
+TNDC,class_88:watercress,16,0.375,0.75,6,0,6,0
+TNDC,class_89:canna lily,9,0.7777777777777778,0.8888888888888888,1,0,1,0
+TNDC,class_90:hippeastrum,4,0.5,1.0,2,0,2,0
+TNDC,class_91:bee balm,12,0.5,1.0,6,0,6,0
+TNDC,class_92:ball moss,13,0.3076923076923077,0.3076923076923077,4,2,2,0
+TNDC,class_93:foxglove,7,0.7142857142857143,1.0,2,0,2,0
+TNDC,class_94:bougainvillea,10,0.6,1.0,4,0,4,0
+TNDC,class_95:camellia,10,0.3,0.8,5,0,5,0
+TNDC,class_96:mallow,5,1.0,1.0,0,0,0,0
+TNDC,class_97:mexican petunia,17,0.35294117647058826,0.8823529411764706,9,0,9,0
+TNDC,class_98:bromelia,7,1.0,1.0,0,0,0,0
+TNDC,class_99:blanket flower,8,0.5,0.875,3,0,3,0
+TNDC,class_100:trumpet creeper,11,0.6363636363636364,0.9090909090909091,3,0,3,0
+TNDC,class_101:blackberry lily,7,0.7142857142857143,0.8571428571428571,1,0,1,0
+LRA_star,all,1020,0.592156862745098,0.6039215686274509,502,203,215,84
+LRA_star,NDC,28,0.2857142857142857,0.4642857142857143,17,4,9,4
+LRA_star,non_NDC,992,0.6008064516129032,0.6078629032258065,485,199,206,80
+LRA_star,class_0:pink primrose,8,0.625,0.5,5,3,2,0
+LRA_star,class_1:hard-leaved pocket orchid,6,0.8333333333333334,0.16666666666666666,5,4,0,1
+LRA_star,class_2:canterbury bells,12,0.5,0.5,5,2,2,1
+LRA_star,class_3:sweet pea,7,0.7142857142857143,0.8571428571428571,3,1,2,0
+LRA_star,class_4:english marigold,15,0.4666666666666667,0.8666666666666667,8,0,6,2
+LRA_star,class_5:tiger lily,7,0.5714285714285714,0.2857142857142857,4,2,0,2
+LRA_star,class_6:moon orchid,6,0.8333333333333334,0.6666666666666666,3,2,1,0
+LRA_star,class_7:bird of paradise,15,0.4,0.6,7,2,5,0
+LRA_star,class_8:monkshood,6,0.6666666666666666,0.5,4,2,1,1
+LRA_star,class_9:globe thistle,13,0.46153846153846156,0.6923076923076923,4,0,3,1
+LRA_star,class_10:snapdragon,13,0.46153846153846156,0.7692307692307693,4,0,4,0
+LRA_star,class_11:colt's foot,15,0.4666666666666667,0.6,12,4,6,2
+LRA_star,class_12:king protea,8,0.75,0.75,4,2,2,0
+LRA_star,class_13:spear thistle,11,0.45454545454545453,0.36363636363636365,5,3,2,0
+LRA_star,class_14:yellow iris,12,0.4166666666666667,0.5833333333333334,7,2,4,1
+LRA_star,class_15:globe-flower,11,0.2727272727272727,0.5454545454545454,7,2,5,0
+LRA_star,class_16:purple coneflower,12,0.5,0.5833333333333334,7,2,3,2
+LRA_star,class_17:peruvian lily,8,1.0,0.625,3,3,0,0
+LRA_star,class_18:balloon flower,7,0.8571428571428571,1.0,1,0,1,0
+LRA_star,class_19:giant white arum lily,9,0.4444444444444444,0.5555555555555556,5,2,3,0
+LRA_star,class_20:fire lily,8,0.75,0.875,2,0,1,1
+LRA_star,class_21:pincushion flower,9,0.6666666666666666,0.6666666666666666,5,2,2,1
+LRA_star,class_22:fritillary,6,1.0,0.8333333333333334,1,1,0,0
+LRA_star,class_23:red ginger,7,1.0,0.42857142857142855,4,4,0,0
+LRA_star,class_24:grape hyacinth,11,0.6363636363636364,0.5454545454545454,7,4,3,0
+LRA_star,class_25:corn poppy,10,0.6,0.5,4,2,1,1
+LRA_star,class_26:prince of wales feathers,9,0.7777777777777778,0.6666666666666666,4,2,1,1
+LRA_star,class_27:stemless gentian,13,0.6153846153846154,0.6153846153846154,7,3,3,1
+LRA_star,class_28:artichoke,13,0.46153846153846156,0.46153846153846156,11,4,4,3
+LRA_star,class_29:sweet william,20,0.4,0.75,10,1,8,1
+LRA_star,class_30:carnation,8,0.75,0.625,4,2,1,1
+LRA_star,class_31:garden phlox,6,0.8333333333333334,0.6666666666666666,3,2,1,0
+LRA_star,class_32:love in the mist,15,0.26666666666666666,0.4666666666666667,13,3,6,4
+LRA_star,class_33:mexican aster,12,0.5,0.5833333333333334,3,1,2,0
+LRA_star,class_34:alpine sea holly,6,0.6666666666666666,0.3333333333333333,4,3,1,0
+LRA_star,class_35:ruby-lipped cattleya,6,1.0,0.8333333333333334,1,1,0,0
+LRA_star,class_36:cape flower,6,0.6666666666666666,0.8333333333333334,2,0,1,1
+LRA_star,class_37:great masterwort,13,0.5384615384615384,0.5384615384615384,8,3,3,2
+LRA_star,class_38:siam tulip,16,0.4375,0.5625,6,2,4,0
+LRA_star,class_39:lenten rose,7,0.8571428571428571,0.5714285714285714,4,3,1,0
+LRA_star,class_40:barbeton daisy,7,1.0,1.0,0,0,0,0
+LRA_star,class_41:daffodil,12,0.5,0.4166666666666667,4,2,1,1
+LRA_star,class_42:sword lily,8,0.875,0.75,3,2,1,0
+LRA_star,class_43:poinsettia,9,0.5555555555555556,0.1111111111111111,7,4,0,3
+LRA_star,class_44:bolero deep blue,7,0.8571428571428571,0.5714285714285714,4,3,1,0
+LRA_star,class_45:wallflower,6,0.8333333333333334,0.6666666666666666,3,2,1,0
+LRA_star,class_46:marigold,8,1.0,0.875,1,1,0,0
+LRA_star,class_47:buttercup,9,1.0,1.0,0,0,0,0
+LRA_star,class_48:oxeye daisy,12,0.5833333333333334,0.5,8,4,3,1
+LRA_star,class_49:common dandelion,12,0.5833333333333334,0.75,4,1,3,0
+LRA_star,class_50:petunia,10,0.7,0.6,4,2,1,1
+LRA_star,class_51:wild pansy,15,0.4666666666666667,0.6,9,2,4,3
+LRA_star,class_52:primula,13,0.5384615384615384,0.38461538461538464,7,3,1,3
+LRA_star,class_53:sunflower,6,1.0,0.8333333333333334,1,1,0,0
+LRA_star,class_54:pelargonium,9,0.6666666666666666,0.2222222222222222,8,6,2,0
+LRA_star,class_55:bishop of llandaff,9,0.7777777777777778,0.7777777777777778,2,1,1,0
+LRA_star,class_56:gaura,7,0.8571428571428571,0.7142857142857143,3,2,1,0
+LRA_star,class_57:geranium,10,0.7,0.7,6,3,3,0
+LRA_star,class_58:orange dahlia,12,0.5833333333333334,0.8333333333333334,5,0,3,2
+LRA_star,class_59:pink-yellow dahlia?,6,0.8333333333333334,0.6666666666666666,3,2,1,0
+LRA_star,class_60:cautleya spicata,6,0.8333333333333334,0.3333333333333333,5,4,1,0
+LRA_star,class_61:japanese anemone,13,0.5384615384615384,0.6153846153846154,6,2,3,1
+LRA_star,class_62:black-eyed susan,10,0.5,0.6,6,2,3,1
+LRA_star,class_63:silverbush,12,0.4166666666666667,0.5,5,2,3,0
+LRA_star,class_64:californian poppy,11,0.45454545454545453,0.6363636363636364,7,2,4,1
+LRA_star,class_65:osteospermum,9,0.5555555555555556,0.5555555555555556,5,2,2,1
+LRA_star,class_66:spring crocus,6,1.0,0.3333333333333333,4,4,0,0
+LRA_star,class_67:bearded iris,19,0.42105263157894735,0.6842105263157895,10,1,6,3
+LRA_star,class_68:windflower,18,0.5,0.7222222222222222,6,0,4,2
+LRA_star,class_69:tree poppy,11,0.45454545454545453,0.6363636363636364,6,1,3,2
+LRA_star,class_70:gazania,16,0.4375,0.5625,13,5,7,1
+LRA_star,class_71:azalea,10,0.5,0.7,5,1,3,1
+LRA_star,class_72:water lily,8,0.75,0.5,4,2,0,2
+LRA_star,class_73:rose,7,0.8571428571428571,1.0,1,0,1,0
+LRA_star,class_74:thorn apple,13,0.5384615384615384,0.6923076923076923,6,2,4,0
+LRA_star,class_75:morning glory,10,0.5,0.7,6,2,4,0
+LRA_star,class_76:passion flower,12,0.5,0.5833333333333334,7,2,3,2
+LRA_star,class_77:lotus,10,0.6,0.7,7,3,4,0
+LRA_star,class_78:toad lily,8,0.625,0.625,5,2,2,1
+LRA_star,class_79:anthurium,12,0.6666666666666666,0.75,2,0,1,1
+LRA_star,class_80:frangipani,5,0.6,0.2,5,3,1,1
+LRA_star,class_81:clematis,7,0.7142857142857143,0.5714285714285714,5,3,2,0
+LRA_star,class_82:hibiscus,7,1.0,0.8571428571428571,1,1,0,0
+LRA_star,class_83:columbine,7,0.5714285714285714,0.2857142857142857,4,3,1,0
+LRA_star,class_84:desert-rose,15,0.6,0.7333333333333333,5,0,2,3
+LRA_star,class_85:tree mallow,10,0.7,0.8,3,1,2,0
+LRA_star,class_86:magnolia,11,0.45454545454545453,0.45454545454545453,4,2,2,0
+LRA_star,class_87:cyclamen,12,0.5833333333333334,0.6666666666666666,6,1,2,3
+LRA_star,class_88:watercress,16,0.375,0.5,9,3,5,1
+LRA_star,class_89:canna lily,9,0.7777777777777778,0.4444444444444444,5,3,0,2
+LRA_star,class_90:hippeastrum,4,0.5,0.5,2,1,1,0
+LRA_star,class_91:bee balm,12,0.5,0.5,5,2,2,1
+LRA_star,class_92:ball moss,13,0.3076923076923077,0.46153846153846156,4,1,3,0
+LRA_star,class_93:foxglove,7,0.7142857142857143,0.7142857142857143,2,1,1,0
+LRA_star,class_94:bougainvillea,10,0.6,0.4,7,3,1,3
+LRA_star,class_95:camellia,10,0.3,0.5,6,1,3,2
+LRA_star,class_96:mallow,5,1.0,0.4,3,3,0,0
+LRA_star,class_97:mexican petunia,17,0.35294117647058826,0.47058823529411764,7,2,4,1
+LRA_star,class_98:bromelia,7,1.0,0.7142857142857143,2,2,0,0
+LRA_star,class_99:blanket flower,8,0.5,0.5,4,1,1,2
+LRA_star,class_100:trumpet creeper,11,0.6363636363636364,0.5454545454545454,4,2,1,1
+LRA_star,class_101:blackberry lily,7,0.7142857142857143,0.42857142857142855,5,3,1,1
+DLD_star,all,1020,0.592156862745098,0.0,1017,604,0,413
+DLD_star,NDC,28,0.2857142857142857,0.0,28,8,0,20
+DLD_star,non_NDC,992,0.6008064516129032,0.0,989,596,0,393
+DLD_star,class_0:pink primrose,8,0.625,0.0,8,5,0,3
+DLD_star,class_1:hard-leaved pocket orchid,6,0.8333333333333334,0.0,6,5,0,1
+DLD_star,class_2:canterbury bells,12,0.5,0.0,12,6,0,6
+DLD_star,class_3:sweet pea,7,0.7142857142857143,0.0,7,5,0,2
+DLD_star,class_4:english marigold,15,0.4666666666666667,0.0,15,7,0,8
+DLD_star,class_5:tiger lily,7,0.5714285714285714,0.0,7,4,0,3
+DLD_star,class_6:moon orchid,6,0.8333333333333334,0.0,6,5,0,1
+DLD_star,class_7:bird of paradise,15,0.4,0.0,15,6,0,9
+DLD_star,class_8:monkshood,6,0.6666666666666666,0.0,6,4,0,2
+DLD_star,class_9:globe thistle,13,0.46153846153846156,0.0,13,6,0,7
+DLD_star,class_10:snapdragon,13,0.46153846153846156,0.0,13,6,0,7
+DLD_star,class_11:colt's foot,15,0.4666666666666667,0.0,15,7,0,8
+DLD_star,class_12:king protea,8,0.75,0.0,8,6,0,2
+DLD_star,class_13:spear thistle,11,0.45454545454545453,0.0,11,5,0,6
+DLD_star,class_14:yellow iris,12,0.4166666666666667,0.0,12,5,0,7
+DLD_star,class_15:globe-flower,11,0.2727272727272727,0.0,11,3,0,8
+DLD_star,class_16:purple coneflower,12,0.5,0.0,12,6,0,6
+DLD_star,class_17:peruvian lily,8,1.0,0.0,8,8,0,0
+DLD_star,class_18:balloon flower,7,0.8571428571428571,0.0,7,6,0,1
+DLD_star,class_19:giant white arum lily,9,0.4444444444444444,0.0,9,4,0,5
+DLD_star,class_20:fire lily,8,0.75,0.0,8,6,0,2
+DLD_star,class_21:pincushion flower,9,0.6666666666666666,0.0,9,6,0,3
+DLD_star,class_22:fritillary,6,1.0,0.0,6,6,0,0
+DLD_star,class_23:red ginger,7,1.0,0.0,7,7,0,0
+DLD_star,class_24:grape hyacinth,11,0.6363636363636364,0.0,11,7,0,4
+DLD_star,class_25:corn poppy,10,0.6,0.0,10,6,0,4
+DLD_star,class_26:prince of wales feathers,9,0.7777777777777778,0.0,9,7,0,2
+DLD_star,class_27:stemless gentian,13,0.6153846153846154,0.0,13,8,0,5
+DLD_star,class_28:artichoke,13,0.46153846153846156,0.0,13,6,0,7
+DLD_star,class_29:sweet william,20,0.4,0.0,20,8,0,12
+DLD_star,class_30:carnation,8,0.75,0.0,8,6,0,2
+DLD_star,class_31:garden phlox,6,0.8333333333333334,0.0,6,5,0,1
+DLD_star,class_32:love in the mist,15,0.26666666666666666,0.0,15,4,0,11
+DLD_star,class_33:mexican aster,12,0.5,0.0,12,6,0,6
+DLD_star,class_34:alpine sea holly,6,0.6666666666666666,0.0,6,4,0,2
+DLD_star,class_35:ruby-lipped cattleya,6,1.0,0.0,6,6,0,0
+DLD_star,class_36:cape flower,6,0.6666666666666666,0.0,6,4,0,2
+DLD_star,class_37:great masterwort,13,0.5384615384615384,0.0,13,7,0,6
+DLD_star,class_38:siam tulip,16,0.4375,0.0,16,7,0,9
+DLD_star,class_39:lenten rose,7,0.8571428571428571,0.0,7,6,0,1
+DLD_star,class_40:barbeton daisy,7,1.0,0.0,7,7,0,0
+DLD_star,class_41:daffodil,12,0.5,0.0,12,6,0,6
+DLD_star,class_42:sword lily,8,0.875,0.0,8,7,0,1
+DLD_star,class_43:poinsettia,9,0.5555555555555556,0.0,9,5,0,4
+DLD_star,class_44:bolero deep blue,7,0.8571428571428571,0.0,7,6,0,1
+DLD_star,class_45:wallflower,6,0.8333333333333334,0.0,6,5,0,1
+DLD_star,class_46:marigold,8,1.0,0.0,8,8,0,0
+DLD_star,class_47:buttercup,9,1.0,0.0,9,9,0,0
+DLD_star,class_48:oxeye daisy,12,0.5833333333333334,0.0,12,7,0,5
+DLD_star,class_49:common dandelion,12,0.5833333333333334,0.0,12,7,0,5
+DLD_star,class_50:petunia,10,0.7,0.0,10,7,0,3
+DLD_star,class_51:wild pansy,15,0.4666666666666667,0.0,15,7,0,8
+DLD_star,class_52:primula,13,0.5384615384615384,0.0,13,7,0,6
+DLD_star,class_53:sunflower,6,1.0,0.0,6,6,0,0
+DLD_star,class_54:pelargonium,9,0.6666666666666666,0.0,9,6,0,3
+DLD_star,class_55:bishop of llandaff,9,0.7777777777777778,0.0,8,7,0,1
+DLD_star,class_56:gaura,7,0.8571428571428571,0.0,7,6,0,1
+DLD_star,class_57:geranium,10,0.7,0.0,10,7,0,3
+DLD_star,class_58:orange dahlia,12,0.5833333333333334,0.0,12,7,0,5
+DLD_star,class_59:pink-yellow dahlia?,6,0.8333333333333334,0.0,6,5,0,1
+DLD_star,class_60:cautleya spicata,6,0.8333333333333334,0.0,6,5,0,1
+DLD_star,class_61:japanese anemone,13,0.5384615384615384,0.0,12,7,0,5
+DLD_star,class_62:black-eyed susan,10,0.5,0.0,10,5,0,5
+DLD_star,class_63:silverbush,12,0.4166666666666667,0.0,12,5,0,7
+DLD_star,class_64:californian poppy,11,0.45454545454545453,0.0,10,5,0,5
+DLD_star,class_65:osteospermum,9,0.5555555555555556,0.0,9,5,0,4
+DLD_star,class_66:spring crocus,6,1.0,0.0,6,6,0,0
+DLD_star,class_67:bearded iris,19,0.42105263157894735,0.0,19,8,0,11
+DLD_star,class_68:windflower,18,0.5,0.0,18,9,0,9
+DLD_star,class_69:tree poppy,11,0.45454545454545453,0.0,11,5,0,6
+DLD_star,class_70:gazania,16,0.4375,0.0,16,7,0,9
+DLD_star,class_71:azalea,10,0.5,0.0,10,5,0,5
+DLD_star,class_72:water lily,8,0.75,0.0,8,6,0,2
+DLD_star,class_73:rose,7,0.8571428571428571,0.0,7,6,0,1
+DLD_star,class_74:thorn apple,13,0.5384615384615384,0.0,13,7,0,6
+DLD_star,class_75:morning glory,10,0.5,0.0,10,5,0,5
+DLD_star,class_76:passion flower,12,0.5,0.0,12,6,0,6
+DLD_star,class_77:lotus,10,0.6,0.0,10,6,0,4
+DLD_star,class_78:toad lily,8,0.625,0.0,8,5,0,3
+DLD_star,class_79:anthurium,12,0.6666666666666666,0.0,12,8,0,4
+DLD_star,class_80:frangipani,5,0.6,0.0,5,3,0,2
+DLD_star,class_81:clematis,7,0.7142857142857143,0.0,7,5,0,2
+DLD_star,class_82:hibiscus,7,1.0,0.0,7,7,0,0
+DLD_star,class_83:columbine,7,0.5714285714285714,0.0,7,4,0,3
+DLD_star,class_84:desert-rose,15,0.6,0.0,15,9,0,6
+DLD_star,class_85:tree mallow,10,0.7,0.0,10,7,0,3
+DLD_star,class_86:magnolia,11,0.45454545454545453,0.0,11,5,0,6
+DLD_star,class_87:cyclamen,12,0.5833333333333334,0.0,12,7,0,5
+DLD_star,class_88:watercress,16,0.375,0.0,16,6,0,10
+DLD_star,class_89:canna lily,9,0.7777777777777778,0.0,9,7,0,2
+DLD_star,class_90:hippeastrum,4,0.5,0.0,4,2,0,2
+DLD_star,class_91:bee balm,12,0.5,0.0,12,6,0,6
+DLD_star,class_92:ball moss,13,0.3076923076923077,0.0,13,4,0,9
+DLD_star,class_93:foxglove,7,0.7142857142857143,0.0,7,5,0,2
+DLD_star,class_94:bougainvillea,10,0.6,0.0,10,6,0,4
+DLD_star,class_95:camellia,10,0.3,0.0,10,3,0,7
+DLD_star,class_96:mallow,5,1.0,0.0,5,5,0,0
+DLD_star,class_97:mexican petunia,17,0.35294117647058826,0.0,17,6,0,11
+DLD_star,class_98:bromelia,7,1.0,0.0,7,7,0,0
+DLD_star,class_99:blanket flower,8,0.5,0.0,8,4,0,4
+DLD_star,class_100:trumpet creeper,11,0.6363636363636364,0.0,11,7,0,4
+DLD_star,class_101:blackberry lily,7,0.7142857142857143,0.0,7,5,0,2

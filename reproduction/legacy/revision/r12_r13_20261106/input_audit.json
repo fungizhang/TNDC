@@ -1,0 +1,37 @@
+[
+  {
+    "name": "StanfordCars",
+    "n": 8144,
+    "k": 196,
+    "split": "official train via tanganke/stanford_cars mirror; original encoded image bytes preserved",
+    "sample": "/mnt/zfj/NewEra/Datasets/NLL_IDN_20261019/cars/images/0.image"
+  },
+  {
+    "name": "OxfordPets",
+    "n": 3680,
+    "k": 37,
+    "split": "official train via HF mirror; original encoded image bytes preserved; source recorded in *_tree.json",
+    "sample": "/mnt/zfj/NewEra/Datasets/NLL_IDN_20261019/pets/images/0.image"
+  },
+  {
+    "name": "Flowers102",
+    "n": 1020,
+    "k": 102,
+    "split": "official train via HF mirror; original encoded image bytes preserved; source recorded in *_tree.json",
+    "sample": "/mnt/zfj/NewEra/Datasets/NLL_IDN_20261019/flowers/images/0.image"
+  },
+  {
+    "name": "FGVCAircraft",
+    "n": 3334,
+    "k": 100,
+    "split": "official train via HF mirror; original encoded image bytes preserved; source recorded in *_tree.json",
+    "sample": "/mnt/zfj/NewEra/Datasets/NLL_IDN_20261019/aircraft/images/0.image"
+  },
+  {
+    "name": "UCF101",
+    "n": 7639,
+    "k": 101,
+    "split": "CoOp split_zhou_UCF101 train; middle video frames",
+    "sample": "/mnt/zfj/NewEra/Datasets/NLL_IDN_20261019/ucf/UCF-101-midframes/Apply_Eye_Makeup/v_ApplyEyeMakeup_g12_c03.jpg"
+  }
+]

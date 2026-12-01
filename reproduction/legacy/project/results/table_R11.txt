@@ -1,0 +1,26 @@
+========================================================================================
+ Table R1.1: Isolation ablation on cifar100 idn-0.6
+========================================================================================
+ Setting:  25/100 classes are NDC, covering 17211 samples (34.4%)
+ Raw noisy-label accuracy:  full=39.58%, NDC subset=28.48%
+========================================================================================
+
+ Var    Full acc    NDC acc   Non-NDC acc   Δ over C (NDC)   Description
+----------------------------------------------------------------------------------------
+ C        70.33%     59.92%        75.80%           +0.00%   Naive baseline       (no mechanism — keep noisy labels)
+ A        67.55%     56.91%        73.13%           -3.01%   Clustering-only      (HDBSCAN + centrality, no MLLM)
+ A_prime     63.81%     55.56%        68.14%           -4.35%   Clustering-only A'   (HDBSCAN + largest cluster, no MLLM; SDCN-style)
+ B        70.32%     59.85%        75.82%           -0.06%   MLLM-only            (whole class → MLLM, no clustering)
+ D        84.44%     82.48%        85.47%          +22.56%   Full TNDC            (clustering + MLLM + balanced prototype)
+----------------------------------------------------------------------------------------
+
+ === Interpretation for R1.1 rebuttal ===
+   - Naive baseline (C) on NDC subset:        59.92%
+   - Clustering-only A (centrality):           56.91%   (-3.01%)
+   - Clustering-only A' (largest sub-cluster): 55.56%   (-4.35%)
+   - MLLM-only (B):                            59.85%   (-0.06%)
+   - Full TNDC (D):                            82.48%   (+22.56%)
+
+   → Full TNDC outperforms the best individual component (B: 59.85%) by 22.63% on the NDC subset.
+     This supports R1.1: TNDC is a co-designed solution, not a simple integration.
+

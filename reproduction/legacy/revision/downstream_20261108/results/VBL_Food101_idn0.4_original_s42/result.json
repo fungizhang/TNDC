@@ -1,0 +1,15 @@
+{
+  "status": "complete",
+  "method": "VBL",
+  "dataset": "Food101",
+  "rate": 0.4,
+  "condition": "original",
+  "seed": 42,
+  "smoke": false,
+  "final_accuracy": 57.48514851485149,
+  "last10_accuracy": 57.24356435643565,
+  "primary_accuracy": 57.48514851485149,
+  "elapsed_seconds": 2728.694077730179,
+  "epochs": 50,
+  "peak_reserved_mib": 1402.0
+}

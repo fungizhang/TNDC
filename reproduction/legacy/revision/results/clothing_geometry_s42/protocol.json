@@ -1,0 +1,401 @@
+{
+  "seed": 42,
+  "folds": [
+    {
+      "fold": 0,
+      "train": 19709,
+      "test": 4928,
+      "supports": [
+        {
+          "class_id": 0,
+          "restricted": 222,
+          "full": 1476
+        },
+        {
+          "class_id": 1,
+          "restricted": 350,
+          "full": 1559
+        },
+        {
+          "class_id": 2,
+          "restricted": 172,
+          "full": 765
+        },
+        {
+          "class_id": 3,
+          "restricted": 687,
+          "full": 2064
+        },
+        {
+          "class_id": 4,
+          "restricted": 84,
+          "full": 1068
+        },
+        {
+          "class_id": 5,
+          "restricted": 412,
+          "full": 1493
+        },
+        {
+          "class_id": 6,
+          "restricted": 659,
+          "full": 1141
+        },
+        {
+          "class_id": 7,
+          "restricted": 41,
+          "full": 599
+        },
+        {
+          "class_id": 8,
+          "restricted": 435,
+          "full": 1631
+        },
+        {
+          "class_id": 9,
+          "restricted": 316,
+          "full": 1770
+        },
+        {
+          "class_id": 10,
+          "restricted": 115,
+          "full": 1452
+        },
+        {
+          "class_id": 11,
+          "restricted": 322,
+          "full": 1521
+        },
+        {
+          "class_id": 12,
+          "restricted": 439,
+          "full": 1410
+        },
+        {
+          "class_id": 13,
+          "restricted": 324,
+          "full": 1760
+        }
+      ]
+    },
+    {
+      "fold": 1,
+      "train": 19709,
+      "test": 4928,
+      "supports": [
+        {
+          "class_id": 0,
+          "restricted": 221,
+          "full": 1476
+        },
+        {
+          "class_id": 1,
+          "restricted": 353,
+          "full": 1559
+        },
+        {
+          "class_id": 2,
+          "restricted": 175,
+          "full": 764
+        },
+        {
+          "class_id": 3,
+          "restricted": 673,
+          "full": 2064
+        },
+        {
+          "class_id": 4,
+          "restricted": 82,
+          "full": 1067
+        },
+        {
+          "class_id": 5,
+          "restricted": 420,
+          "full": 1494
+        },
+        {
+          "class_id": 6,
+          "restricted": 652,
+          "full": 1141
+        },
+        {
+          "class_id": 7,
+          "restricted": 43,
+          "full": 599
+        },
+        {
+          "class_id": 8,
+          "restricted": 420,
+          "full": 1631
+        },
+        {
+          "class_id": 9,
+          "restricted": 333,
+          "full": 1770
+        },
+        {
+          "class_id": 10,
+          "restricted": 99,
+          "full": 1452
+        },
+        {
+          "class_id": 11,
+          "restricted": 303,
+          "full": 1522
+        },
+        {
+          "class_id": 12,
+          "restricted": 445,
+          "full": 1410
+        },
+        {
+          "class_id": 13,
+          "restricted": 314,
+          "full": 1760
+        }
+      ]
+    },
+    {
+      "fold": 2,
+      "train": 19710,
+      "test": 4927,
+      "supports": [
+        {
+          "class_id": 0,
+          "restricted": 228,
+          "full": 1476
+        },
+        {
+          "class_id": 1,
+          "restricted": 354,
+          "full": 1559
+        },
+        {
+          "class_id": 2,
+          "restricted": 169,
+          "full": 765
+        },
+        {
+          "class_id": 3,
+          "restricted": 685,
+          "full": 2064
+        },
+        {
+          "class_id": 4,
+          "restricted": 87,
+          "full": 1067
+        },
+        {
+          "class_id": 5,
+          "restricted": 408,
+          "full": 1494
+        },
+        {
+          "class_id": 6,
+          "restricted": 633,
+          "full": 1140
+        },
+        {
+          "class_id": 7,
+          "restricted": 47,
+          "full": 599
+        },
+        {
+          "class_id": 8,
+          "restricted": 427,
+          "full": 1631
+        },
+        {
+          "class_id": 9,
+          "restricted": 329,
+          "full": 1770
+        },
+        {
+          "class_id": 10,
+          "restricted": 119,
+          "full": 1452
+        },
+        {
+          "class_id": 11,
+          "restricted": 314,
+          "full": 1522
+        },
+        {
+          "class_id": 12,
+          "restricted": 446,
+          "full": 1411
+        },
+        {
+          "class_id": 13,
+          "restricted": 313,
+          "full": 1760
+        }
+      ]
+    },
+    {
+      "fold": 3,
+      "train": 19710,
+      "test": 4927,
+      "supports": [
+        {
+          "class_id": 0,
+          "restricted": 232,
+          "full": 1476
+        },
+        {
+          "class_id": 1,
+          "restricted": 370,
+          "full": 1559
+        },
+        {
+          "class_id": 2,
+          "restricted": 166,
+          "full": 765
+        },
+        {
+          "class_id": 3,
+          "restricted": 712,
+          "full": 2064
+        },
+        {
+          "class_id": 4,
+          "restricted": 80,
+          "full": 1067
+        },
+        {
+          "class_id": 5,
+          "restricted": 413,
+          "full": 1494
+        },
+        {
+          "class_id": 6,
+          "restricted": 633,
+          "full": 1141
+        },
+        {
+          "class_id": 7,
+          "restricted": 43,
+          "full": 599
+        },
+        {
+          "class_id": 8,
+          "restricted": 413,
+          "full": 1631
+        },
+        {
+          "class_id": 9,
+          "restricted": 327,
+          "full": 1769
+        },
+        {
+          "class_id": 10,
+          "restricted": 120,
+          "full": 1452
+        },
+        {
+          "class_id": 11,
+          "restricted": 315,
+          "full": 1522
+        },
+        {
+          "class_id": 12,
+          "restricted": 446,
+          "full": 1411
+        },
+        {
+          "class_id": 13,
+          "restricted": 319,
+          "full": 1760
+        }
+      ]
+    },
+    {
+      "fold": 4,
+      "train": 19710,
+      "test": 4927,
+      "supports": [
+        {
+          "class_id": 0,
+          "restricted": 221,
+          "full": 1476
+        },
+        {
+          "class_id": 1,
+          "restricted": 369,
+          "full": 1560
+        },
+        {
+          "class_id": 2,
+          "restricted": 166,
+          "full": 765
+        },
+        {
+          "class_id": 3,
+          "restricted": 687,
+          "full": 2064
+        },
+        {
+          "class_id": 4,
+          "restricted": 75,
+          "full": 1067
+        },
+        {
+          "class_id": 5,
+          "restricted": 415,
+          "full": 1493
+        },
+        {
+          "class_id": 6,
+          "restricted": 651,
+          "full": 1141
+        },
+        {
+          "class_id": 7,
+          "restricted": 46,
+          "full": 600
+        },
+        {
+          "class_id": 8,
+          "restricted": 413,
+          "full": 1632
+        },
+        {
+          "class_id": 9,
+          "restricted": 327,
+          "full": 1769
+        },
+        {
+          "class_id": 10,
+          "restricted": 103,
+          "full": 1452
+        },
+        {
+          "class_id": 11,
+          "restricted": 318,
+          "full": 1521
+        },
+        {
+          "class_id": 12,
+          "restricted": 444,
+          "full": 1410
+        },
+        {
+          "class_id": 13,
+          "restricted": 318,
+          "full": 1760
+        }
+      ]
+    }
+  ],
+  "metric": "Correlation distance on identical frozen DINO features; class centroid is mean of raw features then row-centered and normalized",
+  "evaluation": "Stratified5-fold out-of-fold prediction; each query excluded from all references and centroid construction",
+  "reference_labels": "Dataset clean labels used for oracle diagnosis, not practical noisy-label training",
+  "restricted_reference": "Previously selected MLLM support, filtered to correct classes and intersected with each training fold; original fallback pool retained for windbreaker",
+  "knn": [
+    1,
+    5,
+    15
+  ],
+  "knn_weighting": "uniform, tie broken by nearest neighbor in tied classes",
+  "limit": "Single fixed partition; no test tuning of k. Existing cluster selection used all feature vectors before CV; restricted-reference comparison is diagnostic, not strict inductive deployment. Possible distinct near-duplicate images not deduplicated. No claim of universal feature separability or practical TNDC accuracy."
+}

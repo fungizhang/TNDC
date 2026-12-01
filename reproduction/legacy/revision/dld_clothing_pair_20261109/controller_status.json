@@ -1,0 +1,9 @@
+{
+  "stage": "training",
+  "controller_pid": 1591433,
+  "pids": {
+    "original": 1667885,
+    "tndc10": 1667886
+  },
+  "finished": []
+}

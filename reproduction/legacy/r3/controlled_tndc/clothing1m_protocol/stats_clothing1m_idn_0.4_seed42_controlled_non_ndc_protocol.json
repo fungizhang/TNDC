@@ -1,0 +1,258 @@
+{
+  "args": {
+    "dataset_name": "clothing1m",
+    "noise_mode": "idn",
+    "noise_ratio": 0.4,
+    "feature_dir": null,
+    "image_dir": null,
+    "webvision_num_class": 50,
+    "seed": 42,
+    "mllm_path": "/home/zfj/models/Qwen2.5-VL-7B-Instruct",
+    "mllm_max_new_tokens": 16,
+    "prompt_template": "default",
+    "K": 10,
+    "N": 5,
+    "threshold": 0.4,
+    "min_representative_samples": 1000,
+    "top_ratio": 0.9,
+    "min_cluster_size": 5,
+    "cluster_metric": "correlation",
+    "cluster_algo": "hdbscan",
+    "dbscan_eps": 0.5,
+    "dbscan_min_samples": null,
+    "ap_damping": 0.9,
+    "no_clustering": false,
+    "no_mllm": false,
+    "no_balanced_proto": false,
+    "no_confidence_correction": false,
+    "per_class_alpha": "none",
+    "no_open_set_filter": false,
+    "open_set_percentile": 95.0,
+    "fallback_mode": "centrality",
+    "no_cluster_n_samples": null,
+    "save_dir": "/mnt/zfj/NewEra/ExpResults/TNDC_R3/controlled_tndc/clothing1m_protocol",
+    "tag": "controlled_non_ndc_protocol",
+    "controlled_feature_bundle": "/mnt/zfj/NewEra/ExpResults/TNDC_R3/features/clothing1m_clean_train_dinov2_protocol.pth",
+    "controlled_noise_labels": "/mnt/zfj/NewEra/ExpResults/TNDC_R3/controlled_idn/clothing1m/clothing1m_clean_train_idn_0.4_non_ndc_seed42.json"
+  },
+  "timing": {
+    "mllm_calls": 555,
+    "mllm_seconds": 69.33249306678772,
+    "cluster_seconds": 208.14085793495178,
+    "reassign_seconds": 0.24665021896362305,
+    "total_seconds": 217.4470603466034
+  },
+  "results": {
+    "orig_accuracy": 0.6,
+    "overall_accuracy": 0.5515450914441875,
+    "total_samples": 47570,
+    "per_class_accuracy": {
+      "9": 0.9264493798673205,
+      "5": 0.7591280653950954,
+      "13": 0.41976962228770426,
+      "2": 0.5065815715995213,
+      "3": 0.7674641148325358,
+      "4": 0.3477944740668929,
+      "0": 0.4446401610468042,
+      "11": 0.5252719129878439,
+      "7": 0.29411764705882354,
+      "12": 0.4324858059738336,
+      "6": 0.5828996282527881,
+      "8": 0.34864253393665157,
+      "1": 0.5824538258575198,
+      "10": 0.6887089518668466
+    },
+    "class_representative_counts": {
+      "3": 1000,
+      "13": 464,
+      "2": 1000,
+      "4": 1000,
+      "11": 1000,
+      "10": 377,
+      "0": 654,
+      "5": 744,
+      "7": 481,
+      "9": 1000,
+      "8": 1000,
+      "1": 653,
+      "6": 3227,
+      "12": 906
+    },
+    "open_set_count": 2379,
+    "corrected_count": 42805,
+    "n_labels_changed": 27775,
+    "elbow_plot_data": {}
+  },
+  "ndc_stats": {
+    "0": {
+      "total": 4767,
+      "correct": 2384,
+      "clean_ratio": 0.500104887770086
+    },
+    "1": {
+      "total": 2902,
+      "correct": 1819,
+      "clean_ratio": 0.6268090971743625
+    },
+    "2": {
+      "total": 2760,
+      "correct": 1504,
+      "clean_ratio": 0.5449275362318841
+    },
+    "3": {
+      "total": 5496,
+      "correct": 3135,
+      "clean_ratio": 0.5704148471615721
+    },
+    "4": {
+      "total": 3494,
+      "correct": 2476,
+      "clean_ratio": 0.7086433886662851
+    },
+    "5": {
+      "total": 2563,
+      "correct": 2202,
+      "clean_ratio": 0.8591494342567304
+    },
+    "6": {
+      "total": 3227,
+      "correct": 1614,
+      "clean_ratio": 0.5001549426712116
+    },
+    "7": {
+      "total": 1591,
+      "correct": 796,
+      "clean_ratio": 0.5003142677561282
+    },
+    "8": {
+      "total": 5165,
+      "correct": 2652,
+      "clean_ratio": 0.5134559535333979
+    },
+    "9": {
+      "total": 2246,
+      "correct": 2080,
+      "clean_ratio": 0.9260908281389136
+    },
+    "10": {
+      "total": 2667,
+      "correct": 1334,
+      "clean_ratio": 0.5001874765654293
+    },
+    "11": {
+      "total": 2769,
+      "correct": 1875,
+      "clean_ratio": 0.6771397616468039
+    },
+    "12": {
+      "total": 3444,
+      "correct": 2431,
+      "clean_ratio": 0.7058652729384437
+    },
+    "13": {
+      "total": 4479,
+      "correct": 2240,
+      "clean_ratio": 0.5001116320607278
+    }
+  },
+  "cluster_stats": {
+    "0": {
+      "total_samples_in_class": 4767,
+      "found_representative": true,
+      "total_checked_samples": 50,
+      "total_qualified_samples": 654,
+      "num_qualified_clusters": 8
+    },
+    "1": {
+      "total_samples_in_class": 2902,
+      "found_representative": true,
+      "total_checked_samples": 50,
+      "total_qualified_samples": 653,
+      "num_qualified_clusters": 10
+    },
+    "2": {
+      "total_samples_in_class": 2760,
+      "found_representative": true,
+      "total_checked_samples": 10,
+      "total_qualified_samples": 1000,
+      "num_qualified_clusters": 2
+    },
+    "3": {
+      "total_samples_in_class": 5496,
+      "found_representative": true,
+      "total_checked_samples": 50,
+      "total_qualified_samples": 1000,
+      "num_qualified_clusters": 1
+    },
+    "4": {
+      "total_samples_in_class": 3494,
+      "found_representative": true,
+      "total_checked_samples": 50,
+      "total_qualified_samples": 1000,
+      "num_qualified_clusters": 6
+    },
+    "5": {
+      "total_samples_in_class": 2563,
+      "found_representative": true,
+      "total_checked_samples": 50,
+      "total_qualified_samples": 744,
+      "num_qualified_clusters": 6
+    },
+    "6": {
+      "total_samples_in_class": 3227,
+      "found_representative": true,
+      "total_checked_samples": 20,
+      "total_qualified_samples": 3227,
+      "num_qualified_clusters": 0
+    },
+    "7": {
+      "total_samples_in_class": 1591,
+      "found_representative": true,
+      "total_checked_samples": 50,
+      "total_qualified_samples": 481,
+      "num_qualified_clusters": 6
+    },
+    "8": {
+      "total_samples_in_class": 5165,
+      "found_representative": true,
+      "total_checked_samples": 50,
+      "total_qualified_samples": 1000,
+      "num_qualified_clusters": 2
+    },
+    "9": {
+      "total_samples_in_class": 2246,
+      "found_representative": true,
+      "total_checked_samples": 15,
+      "total_qualified_samples": 1000,
+      "num_qualified_clusters": 2
+    },
+    "10": {
+      "total_samples_in_class": 2667,
+      "found_representative": true,
+      "total_checked_samples": 50,
+      "total_qualified_samples": 377,
+      "num_qualified_clusters": 2
+    },
+    "11": {
+      "total_samples_in_class": 2769,
+      "found_representative": true,
+      "total_checked_samples": 10,
+      "total_qualified_samples": 1000,
+      "num_qualified_clusters": 2
+    },
+    "12": {
+      "total_samples_in_class": 3444,
+      "found_representative": true,
+      "total_checked_samples": 50,
+      "total_qualified_samples": 906,
+      "num_qualified_clusters": 3
+    },
+    "13": {
+      "total_samples_in_class": 4479,
+      "found_representative": true,
+      "total_checked_samples": 50,
+      "total_qualified_samples": 464,
+      "num_qualified_clusters": 3
+    }
+  }
+}

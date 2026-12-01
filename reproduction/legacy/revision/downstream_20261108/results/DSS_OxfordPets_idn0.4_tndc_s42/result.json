@@ -1,0 +1,15 @@
+{
+  "status": "complete",
+  "method": "DSS",
+  "dataset": "OxfordPets",
+  "rate": 0.4,
+  "condition": "tndc",
+  "seed": 42,
+  "smoke": false,
+  "final_accuracy": 83.72853638593622,
+  "last10_accuracy": 83.92477514309074,
+  "primary_accuracy": 83.92477514309074,
+  "elapsed_seconds": 846.28644490242,
+  "epochs": 50,
+  "peak_reserved_mib": 1392.0
+}

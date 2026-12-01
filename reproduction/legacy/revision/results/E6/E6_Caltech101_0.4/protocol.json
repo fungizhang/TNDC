@@ -1,0 +1,70 @@
+{
+  "dataset": "Caltech101",
+  "rate": 0.4,
+  "noise_seed": 42,
+  "correction_seed": 42,
+  "manifest_sha256": "b0b9f8ad7e27e9dddad98abea60eeb6a2f98e5644599bd020191dc18515132dc",
+  "noise": "Original class-specific random-linear-map IDN construction on RGB images resized to32x32 with bilinear interpolation, raw CHW pixels0..255, truncated-normal flip probability std0.1; no seed or class selection",
+  "TNDC": "R3 core; frozen DINOv2 ViT-L/14 reg4; Qwen2.5-VL7B; K10,N5,tau0.4,mcs5,correlation,M1000,top_ratio0.9,open percentile95,no per-class alpha; same parameters across all datasets and noise settings",
+  "scope": "TNDC correction only. Overall/NDC/nonNDC correction accuracy, harmful and beneficial transitions, retention. No downstream training.",
+  "truth": "Used only for synthetic noise generation and reporting; never in semantic selection or parameter choice",
+  "guard": {
+    "time": 1791959639.8509989,
+    "task": "E6_Caltech101_0.4",
+    "gpu": [
+      "3",
+      "GPU-c252e3d0-d401-4428-bc33-df89f25b6121",
+      "24576",
+      "1676",
+      "22450",
+      "72"
+    ],
+    "processes": [
+      {
+        "uuid": "GPU-de0352ae-7135-088c-2e1e-acd34161496b",
+        "pid": 2816396,
+        "owner": "gxd",
+        "memory": "1932",
+        "cmd": ""
+      },
+      {
+        "uuid": "GPU-de0352ae-7135-088c-2e1e-acd34161496b",
+        "pid": 2868330,
+        "owner": "wfy",
+        "memory": "1682",
+        "cmd": ""
+      },
+      {
+        "uuid": "GPU-1073184b-63a4-9299-d0bb-e32647894e03",
+        "pid": 2792211,
+        "owner": "zfj",
+        "memory": "1664",
+        "cmd": "/home/zfj/env/dld/bin/python /home/zfj/projects/paper1/TNDC-main/revision4_20261013/scripts/train_extension_pair.py --method DSPT --dataset cifar10 --rate 0.6 --condition tndc --seed 42 --gpu 1 "
+      },
+      {
+        "uuid": "GPU-b720ec1c-5bc2-9e04-e617-87754ea83064",
+        "pid": 2870960,
+        "owner": "zfj",
+        "memory": "3920",
+        "cmd": "/home/zfj/env/dld/bin/python /home/zfj/projects/paper1/TNDC-main/revision4_20261013/scripts/train_extension_pair.py --method DSS --dataset cifar100 --rate 0.6 --condition original --seed 42 --gpu 2 "
+      },
+      {
+        "uuid": "GPU-c252e3d0-d401-4428-bc33-df89f25b6121",
+        "pid": 2763873,
+        "owner": "zfj",
+        "memory": "1664",
+        "cmd": "/home/zfj/env/dld/bin/python /home/zfj/projects/paper1/TNDC-main/revision4_20261013/scripts/train_extension_pair.py --method DSPT --dataset cifar10 --rate 0.4 --condition tndc --seed 42 --gpu 3 "
+      },
+      {
+        "uuid": "GPU-4511805d-675b-ea40-1d0a-5266fb1bacf3",
+        "pid": 2871629,
+        "owner": "zfj",
+        "memory": "2498",
+        "cmd": "/home/zfj/env/dld/bin/python -u dara_efficient_pilot.py "
+      }
+    ],
+    "pid": 2874091,
+    "memory_fraction": 0.9
+  },
+  "smoke": false
+}
